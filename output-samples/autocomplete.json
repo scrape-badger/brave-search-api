@@ -1,0 +1,62 @@
+{
+  "country": "us",
+  "fetched_at": "2026-12-01T23:21:20.70500047Z",
+  "fetched_utc": 1796167280.705,
+  "query": "password man",
+  "result_count": 8,
+  "source_url": "https://search.brave.com/search?q=password+man&source=web",
+  "suggestions": [
+    {
+      "desc": "software for storing and retrieving passwords/credentials",
+      "img": "https://imgs.search.brave.com/xgdvrp5ptqxwDSRHQRiRbc96EVWmqoelvxsoSnrfR9U/rs:fill:60:60:1:0/g:no/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy9j/L2M3L0JpdHdhcmRl/bl9EZXNrdG9wXzIw/MjUuNy4wX3NjcmVl/bnNob3Qud2VicD91/dG1fc291cmNlPWVu/Lndpa2lwZWRpYS5v/cmcmdXRtX2NhbXBh/aWduPWluZGV4JnV0/bV9jb250ZW50PW9y/aWdpbmFs",
+      "is_entity": true,
+      "logo": false,
+      "name": "Password manager",
+      "q": "password manager",
+      "query": "password manager",
+      "type": "entity"
+    },
+    {
+      "is_entity": false,
+      "q": "password manager google",
+      "query": "password manager google",
+      "type": "query"
+    },
+    {
+      "is_entity": false,
+      "q": "password manager chrome",
+      "query": "password manager chrome",
+      "type": "query"
+    },
+    {
+      "is_entity": false,
+      "q": "password manager free",
+      "query": "password manager free",
+      "type": "query"
+    },
+    {
+      "is_entity": false,
+      "q": "password manager android",
+      "query": "password manager android",
+      "type": "query"
+    },
+    {
+      "is_entity": false,
+      "q": "password manager instagram",
+      "query": "password manager instagram",
+      "type": "query"
+    },
+    {
+      "is_entity": false,
+      "q": "password management software",
+      "query": "password management software",
+      "type": "query"
+    },
+    {
+      "is_entity": false,
+      "q": "password management",
+      "query": "password management",
+      "type": "query"
+    }
+  ]
+}

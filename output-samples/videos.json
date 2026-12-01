@@ -1,0 +1,876 @@
+{
+  "country": "us",
+  "fetched_at": "2026-12-01T23:21:19.33176519Z",
+  "fetched_utc": 1796167279.331,
+  "has_next": true,
+  "next_page": 2,
+  "page": 1,
+  "query": "espresso tutorial",
+  "query_info": {
+    "applied_preferences": {
+      "country": "us",
+      "external_fallback": false,
+      "safe_search": "moderate",
+      "ui_language": "en-us",
+      "use_location": false
+    },
+    "bad_results": false,
+    "more_results_available": true,
+    "original": "espresso tutorial",
+    "related_queries": [],
+    "related_queries_autocomplete_like": false,
+    "show_strict_warning": false,
+    "spellcheck_off": false
+  },
+  "result_count": 20,
+  "results": [
+    {
+      "age": "August 12, 2026",
+      "description": "Head to https://squarespace.com/lancehedrick to save 10% off your first purchase of a website or domain using code LANCEHEDRICKThis is the guide for dummies ...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-30T23:15:30Z",
+      "fetched_content_timestamp": 1796080530,
+      "fetched_content_utc": 1796080530,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2026-08-12T17:06:59",
+      "position": 1,
+      "sitelinks": [],
+      "snippet": "Head to https://squarespace.com/lancehedrick to save 10% off your first purchase of a website or domain using code LANCEHEDRICKThis is the guide for dummies ...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/nEt8q9QWdsE/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/4GC_R2F1G8XVD-NZjKQ8jTWIvScOCpo_DRAI7X9Pg6M/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS9u/RXQ4cTlRV2RzRS9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "Espresso in Under 30 Min: Everything You Need to Know - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=nEt8q9QWdsE",
+      "video": {
+        "author": {
+          "name": "Lance Hedrick",
+          "url": "http://www.youtube.com/@LanceHedrick"
+        },
+        "creator": "Lance Hedrick",
+        "duration": "27:12",
+        "publisher": "YouTube",
+        "tags": [
+          "coffee"
+        ]
+      }
+    },
+    {
+      "age": "October 1, 2025",
+      "description": "Learn how to dial in espresso like a pro. This video condenses the official SCA Barista Skills espresso curriculum into one clear, practical guide. Whether y...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-07-05T05:10:20Z",
+      "fetched_content_timestamp": 1783228220,
+      "fetched_content_utc": 1783228220,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2025-10-01T16:25:41",
+      "position": 2,
+      "sitelinks": [],
+      "snippet": "Learn how to dial in espresso like a pro. This video condenses the official SCA Barista Skills espresso curriculum into one clear, practical guide. Whether y...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/I6ti6NMCqsc/hqdefault.jpg",
+        "src": "https://imgs.search.brave.com/wwOFB0tquwNC7fvR0OCfxpBLDQ9A1ga072tVDZS8kp0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS9J/NnRpNk5NQ3FzYy9o/cWRlZmF1bHQuanBn"
+      },
+      "title": "The Best Espresso Tutorial (Part 2) - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=I6ti6NMCqsc&vl=en",
+      "video": {
+        "author": {
+          "name": "Lance Hedrick",
+          "url": "http://www.youtube.com/@LanceHedrick"
+        },
+        "creator": "Lance Hedrick",
+        "duration": "37:36",
+        "publisher": "YouTube",
+        "tags": [
+          "home barista"
+        ]
+      }
+    },
+    {
+      "age": "February 8, 2025",
+      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "display_url": "youtube.com › shorts  › 2eudmJpupyw",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-29T22:41:53Z",
+      "fetched_content_timestamp": 1795992113,
+      "fetched_content_utc": 1795992113,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› shorts  › 2eudmJpupyw",
+        "scheme": "https"
+      },
+      "page_age": "2025-02-08T13:01:52",
+      "position": 3,
+      "sitelinks": [],
+      "snippet": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/2eudmJpupyw/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLD7iouHMUrgbxGHFlJyTfxpmAvHvA",
+        "src": "https://imgs.search.brave.com/5W5-w0yaJ8l1-Na_2Pw8IMx1epb1gB_pDP1C171Tl8s/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS8y/ZXVkbUpwdXB5dy9v/YXJkZWZhdWx0Lmpw/Zz9zcXA9LW9heW13/RW9DSlVERU5BRlNG/cVFBZ0h5cTRxcEF4/Y0lBUlVBQUloQzJB/RUI0Z0VLQ0JnUUFo/Z0dPQUZBQVE9PSZh/bXA7cnM9QU9uNENM/RDdpb3VITVVyZ2J4/R0hGbEp5VGZ4cG1B/dkh2QQ"
+      },
+      "title": "How To Make Espresso - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/shorts/2eudmJpupyw",
+      "video": {
+        "author": {
+          "name": "Tanner Colson",
+          "url": "http://www.youtube.com/@tannercolsoncoffee"
+        },
+        "creator": "Tanner Colson",
+        "duration": "02:08",
+        "publisher": "YouTube",
+        "requires_subscription": false
+      }
+    },
+    {
+      "age": "March 13, 2025",
+      "description": "In this video, I show you the basics of making espresso. To me, the most important things are fresh beans, dosing and grinding, and finally not worrying too ...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-12-01T10:03:48Z",
+      "fetched_content_timestamp": 1796119428,
+      "fetched_content_utc": 1796119428,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2025-03-13T12:00:30",
+      "position": 4,
+      "sitelinks": [],
+      "snippet": "In this video, I show you the basics of making espresso. To me, the most important things are fresh beans, dosing and grinding, and finally not worrying too ...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/GwyNCbaQx0M/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/6I5y-_UXNPCdgn6Qbr5LKk-ouSSY4W18f5AHC9Fs99k/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS9H/d3lOQ2JhUXgwTS9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "The Basics for Making Espresso - Watch This (You can thank me later) - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=GwyNCbaQx0M",
+      "video": {
+        "author": {
+          "name": "Tom's Coffee Corner",
+          "url": "http://www.youtube.com/@TomsCoffeeCorner"
+        },
+        "creator": "Tom's Coffee Corner",
+        "duration": "12:43",
+        "publisher": "YouTube",
+        "tags": [
+          "espresso for dummies"
+        ]
+      }
+    },
+    {
+      "age": "April 10, 2022",
+      "description": "Learn how to make coffee at home with the DeLonghi Dedica espresso machine. We will share how to make espresso, steam milk, and latte art for a cappuccino. W...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-29T16:03:33Z",
+      "fetched_content_timestamp": 1795968213,
+      "fetched_content_utc": 1795968213,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2022-04-10T16:01:00",
+      "position": 5,
+      "sitelinks": [],
+      "snippet": "Learn how to make coffee at home with the DeLonghi Dedica espresso machine. We will share how to make espresso, steam milk, and latte art for a cappuccino. W...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/idwxgYohK90/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/zjR5F3KAyzEXIjzJr3fmk4XROzFBLeC3PYB2XXWkRDI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS9p/ZHd4Z1lvaEs5MC9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "How To Make Better Coffee on Home Espresso Machine: DeLonghi Dedica EC685 Tutorial - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=idwxgYohK90",
+      "video": {
+        "author": {
+          "name": "European Coffee Trip",
+          "url": "http://www.youtube.com/@EuropeanCoffeeTrip"
+        },
+        "creator": "European Coffee Trip",
+        "duration": "15:17",
+        "publisher": "YouTube",
+        "tags": [
+          "European Coffee Trip"
+        ]
+      }
+    },
+    {
+      "age": "September 22, 2024",
+      "description": "Ready to level up your home Espresso? This video is all about getting you started with making espresso at home—no prior experience needed!We’re breaking down...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-26T06:41:11Z",
+      "fetched_content_timestamp": 1795675271,
+      "fetched_content_utc": 1795675271,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2024-09-22T03:30:24",
+      "position": 6,
+      "sitelinks": [],
+      "snippet": "Ready to level up your home Espresso? This video is all about getting you started with making espresso at home—no prior experience needed!We’re breaking down...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/y9oLkBHutTs/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/Aj6k4umjlS6yvMjhRE0zqloJw6qQkHyhEVnSS-8s7fk/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS95/OW9Ma0JIdXRUcy9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "Espresso for Dummies - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=y9oLkBHutTs",
+      "video": {
+        "author": {
+          "name": "Alternative Brewing",
+          "url": "http://www.youtube.com/@AlternativeBrewing"
+        },
+        "creator": "Alternative Brewing",
+        "duration": "08:46",
+        "publisher": "YouTube",
+        "requires_subscription": false,
+        "tags": [
+          "espresso"
+        ]
+      }
+    },
+    {
+      "age": "June 14, 2022",
+      "description": "Learn how to improve your espresso-making skills! In this video, Alan takes you through 16 common problems when making espresso at home or in the cafe. His t...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-30T04:56:52Z",
+      "fetched_content_timestamp": 1796014612,
+      "fetched_content_utc": 1796014612,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2022-06-14T15:00:12",
+      "position": 7,
+      "sitelinks": [],
+      "snippet": "Learn how to improve your espresso-making skills! In this video, Alan takes you through 16 common problems when making espresso at home or in the cafe. His t...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/uX4wwCdHhVQ/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/fWB9jX3OOHuSa1owM1CKmSui-n81dd5bhLAM2FjqdxU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS91/WDR3d0NkSGhWUS9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "A Barista Guide To Perfect Espresso (How to solve 16 common espresso problems!) - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=uX4wwCdHhVQ",
+      "video": {
+        "author": {
+          "name": "European Coffee Trip",
+          "url": "http://www.youtube.com/@EuropeanCoffeeTrip"
+        },
+        "creator": "European Coffee Trip",
+        "duration": "07:43",
+        "publisher": "YouTube",
+        "tags": [
+          "specialty coffee"
+        ]
+      }
+    },
+    {
+      "age": "November 30, 2024",
+      "description": "👉 Join the channel membership for deeper coffee knowledge and exclusive content. 👉 Join my Discord server here: https://discord.gg/fzFNUhQ4☕ESPRESSO☕Brevil",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-24T09:42:57Z",
+      "fetched_content_timestamp": 1795513377,
+      "fetched_content_utc": 1795513377,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2024-11-30T14:00:03",
+      "position": 8,
+      "sitelinks": [],
+      "snippet": "👉 Join the channel membership for deeper coffee knowledge and exclusive content. 👉 Join my Discord server here: https://discord.gg/fzFNUhQ4☕ESPRESSO☕Brevil",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/4SnWEWsHo5o/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/jmFtflbNmnKyXx80qjOAr6dYloiDEUC5uSZXnb8ikIo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS80/U25XRVdzSG81by9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "Espresso Basics for Beginners: Master Perfect Shots at Home! - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=4SnWEWsHo5o",
+      "video": {
+        "author": {
+          "name": "Matteo D'Ottavio",
+          "url": "http://www.youtube.com/@matteofromtheswamps"
+        },
+        "creator": "Matteo D'Ottavio",
+        "duration": "08:22",
+        "publisher": "YouTube",
+        "requires_subscription": false,
+        "tags": [
+          "coffee hacks"
+        ]
+      }
+    },
+    {
+      "age": "October 24, 2019",
+      "description": "Get 50% OFF your first bag of coffee with Trade Coffee when you click here http://bit.ly/tradeweissman and use my code WEISSMAN50 + https://shop-links.co/173",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-29T04:57:58Z",
+      "fetched_content_timestamp": 1795928278,
+      "fetched_content_utc": 1795928278,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2019-10-24T16:00:08",
+      "position": 9,
+      "sitelinks": [],
+      "snippet": "Get 50% OFF your first bag of coffee with Trade Coffee when you click here http://bit.ly/tradeweissman and use my code WEISSMAN50 + https://shop-links.co/173",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/ZuQu12vMQZM/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/Cxi67DObjtagrPCD9KFZb0YRlqqOWrNjo_RR7jTJbIs/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS9a/dVF1MTJ2TVFaTS9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "The Espresso Guide For Beginners - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=ZuQu12vMQZM",
+      "video": {
+        "author": {
+          "name": "Joshua Weissman",
+          "url": "http://www.youtube.com/@JoshuaWeissman"
+        },
+        "creator": "Joshua Weissman",
+        "duration": "07:36",
+        "publisher": "YouTube",
+        "tags": [
+          "espresso steps"
+        ]
+      }
+    },
+    {
+      "age": "March 29, 2022",
+      "description": "Get Surfshark VPN at https://surfshark.deals/jameshoffmann and enter code ‘jameshoffmann’ for 83% off and 3 extra months free!\"Coffee Is An Act of Kindness\" ...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-30T01:37:06Z",
+      "fetched_content_timestamp": 1796002626,
+      "fetched_content_utc": 1796002626,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2022-03-29T15:00:29",
+      "position": 10,
+      "sitelinks": [],
+      "snippet": "Get Surfshark VPN at https://surfshark.deals/jameshoffmann and enter code ‘jameshoffmann’ for 83% off and 3 extra months free!\"Coffee Is An Act of Kindness\" ...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/xb3IxAr4RCo/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/V_3tgRI7VsxAKoynDIkaLBdPyLMXG-1tPTN30D43OYk/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS94/YjNJeEFyNFJDby9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "How I Make Espresso: Tools and Techniques - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=xb3IxAr4RCo",
+      "video": {
+        "author": {
+          "name": "James Hoffmann",
+          "url": "http://www.youtube.com/@jameshoffmann"
+        },
+        "creator": "James Hoffmann",
+        "duration": "21:31",
+        "publisher": "YouTube",
+        "tags": [
+          "WDT tool"
+        ]
+      }
+    },
+    {
+      "age": "August 5, 2021",
+      "description": "All you need to know about making third-wave specialty espresso at home.For more tutorials to help level-up your coffee game, visit:https://www.breville.com/...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2024-05-31T18:05:15Z",
+      "fetched_content_timestamp": 1717178715,
+      "fetched_content_utc": 1717178715,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2021-08-05T05:22:27",
+      "position": 11,
+      "sitelinks": [],
+      "snippet": "All you need to know about making third-wave specialty espresso at home.For more tutorials to help level-up your coffee game, visit:https://www.breville.com/...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/a7iZsXHt_9U/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/e0ohCOsPfpgBpgVCCmoPrIZX6cH4oSDsPfldCUTtTlU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS9h/N2lac1hIdF85VS9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "Coffee Tutorials | Dialing in for the ultimate espresso | Breville USA - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=a7iZsXHt_9U",
+      "video": {
+        "author": {
+          "name": "Breville",
+          "url": "http://www.youtube.com/@breville"
+        },
+        "creator": "Breville",
+        "duration": "07:34",
+        "publisher": "YouTube",
+        "requires_subscription": false,
+        "tags": [
+          "Cooking Appliances"
+        ],
+        "views": 59574
+      }
+    },
+    {
+      "age": "January 15, 2025",
+      "description": "Erfahre in diesem umfassenden Tutorial, wie du den perfekten Espresso Shot zu Hause zubereitest! Egal, ob du ein Anfänger oder ein erfahrener Home Barista bi...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-26T06:30:43Z",
+      "fetched_content_timestamp": 1795674643,
+      "fetched_content_utc": 1795674643,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2025-01-15T15:15:09",
+      "position": 12,
+      "sitelinks": [],
+      "snippet": "Erfahre in diesem umfassenden Tutorial, wie du den perfekten Espresso Shot zu Hause zubereitest! Egal, ob du ein Anfänger oder ein erfahrener Home Barista bi...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/wZFFGHppF4k/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/Oy7ZI1wRo9ARw6dQkBDvO1bv4xklCddAIrv5v96j_uk/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS93/WkZGR0hwcEY0ay9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "Espresso Shot Tutorial: Schritt für Schritt Anleitung - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=wZFFGHppF4k",
+      "video": {
+        "author": {
+          "name": "roastmarket",
+          "url": "http://www.youtube.com/@roastmarket"
+        },
+        "creator": "roastmarket",
+        "duration": "30:51",
+        "publisher": "YouTube",
+        "requires_subscription": false,
+        "tags": [
+          "kaffeebohnen für kaffeevollautomaten"
+        ]
+      }
+    },
+    {
+      "age": "November 15, 2025",
+      "description": "Check out the Meraki Espresso Machine I used in this video (and use code \"CHARLIE\" for 5% off): https://bit.ly/4nSESdzImprove your espresso with every shot u...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-09-23T21:26:31Z",
+      "fetched_content_timestamp": 1790198791,
+      "fetched_content_utc": 1790198791,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2025-11-15T15:38:50",
+      "position": 13,
+      "sitelinks": [],
+      "snippet": "Check out the Meraki Espresso Machine I used in this video (and use code \"CHARLIE\" for 5% off): https://bit.ly/4nSESdzImprove your espresso with every shot u...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/qOcFjwvOdCg/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/AeDtJGpCG7tSLAAJDLZLLMY6lSqu_tB2kU39ZLSvDR8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS9x/T2NGand2T2RDZy9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "How To Make Every Espresso Drink - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=qOcFjwvOdCg",
+      "video": {
+        "author": {
+          "name": "Home Cafe by Charlie",
+          "url": "http://www.youtube.com/@homecafecharlie"
+        },
+        "creator": "Home Cafe by Charlie",
+        "duration": "10:07",
+        "publisher": "YouTube",
+        "requires_subscription": false,
+        "tags": [
+          "meraki tech global"
+        ]
+      }
+    },
+    {
+      "age": "March 25, 2015",
+      "description": "Here are some quick tips to get you started on your espresso journey. For our NEW Beginners and Advanced Espresso Courses, join the free Prima Coffee Communi...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-29T15:44:11Z",
+      "fetched_content_timestamp": 1795967051,
+      "fetched_content_utc": 1795967051,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2015-03-25T18:31:11",
+      "position": 14,
+      "sitelinks": [],
+      "snippet": "Here are some quick tips to get you started on your espresso journey. For our NEW Beginners and Advanced Espresso Courses, join the free Prima Coffee Communi...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/-kd-zX-JOVU/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/EKkKM52eVRATm_mpFWU1rNfIC3Se1dB7BHCK4cOY9Fk/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS8t/a2QtelgtSk9WVS9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "A Beginner's Guide to Espresso: Part 1 - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=-kd-zX-JOVU",
+      "video": {
+        "author": {
+          "name": "Prima Coffee Equipment",
+          "url": "http://www.youtube.com/@primacoffeeequipment"
+        },
+        "creator": "Prima Coffee Equipment",
+        "duration": "11:44",
+        "publisher": "YouTube",
+        "requires_subscription": false,
+        "tags": [
+          "tutorial"
+        ]
+      }
+    },
+    {
+      "age": "July 2, 2026",
+      "description": "Struggling to dial in espresso? You’re not alone. In this beginner-friendly espresso tutorial, I’ll show you exactly how to dial in the perfect shot of espre...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-09T20:39:05Z",
+      "fetched_content_timestamp": 1794256745,
+      "fetched_content_utc": 1794256745,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/4EwHd9WiwuDL_Uieg0tg35EyMHJ-DQ6CrCf9ZvVD0l0/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGQxNTFiM2My/MTI2ZDYxMWZmOWFh/MjAwNDgxMGZiNjQ1/ZWJlNGFkMTg3YjQ3/YjJkNWIxNzlhMTE1/YWM0ZDg2MS95b3V0/dWJlLmNvbS8",
+        "hostname": "youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2026-07-02T16:43:54",
+      "position": 15,
+      "sitelinks": [],
+      "snippet": "Struggling to dial in espresso? You’re not alone. In this beginner-friendly espresso tutorial, I’ll show you exactly how to dial in the perfect shot of espre...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/DkPek7PIp7g/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/DYgo1O53ibfM6lQMO8bE8owvGmzkyUbnYRzMYqin2TI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS9E/a1BlazdQSXA3Zy9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "How to Dial In Your Espresso: A Beginner's Guide (Stop Wasting Coffee) - YouTube",
+      "type": "video_result",
+      "url": "https://youtube.com/watch?v=DkPek7PIp7g",
+      "video": {
+        "author": {
+          "name": "Dero_De_Barista",
+          "url": "http://www.youtube.com/@Derothebarista"
+        },
+        "creator": "Dero_De_Barista",
+        "duration": "17:59",
+        "publisher": "YouTube",
+        "requires_subscription": false,
+        "tags": [
+          "espresso workflow"
+        ]
+      }
+    },
+    {
+      "age": "April 21, 2026",
+      "description": "Looking for a refreshing way to enjoy your coffee? In today’s Coffee Corner, we walk through how to make a simple and delicious espresso tonic.This drink com...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-04-26T02:27:44Z",
+      "fetched_content_timestamp": 1777170464,
+      "fetched_content_utc": 1777170464,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2026-04-21T18:29:26",
+      "position": 16,
+      "sitelinks": [],
+      "snippet": "Looking for a refreshing way to enjoy your coffee? In today’s Coffee Corner, we walk through how to make a simple and delicious espresso tonic.This drink com...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/OTaTySNFvNw/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/PBcnLYMMq2n6KM96zzoR4dnLenhmwZPXlhH5M3CqrS0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS9P/VGFUeVNORnZOdy9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "How to Make an Espresso Tonic at Home | Step-by-Step Tutorial - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=OTaTySNFvNw",
+      "video": {
+        "author": {
+          "name": "Coffee Roasters University",
+          "url": "http://www.youtube.com/@CherryBlendCoffee"
+        },
+        "creator": "Coffee Roasters University",
+        "duration": "04:27",
+        "publisher": "YouTube",
+        "tags": [
+          "tonic water coffee"
+        ]
+      }
+    },
+    {
+      "age": "January 16, 2025",
+      "description": "Are you tired of bitter, sour, or just plain disappointing espresso at home? You're not alone! Making great espresso can seem daunting, but it doesn't have t...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-30T04:14:54Z",
+      "fetched_content_timestamp": 1796012094,
+      "fetched_content_utc": 1796012094,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2025-01-16T06:45:00",
+      "position": 17,
+      "sitelinks": [],
+      "snippet": "Are you tired of bitter, sour, or just plain disappointing espresso at home? You're not alone! Making great espresso can seem daunting, but it doesn't have t...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/-g3R55KPZ6U/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/yJd1I93EIn8937v7nlJL0sT8RuvRchSuEChTqXSNmMQ/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS8t/ZzNSNTVLUFo2VS9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "Struggling with Espresso? This Beginner's Guide Will Change Everything! - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=-g3R55KPZ6U",
+      "video": {
+        "author": {
+          "name": "Artisti Coffee Roasters.",
+          "url": "http://www.youtube.com/@ArtistiCoffeeRoasters"
+        },
+        "creator": "Artisti Coffee Roasters.",
+        "duration": "26:42",
+        "publisher": "YouTube",
+        "tags": [
+          "consistent"
+        ]
+      }
+    },
+    {
+      "age": "March 1, 2026",
+      "description": "Stop wasting coffee beans on espresso recipes that don’t work and are missing the \"Why\" behind the \"How.\" In this guide, I’ll show you a universal system to...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-30T10:02:27Z",
+      "fetched_content_timestamp": 1796032947,
+      "fetched_content_utc": 1796032947,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2026-03-01T11:01:13",
+      "position": 18,
+      "sitelinks": [],
+      "snippet": "Stop wasting coffee beans on espresso recipes that don’t work and are missing the \"Why\" behind the \"How.\" In this guide, I’ll show you a universal system to...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/nEGYSFD1Hm4/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/b9lA_7F_OWdFA-DB9KA4Xv99Yn05AGOsINVBemDG2j4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS9u/RUdZU0ZEMUhtNC9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "How to Dial In Espresso (Perfect Shots on ANY Machine) - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=nEGYSFD1Hm4",
+      "video": {
+        "author": {
+          "name": "Daddy Got Coffee",
+          "url": "http://www.youtube.com/@DaddyGotCoffee"
+        },
+        "creator": "Daddy Got Coffee",
+        "duration": "22:02",
+        "publisher": "YouTube"
+      }
+    },
+    {
+      "age": "October 20, 2013",
+      "description": "In diesem Video erklärt Dir Hannes von Coffee Circle, wie Du einen richtig guten Espresso beziehen kannst. Der Siebträger sollte vor der Benutzung sauber und...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-30T12:29:43Z",
+      "fetched_content_timestamp": 1796041783,
+      "fetched_content_utc": 1796041783,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2013-10-20T20:05:30",
+      "position": 19,
+      "sitelinks": [],
+      "snippet": "In diesem Video erklärt Dir Hannes von Coffee Circle, wie Du einen richtig guten Espresso beziehen kannst. Der Siebträger sollte vor der Benutzung sauber und...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/iJxMSNiRb0o/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/37iTjjfyyh7V2jQPrAJop8wig9k7JRO4cGTO6BMo1xY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS9p/SnhNU05pUmIwby9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "Barista Tutorial: 2. Perfekten Espresso beziehen - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=iJxMSNiRb0o",
+      "video": {
+        "author": {
+          "name": "Coffee Circle",
+          "url": "http://www.youtube.com/@coffeecircle"
+        },
+        "creator": "Coffee Circle",
+        "duration": "07:40",
+        "publisher": "YouTube",
+        "requires_subscription": false,
+        "tags": [
+          "espressomaschine richtig bedienen"
+        ]
+      }
+    },
+    {
+      "age": "March 21, 2021",
+      "description": "Welcome to Android Espresso Tutorial. So far, we have tested many things in our project; For example, Room Database, ViewModel, etc. Now we will level up to ...",
+      "display_url": "youtube.com › watch",
+      "family_friendly": true,
+      "fetched_content_at": "2026-11-25T17:41:48Z",
+      "fetched_content_timestamp": 1795628508,
+      "fetched_content_utc": 1795628508,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Wg4wjE5SHAargkzePU3eSLmWgVz84BEZk1SjSglJK_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTkyZTZiMWU3/YzU3Nzc5YjExYzUy/N2VhZTIxOWNlYjM5/ZGVjN2MyZDY4Nzdh/ZDYzMTYxNmI5N2Rk/Y2Q3N2FkNy93d3cu/eW91dHViZS5jb20v",
+        "hostname": "www.youtube.com",
+        "netloc": "youtube.com",
+        "path": "› watch",
+        "scheme": "https"
+      },
+      "page_age": "2021-03-21T04:45:24",
+      "position": 20,
+      "sitelinks": [],
+      "snippet": "Welcome to Android Espresso Tutorial. So far, we have tested many things in our project; For example, Room Database, ViewModel, etc. Now we will level up to ...",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "original": "https://i.ytimg.com/vi/4kYiSd2QsRE/maxresdefault.jpg",
+        "src": "https://imgs.search.brave.com/sl-is0lYsOjyogaDpHBToTZZfsIAxpj_HWcVlFwACrM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS80/a1lpU2QyUXNSRS9t/YXhyZXNkZWZhdWx0/LmpwZw"
+      },
+      "title": "Android Espresso Tutorial - Testing Fragment in Isolation - YouTube",
+      "type": "video_result",
+      "url": "https://www.youtube.com/watch?v=4kYiSd2QsRE",
+      "video": {
+        "author": {
+          "name": "Simplified Coding",
+          "url": "http://www.youtube.com/@SimplifiedCoding"
+        },
+        "creator": "Simplified Coding",
+        "duration": "12:20",
+        "publisher": "YouTube",
+        "requires_subscription": false,
+        "tags": [
+          "android espresso setup"
+        ]
+      }
+    }
+  ],
+  "safe_search": "moderate",
+  "source_url": "https://search.brave.com/videos?q=espresso+tutorial",
+  "ui_language": "en-us"
+}

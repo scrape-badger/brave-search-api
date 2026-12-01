@@ -1,0 +1,358 @@
+{
+  "countries": [
+    {
+      "code": "us",
+      "name": "United States"
+    },
+    {
+      "code": "all",
+      "name": "All regions"
+    },
+    {
+      "code": "ar",
+      "name": "Argentina"
+    },
+    {
+      "code": "au",
+      "name": "Australia"
+    },
+    {
+      "code": "at",
+      "name": "Austria"
+    },
+    {
+      "code": "be",
+      "name": "Belgium"
+    },
+    {
+      "code": "br",
+      "name": "Brazil"
+    },
+    {
+      "code": "ca",
+      "name": "Canada"
+    },
+    {
+      "code": "cl",
+      "name": "Chile"
+    },
+    {
+      "code": "cn",
+      "name": "China"
+    },
+    {
+      "code": "dk",
+      "name": "Denmark"
+    },
+    {
+      "code": "fi",
+      "name": "Finland"
+    },
+    {
+      "code": "fr",
+      "name": "France"
+    },
+    {
+      "code": "de",
+      "name": "Germany"
+    },
+    {
+      "code": "gr",
+      "name": "Greece"
+    },
+    {
+      "code": "hk",
+      "name": "Hong Kong"
+    },
+    {
+      "code": "in",
+      "name": "India"
+    },
+    {
+      "code": "id",
+      "name": "Indonesia"
+    },
+    {
+      "code": "it",
+      "name": "Italy"
+    },
+    {
+      "code": "jp",
+      "name": "Japan"
+    },
+    {
+      "code": "kr",
+      "name": "Korea"
+    },
+    {
+      "code": "my",
+      "name": "Malaysia"
+    },
+    {
+      "code": "mx",
+      "name": "Mexico"
+    },
+    {
+      "code": "nl",
+      "name": "Netherlands"
+    },
+    {
+      "code": "nz",
+      "name": "New Zealand"
+    },
+    {
+      "code": "no",
+      "name": "Norway"
+    },
+    {
+      "code": "ph",
+      "name": "Philippines"
+    },
+    {
+      "code": "pl",
+      "name": "Poland"
+    },
+    {
+      "code": "pt",
+      "name": "Portugal"
+    },
+    {
+      "code": "ru",
+      "name": "Russia"
+    },
+    {
+      "code": "sa",
+      "name": "Saudi Arabia"
+    },
+    {
+      "code": "sg",
+      "name": "Singapore"
+    },
+    {
+      "code": "za",
+      "name": "South Africa"
+    },
+    {
+      "code": "es",
+      "name": "Spain"
+    },
+    {
+      "code": "se",
+      "name": "Sweden"
+    },
+    {
+      "code": "ch",
+      "name": "Switzerland"
+    },
+    {
+      "code": "tw",
+      "name": "Taiwan"
+    },
+    {
+      "code": "tr",
+      "name": "Turkey"
+    },
+    {
+      "code": "gb",
+      "name": "United Kingdom"
+    }
+  ],
+  "ui_languages": [
+    {
+      "code": "en-us",
+      "name": "English (United States)"
+    },
+    {
+      "code": "az",
+      "name": "Azərbaycan dili"
+    },
+    {
+      "code": "id",
+      "name": "Bahasa Indonesia"
+    },
+    {
+      "code": "ms",
+      "name": "Bahasa Melayu"
+    },
+    {
+      "code": "br",
+      "name": "Brezhoneg"
+    },
+    {
+      "code": "ca",
+      "name": "Català"
+    },
+    {
+      "code": "cs",
+      "name": "Čeština"
+    },
+    {
+      "code": "cy",
+      "name": "Cymraeg"
+    },
+    {
+      "code": "da",
+      "name": "Dansk"
+    },
+    {
+      "code": "de-de",
+      "name": "Deutsch (Deutschland)"
+    },
+    {
+      "code": "et",
+      "name": "Eesti"
+    },
+    {
+      "code": "en-ca",
+      "name": "English (Canada)"
+    },
+    {
+      "code": "en-in",
+      "name": "English (India)"
+    },
+    {
+      "code": "en-gb",
+      "name": "English (United Kingdom)"
+    },
+    {
+      "code": "es",
+      "name": "Español"
+    },
+    {
+      "code": "eu",
+      "name": "Euskara"
+    },
+    {
+      "code": "fr-ca",
+      "name": "Français (Canada)"
+    },
+    {
+      "code": "fr-fr",
+      "name": "Français (France)"
+    },
+    {
+      "code": "gl",
+      "name": "Galego"
+    },
+    {
+      "code": "hr",
+      "name": "Hrvatski"
+    },
+    {
+      "code": "it",
+      "name": "Italiano"
+    },
+    {
+      "code": "sw-ke",
+      "name": "Kiswahili (Kenya)"
+    },
+    {
+      "code": "lv",
+      "name": "Latviešu"
+    },
+    {
+      "code": "lt",
+      "name": "Lietuvių"
+    },
+    {
+      "code": "hu",
+      "name": "Magyar"
+    },
+    {
+      "code": "nl",
+      "name": "Nederlands"
+    },
+    {
+      "code": "nb",
+      "name": "Norsk (bokmål)"
+    },
+    {
+      "code": "pl",
+      "name": "Polski"
+    },
+    {
+      "code": "pt-br",
+      "name": "Português"
+    },
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "sq-al",
+      "name": "Shqip (Shqipëri)"
+    },
+    {
+      "code": "sk",
+      "name": "Slovenčina"
+    },
+    {
+      "code": "sl",
+      "name": "Slovenščina"
+    },
+    {
+      "code": "sr-latn",
+      "name": "Srpski (latinica)"
+    },
+    {
+      "code": "fi-fi",
+      "name": "Suomi"
+    },
+    {
+      "code": "sv",
+      "name": "Svenska"
+    },
+    {
+      "code": "vi",
+      "name": "Tiếng Việt"
+    },
+    {
+      "code": "tr",
+      "name": "Türkçe"
+    },
+    {
+      "code": "el",
+      "name": "Ελληνικά"
+    },
+    {
+      "code": "bg",
+      "name": "Български"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "sr",
+      "name": "Српски (ћирилица)"
+    },
+    {
+      "code": "uk",
+      "name": "Українська"
+    },
+    {
+      "code": "ka",
+      "name": "ქართული"
+    },
+    {
+      "code": "th",
+      "name": "ภาษาไทย"
+    },
+    {
+      "code": "ko",
+      "name": "한국어"
+    },
+    {
+      "code": "zh",
+      "name": "中文 (简体)"
+    },
+    {
+      "code": "zh-tw",
+      "name": "中文 (繁體)"
+    },
+    {
+      "code": "ja-jp",
+      "name": "日本語 (日本)"
+    }
+  ]
+}
