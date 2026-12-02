@@ -314,13 +314,13 @@
       "url": "https://www.edmunds.com/tesla/model-y/"
     }
   ],
-  "fetched_at": "2026-12-01T23:21:09.162122864Z",
-  "fetched_utc": 1796167269.162,
+  "fetched_at": "2026-12-02T00:08:04.200812727Z",
+  "fetched_utc": 1796170084.2,
   "has_next": true,
   "images": [],
   "news": [
     {
-      "age": "3 hours ago",
+      "age": "4 hours ago",
       "description": "The plant now builds the <strong>Model</strong> <strong>3</strong>, <strong>Model</strong> <strong>Y</strong> and Optimus. | <strong>Tesla</strong>’s Fremont factory in California has built its four-millionth vehicle, the company’s manufacturing team announced on December 1. The milestone is for the Fremont plant alone, not <strong>Tesla</strong>’s worldwide production.",
       "display_url": "teslanorth.com › 2026  › 12  › 01  › tesla-fremont-4-million-vehicles",
       "is_live": false,
@@ -361,7 +361,7 @@
       "url": "https://www.reutersconnect.com/item/tesla-gigafactory-berlin-brandenburg/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjEyMDFYOTlYNDQ5NzQ0"
     },
     {
-      "age": "5 hours ago",
+      "age": "6 hours ago",
       "description": "Get car reviews and guides to buying the best car for you from experts at Autoblog.",
       "display_url": "autoblog.com › carbuying  › 2026-tesla-model-y-lease-deals-december",
       "is_live": false,
@@ -384,7 +384,7 @@
       "url": "https://www.autoblog.com/carbuying/2026-tesla-model-y-lease-deals-december"
     },
     {
-      "age": "4 hours ago",
+      "age": "5 hours ago",
       "description": "<strong>Tesla</strong> sold 9,211 cars in France in a month that does not close a quarter. Only 519 were <strong>Model</strong> 3s, the <strong>Tesla</strong> shut out of France&#x27;s purchase bonus.",
       "display_url": "autonext.co › news  › tesla-model-y-france-best-selling-car-november-2026",
       "is_live": false,
@@ -407,7 +407,7 @@
       "url": "https://www.autonext.co/news/tesla-model-y-france-best-selling-car-november-2026"
     },
     {
-      "age": "8 hours ago",
+      "age": "9 hours ago",
       "description": "<strong>Tesla</strong> registrations jumped 478.9% in France in November, where the <strong>Model</strong> <strong>Y</strong> was the best-selling car, and fell 29.6% in Norway.",
       "display_url": "driveteslacanada.ca › news  › tesla-november-2026-europe-registrations",
       "is_live": false,
@@ -430,7 +430,7 @@
       "url": "https://driveteslacanada.ca/news/tesla-november-2026-europe-registrations/"
     },
     {
-      "age": "14 hours ago",
+      "age": "15 hours ago",
       "description": "Official Norwegian registration data published by OFV on December 1, 2026 shows <strong>Tesla</strong> posted 4,375 combined registrations in November — a 30% drop versus the same month last year. The <strong>Model</strong> <strong>Y</strong> kept its grip on the top of the charts, but the <strong>Model</strong> 3 numbers tell a sharply different story.",
       "display_url": "basenor.com › blogs  › news  › tesla-norway-registrations-model-3-down-61-in-november-2026",
       "is_live": false,
@@ -453,7 +453,7 @@
       "url": "https://www.basenor.com/blogs/news/tesla-norway-registrations-model-3-down-61-in-november-2026"
     },
     {
-      "age": "7 hours ago",
+      "age": "8 hours ago",
       "description": "Here are some of <strong>Tesla</strong>’s registration figures for November: France: 9,211 registrations, up 478.9% from 1,591 a year earlier. The <strong>Model</strong> <strong>Y</strong> alone accounted for 8,692 units and became the country’s best-selling car across all powertrains.",
       "display_url": "teslarati.com › tesla-registration-figures-europe-will-shock-you-november-2026",
       "is_live": false,
@@ -1048,40 +1048,6 @@
       "url": "https://en.wikipedia.org/wiki/Tesla_Model_Y"
     },
     {
-      "age": "October 19, 2026",
-      "description": "Design and order your Tesla Model Y, the car of the future.",
-      "descriptionLength": 59,
-      "display_url": "tesla.com › modely  › design",
-      "is_live": false,
-      "language": "en",
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/GGR__RXNQzncAkOBJ29ZLZtw8B61VZwazR_d77fRRcc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTg0ZmZmMDQ4/ZDZjZDdlYWY0OWM1/MGNkNjk0YmY0ZTYx/N2FlMmZlYjUwNDhk/MDUwYzQ2MzhjYmE0/YzkzM2IzNi93d3cu/dGVzbGEuY29tLw",
-        "hostname": "www.tesla.com",
-        "netloc": "tesla.com",
-        "path": "› modely  › design",
-        "scheme": "https"
-      },
-      "page_age": "2026-10-19T22:46:35",
-      "position": 4,
-      "profile": {
-        "long_name": "tesla.com",
-        "name": "Tesla"
-      },
-      "site_name": "Tesla",
-      "sitelinks": [],
-      "snippet": "Design and order your Tesla Model Y, the car of the future.",
-      "subtype": "generic",
-      "thumbnail": {
-        "is_tripadvisor": false,
-        "logo": false,
-        "original": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Model-Y-2-Social.png",
-        "src": "https://imgs.search.brave.com/kq9aotcO0ivAs-8a_3kpDJLRlAa6deMXYOZFKR6ItF0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kaWdp/dGFsYXNzZXRzLnRl/c2xhLmNvbS90ZXNs/YS1jb250ZW50cy9p/bWFnZS91cGxvYWQv/Zl9hdXRvLHFfYXV0/by9Nb2RlbC1ZLTIt/U29jaWFsLnBuZw"
-      },
-      "title": "Design Your Model Y | Tesla",
-      "type": "search_result",
-      "url": "https://www.tesla.com/modely/design"
-    },
-    {
       "age": "1 week ago",
       "description": "Explore the 2026 Tesla Model Y Juniper with redesigned lighting, new 8&quot; rear touchscreen, upgraded interior, and 321-mile range <strong>starting from $39,990</strong>. Rated 8.2/10 by Edmunds.",
       "descriptionLength": 175,
@@ -1178,7 +1144,7 @@
         "scheme": "https"
       },
       "page_age": "2026-11-22T00:00:00",
-      "position": 5,
+      "position": 4,
       "product": {
         "description": "2026 <strong>Tesla</strong> <strong>Model</strong> <strong>Y</strong> MSRP starts at $39,990. Read expert review, compare 6 trims, see MPG, specs, and safety ratings. Get dealer pricing and True Market Value on Edmunds.",
         "name": "2026 Tesla Model Y",
@@ -1232,72 +1198,82 @@
       "url": "https://www.edmunds.com/tesla/model-y/"
     },
     {
-      "age": "March 31, 2026",
-      "description": "I was able to drive for hours and hours without range anxiety, unlike some other EVs I&#x27;ve sampled. This Model Y trim has an EPA-estimated range of 327 miles, though the rear-wheel-drive version can go up to 357 miles with a full battery. And when it came time to charge, visiting the closest Tesla Supercharger station made it a quick and easy process.",
-      "descriptionLength": 154,
-      "display_url": "cars.usnews.com   › tesla  › 2026 tesla model y",
+      "age": "October 19, 2026",
+      "description": "Design and order your Tesla Model Y, the car of the future.",
+      "descriptionLength": 59,
+      "display_url": "tesla.com › modely  › design",
       "is_live": false,
       "language": "en",
       "meta_url": {
-        "favicon": "https://imgs.search.brave.com/6Whdx_udkU71WLCelNP2q0R-4OTyLYrHjSVQlygnbDg/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZDhhNGMzNzBl/ZmQ2MGQ2MWEyZmZh/ZTYxN2YwZDQ1NzM5/ZjRiOWQ1ODkyMGJi/ZWQ2ZmY1NDJlNGJm/MTE2YzdiNy9jYXJz/LnVzbmV3cy5jb20v",
-        "hostname": "cars.usnews.com",
-        "netloc": "cars.usnews.com",
-        "path": "  › tesla  › 2026 tesla model y",
+        "favicon": "https://imgs.search.brave.com/GGR__RXNQzncAkOBJ29ZLZtw8B61VZwazR_d77fRRcc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTg0ZmZmMDQ4/ZDZjZDdlYWY0OWM1/MGNkNjk0YmY0ZTYx/N2FlMmZlYjUwNDhk/MDUwYzQ2MzhjYmE0/YzkzM2IzNi93d3cu/dGVzbGEuY29tLw",
+        "hostname": "www.tesla.com",
+        "netloc": "tesla.com",
+        "path": "› modely  › design",
         "scheme": "https"
       },
-      "page_age": "2026-03-31T18:47:50",
-      "position": 6,
-      "product": {
-        "description": "See our expert review on the 2026 <strong>Tesla</strong> <strong>Model</strong> <strong>Y</strong> and where it ranks among other                 luxury electric SUVs. Research the ratings, prices, pictures, MPG and more.",
-        "name": "2026 Tesla Model Y",
-        "offers": [
-          {
-            "price": "39990.0",
-            "priceCurrency": "USD",
-            "url": "https://cars.usnews.com/cars-trucks/tesla/model-y"
-          }
-        ],
-        "price": "39990.0",
-        "thumbnail": {
-          "is_tripadvisor": false,
-          "original": "https://www.usnews.com/object/image/0000019c-fc1b-d4f2-a1bd-fd5bef750000/usnpx-2026teslamodely-angularfront-zd.jpg?update-time=1773756215134&size=responsiveGallery&format=webp",
-          "src": "https://imgs.search.brave.com/Fv5etclqnMGpcKRBbrgULNslU-v5lb5FVtY0bQbwMOU/rs:fit:360:283:1:0/g:ce/aHR0cHM6Ly93d3cu/dXNuZXdzLmNvbS9v/YmplY3QvaW1hZ2Uv/MDAwMDAxOWMtZmMx/Yi1kNGYyLWExYmQt/ZmQ1YmVmNzUwMDAw/L3VzbnB4LTIwMjZ0/ZXNsYW1vZGVseS1h/bmd1bGFyZnJvbnQt/emQuanBnP3VwZGF0/ZS10aW1lPTE3NzM3/NTYyMTUxMzQmc2l6/ZT1yZXNwb25zaXZl/R2FsbGVyeSZmb3Jt/YXQ9d2VicA"
-        },
-        "type": "Product",
-        "url": "https://cars.usnews.com/cars-trucks/tesla/model-y"
-      },
+      "page_age": "2026-10-19T22:46:35",
+      "position": 5,
       "profile": {
-        "long_name": "cars.usnews.com",
-        "name": "U.S. News"
+        "long_name": "tesla.com",
+        "name": "Tesla"
       },
-      "review": {
-        "description": "See our expert review on the 2026 <strong>Tesla</strong> <strong>Model</strong> <strong>Y</strong> and where it ranks among other luxury electric SUVs. Research the ratings, prices, pictures, MPG and more. See our expert review on the 2026 <strong>Tesla</strong> <strong>Model</strong> <strong>Y</strong> and where it ranks among other                 luxury electric SUVs. Research the ratings, prices, pictures, MPG and more. 2026 <strong>Tesla</strong> <strong>Model</strong> <strong>Y</strong> Review, Pricing, and Specs",
-        "name": "2026 Tesla Model Y",
-        "rating": {
-          "bestRating": 10,
-          "is_tripadvisor": false,
-          "ratingValue": 8.6
-        },
-        "thumbnail": {
-          "is_tripadvisor": false,
-          "original": "https://www.usnews.com/object/image/0000019c-fc1b-d4f2-a1bd-fd5bef750000/usnpx-2026teslamodely-angularfront-zd.jpg?update-time=1773756215134&size=responsiveGallery&format=webp",
-          "src": "https://imgs.search.brave.com/Fv5etclqnMGpcKRBbrgULNslU-v5lb5FVtY0bQbwMOU/rs:fit:360:283:1:0/g:ce/aHR0cHM6Ly93d3cu/dXNuZXdzLmNvbS9v/YmplY3QvaW1hZ2Uv/MDAwMDAxOWMtZmMx/Yi1kNGYyLWExYmQt/ZmQ1YmVmNzUwMDAw/L3VzbnB4LTIwMjZ0/ZXNsYW1vZGVseS1h/bmd1bGFyZnJvbnQt/emQuanBnP3VwZGF0/ZS10aW1lPTE3NzM3/NTYyMTUxMzQmc2l6/ZT1yZXNwb25zaXZl/R2FsbGVyeSZmb3Jt/YXQ9d2VicA"
-        },
-        "type": "Review"
-      },
-      "site_name": "U.S. News",
+      "site_name": "Tesla",
       "sitelinks": [],
-      "snippet": "I was able to drive for hours and hours without range anxiety, unlike some other EVs I've sampled. This Model Y trim has an EPA-estimated range of 327 miles, though the rear-wheel-drive version can go up to 357 miles with a full battery. And when it came time to charge, visiting the closest Tesla Supercharger station made it a quick and easy process.",
-      "subtype": "product",
+      "snippet": "Design and order your Tesla Model Y, the car of the future.",
+      "subtype": "generic",
       "thumbnail": {
         "is_tripadvisor": false,
         "logo": false,
-        "original": "https://www.usnews.com/object/image/0000019c-fc1b-d4f2-a1bd-fd5bef750000/usnpx-2026teslamodely-angularfront-zd.jpg?update-time=1773756215134&size=responsiveGallery&format=webp",
-        "src": "https://imgs.search.brave.com/uNTrw1CnfTD6j3YC5g37ZCCYkXOZ9onhUNVBHOk1zKI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/dXNuZXdzLmNvbS9v/YmplY3QvaW1hZ2Uv/MDAwMDAxOWMtZmMx/Yi1kNGYyLWExYmQt/ZmQ1YmVmNzUwMDAw/L3VzbnB4LTIwMjZ0/ZXNsYW1vZGVseS1h/bmd1bGFyZnJvbnQt/emQuanBnP3VwZGF0/ZS10aW1lPTE3NzM3/NTYyMTUxMzQmc2l6/ZT1yZXNwb25zaXZl/R2FsbGVyeSZmb3Jt/YXQ9d2VicA"
+        "original": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Model-Y-2-Social.png",
+        "src": "https://imgs.search.brave.com/kq9aotcO0ivAs-8a_3kpDJLRlAa6deMXYOZFKR6ItF0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kaWdp/dGFsYXNzZXRzLnRl/c2xhLmNvbS90ZXNs/YS1jb250ZW50cy9p/bWFnZS91cGxvYWQv/Zl9hdXRvLHFfYXV0/by9Nb2RlbC1ZLTIt/U29jaWFsLnBuZw"
       },
-      "title": "2026 Tesla Model Y Review, Pricing, & Pictures | U.S. News",
+      "title": "Design Your Model Y | Tesla",
       "type": "search_result",
-      "url": "https://cars.usnews.com/cars-trucks/tesla/model-y"
+      "url": "https://www.tesla.com/modely/design"
+    },
+    {
+      "age": "2 weeks ago",
+      "article": {
+        "author": [
+          {
+            "name": "Jared Gall",
+            "type": "person",
+            "url": "https://www.cars.com/news/editor/jared-gall/"
+          }
+        ],
+        "date": "Nov 18, 2026"
+      },
+      "description": "The 2027 Tesla Model Y is an <strong>electric luxury SUV with a range of up to 355 miles</strong>, and the base rear-drive model is priced from $41,380 (including destination); all-wheel-drive models start at $51,380.",
+      "descriptionLength": 200,
+      "display_url": "cars.com   › home  › news  › how much is the 2027 tesla model y?",
+      "is_live": false,
+      "language": "en",
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/uumebbhdbBWRWzyqhhXHwCXRbeW33Z8khZNtCWGNBEY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTFkZWUxNjkw/MTM2MDc3ODRmYjZj/NzdmZjg0MzNmNDFj/MmNiNjMzOWVjNjIz/NWY5YjUwZTRkMTky/NGYyZjM5Ny93d3cu/Y2Fycy5jb20v",
+        "hostname": "www.cars.com",
+        "netloc": "cars.com",
+        "path": "  › home  › news  › how much is the 2027 tesla model y?",
+        "scheme": "https"
+      },
+      "page_age": "2026-11-18T15:24:59",
+      "position": 6,
+      "profile": {
+        "long_name": "cars.com",
+        "name": "Cars.com"
+      },
+      "site_name": "Cars.com",
+      "sitelinks": [],
+      "snippet": "The 2027 Tesla Model Y is an electric luxury SUV with a range of up to 355 miles , and the base rear-drive model is priced from $41,380 (including destination); all-wheel-drive models start at $51,380.",
+      "subtype": "article",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "logo": false,
+        "original": "https://images.cars.com/cldstatic/wp-content/uploads/tesla-model-y-l-2027-05-exterior--scaled.jpg",
+        "src": "https://imgs.search.brave.com/36QKs7WoZIaojwcnKZwGw_22g5LmEbIQ-9YywiiteM4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuY2Fycy5jb20v/Y2xkc3RhdGljL3dw/LWNvbnRlbnQvdXBs/b2Fkcy90ZXNsYS1t/b2RlbC15LWwtMjAy/Ny0wNS1leHRlcmlv/ci0tc2NhbGVkLmpw/Zw"
+      },
+      "title": "How Much Is the 2027 Tesla Model Y? | Cars.com",
+      "type": "search_result",
+      "url": "https://www.cars.com/articles/how-much-is-the-2027-tesla-model-y-531447/"
     },
     {
       "age": "October 20, 2026",
@@ -1373,82 +1349,72 @@
       "url": "https://www.motortrend.com/cars/tesla/model-y"
     },
     {
-      "age": "2 weeks ago",
-      "article": {
-        "author": [
-          {
-            "name": "Jared Gall",
-            "type": "person",
-            "url": "https://www.cars.com/news/editor/jared-gall/"
-          }
-        ],
-        "date": "Nov 18, 2026"
-      },
-      "description": "The 2027 Tesla Model Y is an <strong>electric luxury SUV with a range of up to 355 miles</strong>, and the base rear-drive model is priced from $41,380 (including destination); all-wheel-drive models start at $51,380.",
-      "descriptionLength": 200,
-      "display_url": "cars.com   › home  › news  › how much is the 2027 tesla model y?",
+      "age": "March 31, 2026",
+      "description": "I was able to drive for hours and hours without range anxiety, unlike some other EVs I&#x27;ve sampled. This Model Y trim has an EPA-estimated range of 327 miles, though the rear-wheel-drive version can go up to 357 miles with a full battery. And when it came time to charge, visiting the closest Tesla Supercharger station made it a quick and easy process.",
+      "descriptionLength": 154,
+      "display_url": "cars.usnews.com   › tesla  › 2026 tesla model y",
       "is_live": false,
       "language": "en",
       "meta_url": {
-        "favicon": "https://imgs.search.brave.com/uumebbhdbBWRWzyqhhXHwCXRbeW33Z8khZNtCWGNBEY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTFkZWUxNjkw/MTM2MDc3ODRmYjZj/NzdmZjg0MzNmNDFj/MmNiNjMzOWVjNjIz/NWY5YjUwZTRkMTky/NGYyZjM5Ny93d3cu/Y2Fycy5jb20v",
-        "hostname": "www.cars.com",
-        "netloc": "cars.com",
-        "path": "  › home  › news  › how much is the 2027 tesla model y?",
+        "favicon": "https://imgs.search.brave.com/6Whdx_udkU71WLCelNP2q0R-4OTyLYrHjSVQlygnbDg/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZDhhNGMzNzBl/ZmQ2MGQ2MWEyZmZh/ZTYxN2YwZDQ1NzM5/ZjRiOWQ1ODkyMGJi/ZWQ2ZmY1NDJlNGJm/MTE2YzdiNy9jYXJz/LnVzbmV3cy5jb20v",
+        "hostname": "cars.usnews.com",
+        "netloc": "cars.usnews.com",
+        "path": "  › tesla  › 2026 tesla model y",
         "scheme": "https"
       },
-      "page_age": "2026-11-18T15:24:59",
+      "page_age": "2026-03-31T18:47:50",
       "position": 8,
-      "profile": {
-        "long_name": "cars.com",
-        "name": "Cars.com"
+      "product": {
+        "description": "See our expert review on the 2026 <strong>Tesla</strong> <strong>Model</strong> <strong>Y</strong> and where it ranks among other                 luxury electric SUVs. Research the ratings, prices, pictures, MPG and more.",
+        "name": "2026 Tesla Model Y",
+        "offers": [
+          {
+            "price": "39990.0",
+            "priceCurrency": "USD",
+            "url": "https://cars.usnews.com/cars-trucks/tesla/model-y"
+          }
+        ],
+        "price": "39990.0",
+        "thumbnail": {
+          "is_tripadvisor": false,
+          "original": "https://www.usnews.com/object/image/0000019c-fc1b-d4f2-a1bd-fd5bef750000/usnpx-2026teslamodely-angularfront-zd.jpg?update-time=1773756215134&size=responsiveGallery&format=webp",
+          "src": "https://imgs.search.brave.com/Fv5etclqnMGpcKRBbrgULNslU-v5lb5FVtY0bQbwMOU/rs:fit:360:283:1:0/g:ce/aHR0cHM6Ly93d3cu/dXNuZXdzLmNvbS9v/YmplY3QvaW1hZ2Uv/MDAwMDAxOWMtZmMx/Yi1kNGYyLWExYmQt/ZmQ1YmVmNzUwMDAw/L3VzbnB4LTIwMjZ0/ZXNsYW1vZGVseS1h/bmd1bGFyZnJvbnQt/emQuanBnP3VwZGF0/ZS10aW1lPTE3NzM3/NTYyMTUxMzQmc2l6/ZT1yZXNwb25zaXZl/R2FsbGVyeSZmb3Jt/YXQ9d2VicA"
+        },
+        "type": "Product",
+        "url": "https://cars.usnews.com/cars-trucks/tesla/model-y"
       },
-      "site_name": "Cars.com",
+      "profile": {
+        "long_name": "cars.usnews.com",
+        "name": "U.S. News"
+      },
+      "review": {
+        "description": "See our expert review on the 2026 <strong>Tesla</strong> <strong>Model</strong> <strong>Y</strong> and where it ranks among other luxury electric SUVs. Research the ratings, prices, pictures, MPG and more. See our expert review on the 2026 <strong>Tesla</strong> <strong>Model</strong> <strong>Y</strong> and where it ranks among other                 luxury electric SUVs. Research the ratings, prices, pictures, MPG and more. 2026 <strong>Tesla</strong> <strong>Model</strong> <strong>Y</strong> Review, Pricing, and Specs",
+        "name": "2026 Tesla Model Y",
+        "rating": {
+          "bestRating": 10,
+          "is_tripadvisor": false,
+          "ratingValue": 8.6
+        },
+        "thumbnail": {
+          "is_tripadvisor": false,
+          "original": "https://www.usnews.com/object/image/0000019c-fc1b-d4f2-a1bd-fd5bef750000/usnpx-2026teslamodely-angularfront-zd.jpg?update-time=1773756215134&size=responsiveGallery&format=webp",
+          "src": "https://imgs.search.brave.com/Fv5etclqnMGpcKRBbrgULNslU-v5lb5FVtY0bQbwMOU/rs:fit:360:283:1:0/g:ce/aHR0cHM6Ly93d3cu/dXNuZXdzLmNvbS9v/YmplY3QvaW1hZ2Uv/MDAwMDAxOWMtZmMx/Yi1kNGYyLWExYmQt/ZmQ1YmVmNzUwMDAw/L3VzbnB4LTIwMjZ0/ZXNsYW1vZGVseS1h/bmd1bGFyZnJvbnQt/emQuanBnP3VwZGF0/ZS10aW1lPTE3NzM3/NTYyMTUxMzQmc2l6/ZT1yZXNwb25zaXZl/R2FsbGVyeSZmb3Jt/YXQ9d2VicA"
+        },
+        "type": "Review"
+      },
+      "site_name": "U.S. News",
       "sitelinks": [],
-      "snippet": "The 2027 Tesla Model Y is an electric luxury SUV with a range of up to 355 miles , and the base rear-drive model is priced from $41,380 (including destination); all-wheel-drive models start at $51,380.",
-      "subtype": "article",
+      "snippet": "I was able to drive for hours and hours without range anxiety, unlike some other EVs I've sampled. This Model Y trim has an EPA-estimated range of 327 miles, though the rear-wheel-drive version can go up to 357 miles with a full battery. And when it came time to charge, visiting the closest Tesla Supercharger station made it a quick and easy process.",
+      "subtype": "product",
       "thumbnail": {
         "is_tripadvisor": false,
         "logo": false,
-        "original": "https://images.cars.com/cldstatic/wp-content/uploads/tesla-model-y-l-2027-05-exterior--scaled.jpg",
-        "src": "https://imgs.search.brave.com/36QKs7WoZIaojwcnKZwGw_22g5LmEbIQ-9YywiiteM4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuY2Fycy5jb20v/Y2xkc3RhdGljL3dw/LWNvbnRlbnQvdXBs/b2Fkcy90ZXNsYS1t/b2RlbC15LWwtMjAy/Ny0wNS1leHRlcmlv/ci0tc2NhbGVkLmpw/Zw"
+        "original": "https://www.usnews.com/object/image/0000019c-fc1b-d4f2-a1bd-fd5bef750000/usnpx-2026teslamodely-angularfront-zd.jpg?update-time=1773756215134&size=responsiveGallery&format=webp",
+        "src": "https://imgs.search.brave.com/uNTrw1CnfTD6j3YC5g37ZCCYkXOZ9onhUNVBHOk1zKI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/dXNuZXdzLmNvbS9v/YmplY3QvaW1hZ2Uv/MDAwMDAxOWMtZmMx/Yi1kNGYyLWExYmQt/ZmQ1YmVmNzUwMDAw/L3VzbnB4LTIwMjZ0/ZXNsYW1vZGVseS1h/bmd1bGFyZnJvbnQt/emQuanBnP3VwZGF0/ZS10aW1lPTE3NzM3/NTYyMTUxMzQmc2l6/ZT1yZXNwb25zaXZl/R2FsbGVyeSZmb3Jt/YXQ9d2VicA"
       },
-      "title": "How Much Is the 2027 Tesla Model Y? | Cars.com",
+      "title": "2026 Tesla Model Y Review, Pricing, & Pictures | U.S. News",
       "type": "search_result",
-      "url": "https://www.cars.com/articles/how-much-is-the-2027-tesla-model-y-531447/"
-    },
-    {
-      "age": "October 16, 2026",
-      "description": "If your Model Y was produced in 2020-2024, watch the Meet Your Tesla video series for Model Y produced in 2020-2024.",
-      "descriptionLength": 106,
-      "display_url": "tesla.com   › home  › meet your model y",
-      "is_live": false,
-      "language": "en",
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/GGR__RXNQzncAkOBJ29ZLZtw8B61VZwazR_d77fRRcc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTg0ZmZmMDQ4/ZDZjZDdlYWY0OWM1/MGNkNjk0YmY0ZTYx/N2FlMmZlYjUwNDhk/MDUwYzQ2MzhjYmE0/YzkzM2IzNi93d3cu/dGVzbGEuY29tLw",
-        "hostname": "www.tesla.com",
-        "netloc": "tesla.com",
-        "path": "  › home  › meet your model y",
-        "scheme": "https"
-      },
-      "page_age": "2026-10-16T01:37:38",
-      "position": 9,
-      "profile": {
-        "long_name": "tesla.com",
-        "name": "Tesla"
-      },
-      "site_name": "Tesla",
-      "sitelinks": [],
-      "snippet": "If your Model Y was produced in 2020-2024, watch the Meet Your Tesla video series for Model Y produced in 2020-2024.",
-      "subtype": "generic",
-      "thumbnail": {
-        "is_tripadvisor": false,
-        "logo": true,
-        "original": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/tesla-logo-thumbnail.jpg",
-        "src": "https://imgs.search.brave.com/bKnDVp8FLBzVp7NcaS0uUSTEub2EvRAdfLBDRx-kqWc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kaWdp/dGFsYXNzZXRzLnRl/c2xhLmNvbS90ZXNs/YS1jb250ZW50cy9p/bWFnZS91cGxvYWQv/Zl9hdXRvLHFfYXV0/by90ZXNsYS1sb2dv/LXRodW1ibmFpbC5q/cGc"
-      },
-      "title": "Meet Your Model Y | Tesla",
-      "type": "search_result",
-      "url": "https://www.tesla.com/support/meet-your-tesla/model-y"
+      "url": "https://cars.usnews.com/cars-trucks/tesla/model-y"
     },
     {
       "age": "3 weeks ago",
@@ -1486,7 +1452,7 @@
         "scheme": "https"
       },
       "page_age": "2026-11-09T11:40:00",
-      "position": 10,
+      "position": 9,
       "profile": {
         "long_name": "motortrend.com",
         "name": "MotorTrend"
@@ -1512,6 +1478,72 @@
           "src": "https://imgs.search.brave.com/sgJvLNmgqxWxhYgOeX9_8-aYZsBYt78_T0mEIC8Ek8o/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9oaXBz/LmhlYXJzdGFwcHMu/Y29tL2htZy1wcm9k/L2ltYWdlcy8xMzBi/MjJlNy1jY2M5LTRk/NGItYTUwMi05N2Jh/OTNmYWY3OTIuanBn"
         }
       }
+    },
+    {
+      "description": "View detailed specs, features and options for all the 2026 Tesla Model Y configurations and trims at U.S. News &amp; World Report.",
+      "descriptionLength": 126,
+      "display_url": "cars.usnews.com   › tesla  › 2026 tesla model y",
+      "is_live": false,
+      "language": "en",
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/6Whdx_udkU71WLCelNP2q0R-4OTyLYrHjSVQlygnbDg/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZDhhNGMzNzBl/ZmQ2MGQ2MWEyZmZh/ZTYxN2YwZDQ1NzM5/ZjRiOWQ1ODkyMGJi/ZWQ2ZmY1NDJlNGJm/MTE2YzdiNy9jYXJz/LnVzbmV3cy5jb20v",
+        "hostname": "cars.usnews.com",
+        "netloc": "cars.usnews.com",
+        "path": "  › tesla  › 2026 tesla model y",
+        "scheme": "https"
+      },
+      "position": 10,
+      "profile": {
+        "long_name": "cars.usnews.com",
+        "name": "U.S. News"
+      },
+      "site_name": "U.S. News",
+      "sitelinks": [],
+      "snippet": "View detailed specs, features and options for all the 2026 Tesla Model Y configurations and trims at U.S. News & World Report.",
+      "subtype": "generic",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "logo": false,
+        "original": "https://www.usnews.com/object/image/0000019c-fc1b-d4f2-a1bd-fd5bef750000/usnpx-2026teslamodely-angularfront-zd.jpg?update-time=1773756215134&amp;size=responsiveGallery&amp;format=webp",
+        "src": "https://imgs.search.brave.com/80niruQm4wUrYM8wVX65ZbxJ0YTSZE4IAYGrPDyTyfA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/dXNuZXdzLmNvbS9v/YmplY3QvaW1hZ2Uv/MDAwMDAxOWMtZmMx/Yi1kNGYyLWExYmQt/ZmQ1YmVmNzUwMDAw/L3VzbnB4LTIwMjZ0/ZXNsYW1vZGVseS1h/bmd1bGFyZnJvbnQt/emQuanBnP3VwZGF0/ZS10aW1lPTE3NzM3/NTYyMTUxMzQmYW1w/O3NpemU9cmVzcG9u/c2l2ZUdhbGxlcnkm/YW1wO2Zvcm1hdD13/ZWJw"
+      },
+      "title": "2026 Tesla Model Y Configurations & Trims | U.S. News",
+      "type": "search_result",
+      "url": "https://cars.usnews.com/cars-trucks/tesla/model-y/specs"
+    },
+    {
+      "age": "October 16, 2026",
+      "description": "If your Model Y was produced in 2020-2024, watch the Meet Your Tesla video series for Model Y produced in 2020-2024.",
+      "descriptionLength": 106,
+      "display_url": "tesla.com   › home  › meet your model y",
+      "is_live": false,
+      "language": "en",
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/GGR__RXNQzncAkOBJ29ZLZtw8B61VZwazR_d77fRRcc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTg0ZmZmMDQ4/ZDZjZDdlYWY0OWM1/MGNkNjk0YmY0ZTYx/N2FlMmZlYjUwNDhk/MDUwYzQ2MzhjYmE0/YzkzM2IzNi93d3cu/dGVzbGEuY29tLw",
+        "hostname": "www.tesla.com",
+        "netloc": "tesla.com",
+        "path": "  › home  › meet your model y",
+        "scheme": "https"
+      },
+      "page_age": "2026-10-16T01:37:38",
+      "position": 11,
+      "profile": {
+        "long_name": "tesla.com",
+        "name": "Tesla"
+      },
+      "site_name": "Tesla",
+      "sitelinks": [],
+      "snippet": "If your Model Y was produced in 2020-2024, watch the Meet Your Tesla video series for Model Y produced in 2020-2024.",
+      "subtype": "generic",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "logo": true,
+        "original": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/tesla-logo-thumbnail.jpg",
+        "src": "https://imgs.search.brave.com/bKnDVp8FLBzVp7NcaS0uUSTEub2EvRAdfLBDRx-kqWc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kaWdp/dGFsYXNzZXRzLnRl/c2xhLmNvbS90ZXNs/YS1jb250ZW50cy9p/bWFnZS91cGxvYWQv/Zl9hdXRvLHFfYXV0/by90ZXNsYS1sb2dv/LXRodW1ibmFpbC5q/cGc"
+      },
+      "title": "Meet Your Model Y | Tesla",
+      "type": "search_result",
+      "url": "https://www.tesla.com/support/meet-your-tesla/model-y"
     },
     {
       "age": "2 weeks ago",
@@ -1584,7 +1616,7 @@
         "scheme": "https"
       },
       "page_age": "2026-11-17T00:00:00",
-      "position": 11,
+      "position": 12,
       "product": {
         "name": "2027 Tesla Model Y Expert Review",
         "offers": [
@@ -1635,38 +1667,6 @@
       "title": "2027 Tesla Model Y Price, Reviews, Pictures & More | Kelley Blue Book",
       "type": "search_result",
       "url": "https://www.kbb.com/tesla/model-y/"
-    },
-    {
-      "description": "View detailed specs, features and options for all the 2026 Tesla Model Y configurations and trims at U.S. News &amp; World Report.",
-      "descriptionLength": 126,
-      "display_url": "cars.usnews.com   › tesla  › 2026 tesla model y",
-      "is_live": false,
-      "language": "en",
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/6Whdx_udkU71WLCelNP2q0R-4OTyLYrHjSVQlygnbDg/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZDhhNGMzNzBl/ZmQ2MGQ2MWEyZmZh/ZTYxN2YwZDQ1NzM5/ZjRiOWQ1ODkyMGJi/ZWQ2ZmY1NDJlNGJm/MTE2YzdiNy9jYXJz/LnVzbmV3cy5jb20v",
-        "hostname": "cars.usnews.com",
-        "netloc": "cars.usnews.com",
-        "path": "  › tesla  › 2026 tesla model y",
-        "scheme": "https"
-      },
-      "position": 12,
-      "profile": {
-        "long_name": "cars.usnews.com",
-        "name": "U.S. News"
-      },
-      "site_name": "U.S. News",
-      "sitelinks": [],
-      "snippet": "View detailed specs, features and options for all the 2026 Tesla Model Y configurations and trims at U.S. News & World Report.",
-      "subtype": "generic",
-      "thumbnail": {
-        "is_tripadvisor": false,
-        "logo": false,
-        "original": "https://www.usnews.com/object/image/0000019c-fc1b-d4f2-a1bd-fd5bef750000/usnpx-2026teslamodely-angularfront-zd.jpg?update-time=1773756215134&amp;size=responsiveGallery&amp;format=webp",
-        "src": "https://imgs.search.brave.com/80niruQm4wUrYM8wVX65ZbxJ0YTSZE4IAYGrPDyTyfA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/dXNuZXdzLmNvbS9v/YmplY3QvaW1hZ2Uv/MDAwMDAxOWMtZmMx/Yi1kNGYyLWExYmQt/ZmQ1YmVmNzUwMDAw/L3VzbnB4LTIwMjZ0/ZXNsYW1vZGVseS1h/bmd1bGFyZnJvbnQt/emQuanBnP3VwZGF0/ZS10aW1lPTE3NzM3/NTYyMTUxMzQmYW1w/O3NpemU9cmVzcG9u/c2l2ZUdhbGxlcnkm/YW1wO2Zvcm1hdD13/ZWJw"
-      },
-      "title": "2026 Tesla Model Y Configurations & Trims | U.S. News",
-      "type": "search_result",
-      "url": "https://cars.usnews.com/cars-trucks/tesla/model-y/specs"
     },
     {
       "age": "October 25, 2026",
@@ -1722,6 +1722,40 @@
       "url": "https://www.edmunds.com/car-news/2026-tesla-model-y-full-rating-review.html"
     },
     {
+      "age": "October 20, 2026",
+      "description": "Record notable events while driving or capture any suspicious behavior near your parked and locked vehicle · 1 Prices listed do not include Destination and Order Fees, taxes and other fees. Vehicle shown has upgrades that will increase the price. Subject to change. Prices including the Destination and Order fees but excluding taxes and other fees are as follows: Model 3 Rear-Wheel Drive starts at $38,630, Model Y Rear-Wheel Drive starts at $41,630, Cybertruck Dual Motor All-Wheel Drive starts at $84,735.",
+      "descriptionLength": 133,
+      "display_url": "tesla.com › compare",
+      "is_live": false,
+      "language": "en",
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/GGR__RXNQzncAkOBJ29ZLZtw8B61VZwazR_d77fRRcc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTg0ZmZmMDQ4/ZDZjZDdlYWY0OWM1/MGNkNjk0YmY0ZTYx/N2FlMmZlYjUwNDhk/MDUwYzQ2MzhjYmE0/YzkzM2IzNi93d3cu/dGVzbGEuY29tLw",
+        "hostname": "www.tesla.com",
+        "netloc": "tesla.com",
+        "path": "› compare",
+        "scheme": "https"
+      },
+      "page_age": "2026-10-20T19:19:41",
+      "position": 14,
+      "profile": {
+        "long_name": "tesla.com",
+        "name": "Tesla"
+      },
+      "site_name": "Tesla",
+      "sitelinks": [],
+      "snippet": "Record notable events while driving or capture any suspicious behavior near your parked and locked vehicle · 1 Prices listed do not include Destination and Order Fees, taxes and other fees. Vehicle shown has upgrades that will increase the price. Subject to change. Prices including the Destination and Order fees but excluding taxes and other fees are as follows: Model 3 Rear-Wheel Drive starts at $38,630, Model Y Rear-Wheel Drive starts at $41,630, Cybertruck Dual Motor All-Wheel Drive starts at $84,735.",
+      "subtype": "generic",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "logo": false,
+        "original": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Social-Image-Day-Hero-Cybertruck-NA-EMEA.jpg",
+        "src": "https://imgs.search.brave.com/yka8XgWiqYA6fqpP1GJrF4HDcSfx3h0wkBV9GbKmyS8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kaWdp/dGFsYXNzZXRzLnRl/c2xhLmNvbS90ZXNs/YS1jb250ZW50cy9p/bWFnZS91cGxvYWQv/Zl9hdXRvLHFfYXV0/by9Ib21lcGFnZS1T/b2NpYWwtSW1hZ2Ut/RGF5LUhlcm8tQ3li/ZXJ0cnVjay1OQS1F/TUVBLmpwZw"
+      },
+      "title": "Compare Model 3, Model Y and Cybertruck",
+      "type": "search_result",
+      "url": "https://www.tesla.com/compare"
+    },
+    {
       "age": "2 weeks ago",
       "description": "Elon Musk says Tesla will build a Model Y with <strong>no steering wheel or pedals for 6 or 7 people</strong>. Only 10% of US buyers want a car they can&#x27;t drive.",
       "descriptionLength": 144,
@@ -1736,7 +1770,7 @@
         "scheme": "https"
       },
       "page_age": "2026-11-19T13:59:12",
-      "position": 14,
+      "position": 15,
       "profile": {
         "long_name": "electrek.co",
         "name": "Electrek"
@@ -1756,6 +1790,122 @@
       "url": "https://electrek.co/2026/11/19/musk-tesla-model-y-no-steering-wheel-7-seat/"
     },
     {
+      "age": "1 day ago",
+      "description": "Unlike the Roadster, though, it&#x27;s a <strong>mid-size electric SUV that seats five</strong>, so you can bring the whole family along for the ride. And all for a sum that won&#x27;t threaten to break up said family, particularly after Tesla slashed $4500 from the ...",
+      "descriptionLength": 110,
+      "display_url": "carexpert.com.au   › home  › car reviews  › tesla  › model y  › reviews",
+      "faq": {
+        "items": [
+          {
+            "answer": "Sitting atop the Model Y range, the Performance is priced from $84,900 before on-road costs. I say 'from' because that figure only applies to Pearl White examples with a black interior. Alternative exterior colours – now including Glacier Blue – command a $1500-2600 premium, while the new Zen Grey interior costs an additional $1500. The car tested here features a now-defunct interior colourway. Tesla-branded charging equipment and a Full Self-Driving (Supervised) subscription also come at an extra cost, should either take your fancy. So, all up, buyers should expect to part with at least $95,000 drive-away. That seems almost reasonable compared to the US$50,000 (A$72,000) deposit required for a Roadster, but it makes less sense when you consider the prices of rival high-performance electric SUVs. The 440kW/720Nm Leapmotor C10 AWD Sports+, for example, retails for $53,888 before on-road costs – some $31,000 cheaper than Tesla's flagship. It's a similar story with the Xpeng G6 Performance ($63,800) and BYD Sealion 7 Performance ($63,990), both of which undercut the Model Y Performance by more than $20,000 despite offering comparable straight-line performance. Even the more premium Zeekr 7X Performance ($72,900) and Polestar 4 Dual Motor ($81,750) are cheaper, with savings of $12,000 and $3150 respectively. But wait, there's more. The MG IM6 Performance, which is marginally quicker to 100km/h than the Tesla, is currently available from $74,990 drive-away. That's a lot of bang-for-buck elsewhere, so the Model Y Performance can't afford to be flawed.",
+            "meta_url": {
+              "favicon": "https://imgs.search.brave.com/gog18hruaQUpo5RRiFrHhS45HVJItBzWCpNumCR7t6E/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvM2JmY2U3MjIx/NzNhNWJkNDA1MmRm/NWJjNDU4MTUxYjk3/ODg1ZjYzMGZiNTJj/OTU5YzA1OWQ1MzY3/NDBlNDMyYy93d3cu/Y2FyZXhwZXJ0LmNv/bS5hdS8",
+              "hostname": "www.carexpert.com.au",
+              "netloc": "carexpert.com.au",
+              "path": "  › home  › car reviews  › tesla  › model y  › reviews",
+              "scheme": "https"
+            },
+            "question": "How much does the Tesla Model Y cost?",
+            "title": "2027 Tesla Model Y review | CarExpert",
+            "url": "https://www.carexpert.com.au/car-reviews/2027-tesla-model-y-review"
+          },
+          {
+            "answer": "The updated Model Y Performance brings the same 343kW electric powertrain as the Model 3 Performance, and is claimed to accelerate from 0-100km/h in 3.5 seconds – only 0.2 seconds slower than its sedan sibling – on its way to a 250km/h top speed. With an 85kWh battery, the Model Y Performance can travel up to 580km (claimed) on a single charge – just 20km less than the Long Range version and a 52km improvement over the Model 3 Performance. And while several competing EVs including the Zeekr 7X and Ford Mustang Mach-E now promise more than 600km of range, Model Y owners benefit from unrestricted access to Tesla's extensive network of Superchargers, which is a major ownership advantage given the shortcomings of Australia's broader public charging infrastructure. As such, the Model Y is arguably best suited to longer journeys, even in Performance guise.",
+            "meta_url": {
+              "favicon": "https://imgs.search.brave.com/gog18hruaQUpo5RRiFrHhS45HVJItBzWCpNumCR7t6E/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvM2JmY2U3MjIx/NzNhNWJkNDA1MmRm/NWJjNDU4MTUxYjk3/ODg1ZjYzMGZiNTJj/OTU5YzA1OWQ1MzY3/NDBlNDMyYy93d3cu/Y2FyZXhwZXJ0LmNv/bS5hdS8",
+              "hostname": "www.carexpert.com.au",
+              "netloc": "carexpert.com.au",
+              "path": "  › home  › car reviews  › tesla  › model y  › reviews",
+              "scheme": "https"
+            },
+            "question": "What's under the bonnet?",
+            "title": "2027 Tesla Model Y review | CarExpert",
+            "url": "https://www.carexpert.com.au/car-reviews/2027-tesla-model-y-review"
+          },
+          {
+            "answer": "Several subtle styling and equipment changes distinguish the Performance from lesser Model Y variants, most notably larger 21-inch alloy wheels, unique front and rear bumpers, and sportier seats. 2027 Tesla Model Y Premium RWD equipment highlights: 19-inch ‘Crossflow’ wheels; Full-width LED front and rear lights; Automatic high-beam; Acoustic glass with UV protection; Power-folding, auto-dimming and heated side mirrors; Ambient interior lighting; Panoramic glass roof; Black leatherette seat upholstery; 14-way power-adjustable front seats; Heating; Ventilation; 16-inch infotainment touchscreen; Sentry Mode and built-in dashcam; Over-the-air software updates; Wireless smartphone chargers x 2; Power-reclining rear seats; Heated rear seats; 8.0-inch rear touchscreen; incl. support for two Bluetooth headsets; 9-speaker sound system; Dog Mode (maintains cabin temperature); Power tailgate; Powershare vehicle-to-load (V2L) capability – requires Tesla Outlet Adapter ($145). Model Y Premium Long Range AWD adds: 15+1-speaker sound system. Model Y L Premium AWD adds: 19-inch ‘Machina 2.0’ alloy wheels with removable aero covers; Adaptive suspension; Second-row captain's chairs; Power adjustment; Heating; Ventilation; Powered armrests; Third-row seats x 2; Heating; Power-folding; Third-row air vents; Third-row USB-C outlets x 2; 19-speaker sound system. Model Y Performance adds (over Premium Long Range AWD): 21-inch ‘Arachnid’ alloy wheels; Red brake calipers; Adaptive suspension; Unique front and rear bumpers; Black mirror caps; Carbon-fibre rear spoiler; Carbon-fibre interior trim; Front sports seats; Thigh extenders; Heating; Ventilation; Position memory; Aluminium pedals.",
+            "meta_url": {
+              "favicon": "https://imgs.search.brave.com/gog18hruaQUpo5RRiFrHhS45HVJItBzWCpNumCR7t6E/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvM2JmY2U3MjIx/NzNhNWJkNDA1MmRm/NWJjNDU4MTUxYjk3/ODg1ZjYzMGZiNTJj/OTU5YzA1OWQ1MzY3/NDBlNDMyYy93d3cu/Y2FyZXhwZXJ0LmNv/bS5hdS8",
+              "hostname": "www.carexpert.com.au",
+              "netloc": "carexpert.com.au",
+              "path": "  › home  › car reviews  › tesla  › model y  › reviews",
+              "scheme": "https"
+            },
+            "question": "What do you get?",
+            "title": "2027 Tesla Model Y review | CarExpert",
+            "url": "https://www.carexpert.com.au/car-reviews/2027-tesla-model-y-review"
+          },
+          {
+            "answer": "All five-seat, two-row variants of the Model Y built from February 2025 onwards come with a full five-star ANCAP safety rating, based on testing conducted by sister authority Euro NCAP. Standard safety features include: 7 airbags incl. front-centre airbag; Autonomous emergency braking (AEB); Forward, reverse; Car, pedestrian, cyclist detection; Junction assist; Tesla Autopilot; Adaptive cruise control; Autosteer; Blind-spot assist; Lane-keep assist; Front, side and reverse parking cameras; Front, rear parking sensors; Tyre pressure monitoring; Intelligent speed limiter. Full Self-Driving (Supervised) is available for an additional charge of $149 per month.",
+            "meta_url": {
+              "favicon": "https://imgs.search.brave.com/gog18hruaQUpo5RRiFrHhS45HVJItBzWCpNumCR7t6E/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvM2JmY2U3MjIx/NzNhNWJkNDA1MmRm/NWJjNDU4MTUxYjk3/ODg1ZjYzMGZiNTJj/OTU5YzA1OWQ1MzY3/NDBlNDMyYy93d3cu/Y2FyZXhwZXJ0LmNv/bS5hdS8",
+              "hostname": "www.carexpert.com.au",
+              "netloc": "carexpert.com.au",
+              "path": "  › home  › car reviews  › tesla  › model y  › reviews",
+              "scheme": "https"
+            },
+            "question": "Is the Tesla Model Y safe?",
+            "title": "2027 Tesla Model Y review | CarExpert",
+            "url": "https://www.carexpert.com.au/car-reviews/2027-tesla-model-y-review"
+          },
+          {
+            "answer": "Tesla Australia backs its vehicles with a five-year, unlimited-kilometre warranty, which is pretty much the baseline these days. However, the brand's approach to maintenance is a little more out there. In place of set service intervals, Tesla subscribes to condition-based servicing, using remote diagnostics to alert owners when their vehicle needs attention. Tesla recommends having the air-conditioning filters changed every two years, as well as rotating the tyres every 10,000km. The Model Y will also need to have its brake fluid checked every four years. Full Self-Driving (Supervised) is no longer available to buy outright, with customers required to enter into a subscription priced at $149 per month. Earlier this year, Tesla announced a new guaranteed future value (GFV) program in Australia for eligible customers financing a new Model Y or Model 3 through local finance company Driva. The program gives buyers a pre-determined future resale value for their new Tesla based on customer-agreed parameters including loan term and annual mileage. It isn't available to rideshare drivers.",
+            "meta_url": {
+              "favicon": "https://imgs.search.brave.com/gog18hruaQUpo5RRiFrHhS45HVJItBzWCpNumCR7t6E/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvM2JmY2U3MjIx/NzNhNWJkNDA1MmRm/NWJjNDU4MTUxYjk3/ODg1ZjYzMGZiNTJj/OTU5YzA1OWQ1MzY3/NDBlNDMyYy93d3cu/Y2FyZXhwZXJ0LmNv/bS5hdS8",
+              "hostname": "www.carexpert.com.au",
+              "netloc": "carexpert.com.au",
+              "path": "  › home  › car reviews  › tesla  › model y  › reviews",
+              "scheme": "https"
+            },
+            "question": "How much does the Tesla Model Y cost to run?",
+            "title": "2027 Tesla Model Y review | CarExpert",
+            "url": "https://www.carexpert.com.au/car-reviews/2027-tesla-model-y-review"
+          }
+        ]
+      },
+      "is_live": false,
+      "language": "en",
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/gog18hruaQUpo5RRiFrHhS45HVJItBzWCpNumCR7t6E/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvM2JmY2U3MjIx/NzNhNWJkNDA1MmRm/NWJjNDU4MTUxYjk3/ODg1ZjYzMGZiNTJj/OTU5YzA1OWQ1MzY3/NDBlNDMyYy93d3cu/Y2FyZXhwZXJ0LmNv/bS5hdS8",
+        "hostname": "www.carexpert.com.au",
+        "netloc": "carexpert.com.au",
+        "path": "  › home  › car reviews  › tesla  › model y  › reviews",
+        "scheme": "https"
+      },
+      "organization": {
+        "contactPoints": [],
+        "name": "CarExpert.com.au",
+        "type": "organization"
+      },
+      "page_age": "2026-12-01T03:18:03",
+      "position": 16,
+      "profile": {
+        "long_name": "carexpert.com.au",
+        "name": "CarExpert"
+      },
+      "site_name": "CarExpert",
+      "sitelinks": [],
+      "snippet": "Unlike the Roadster, though, it's a mid-size electric SUV that seats five , so you can bring the whole family along for the ride. And all for a sum that won't threaten to break up said family, particularly after Tesla slashed $4500 from the ...",
+      "subtype": "faq",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "logo": false,
+        "original": "https://images.carexpert.com.au/crop/1200/630/cms/v1/media/2026-tesla-model-y-performance-hero.jpg",
+        "src": "https://imgs.search.brave.com/rbtDEF9-GmBLZSDKgfKml4S12ewgVPLog_cw41EORPQ/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuY2FyZXhwZXJ0/LmNvbS5hdS9jcm9w/LzEyMDAvNjMwL2Nt/cy92MS9tZWRpYS8y/MDI2LXRlc2xhLW1v/ZGVsLXktcGVyZm9y/bWFuY2UtaGVyby5q/cGc"
+      },
+      "title": "2027 Tesla Model Y review | CarExpert",
+      "type": "search_result",
+      "url": "https://www.carexpert.com.au/car-reviews/2027-tesla-model-y-review",
+      "video": {
+        "duration": "27:49",
+        "thumbnail": {
+          "is_tripadvisor": false,
+          "original": "https://cdn.jwplayer.com/v2/media/hvKe7UeL/poster.jpg?width=1280",
+          "src": "https://imgs.search.brave.com/dEK4OgkI3KaPWrnZd75ZdENuTtOHO0IO75fDOO0jiGI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/andwbGF5ZXIuY29t/L3YyL21lZGlhL2h2/S2U3VWVML3Bvc3Rl/ci5qcGc_d2lkdGg9/MTI4MA"
+        }
+      }
+    },
+    {
       "age": "March 21, 2026",
       "description": "This year, the previously available Standard Range battery pack has been discontinued. Tesla hasn&#x27;t made any other major changes to the Model Y for 2025, but <strong>a significantly revised version launches as a 2026 model</strong>.",
       "descriptionLength": 139,
@@ -1770,7 +1920,7 @@
         "scheme": "https"
       },
       "page_age": "2026-03-21T18:30:24",
-      "position": 15,
+      "position": 17,
       "product": {
         "description": "Read our 2025 <strong>Tesla</strong> <strong>Model</strong> <strong>Y</strong> review for information on ratings, pricing, specs, and features, and see how this SUV performed in our testing.",
         "name": "2025 Tesla Model Y Reviews",
@@ -1831,40 +1981,6 @@
       }
     },
     {
-      "age": "October 20, 2026",
-      "description": "Record notable events while driving or capture any suspicious behavior near your parked and locked vehicle · 1 Prices listed do not include Destination and Order Fees, taxes and other fees. Vehicle shown has upgrades that will increase the price. Subject to change. Prices including the Destination and Order fees but excluding taxes and other fees are as follows: Model 3 Rear-Wheel Drive starts at $38,630, Model Y Rear-Wheel Drive starts at $41,630, Cybertruck Dual Motor All-Wheel Drive starts at $84,735.",
-      "descriptionLength": 133,
-      "display_url": "tesla.com › compare",
-      "is_live": false,
-      "language": "en",
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/GGR__RXNQzncAkOBJ29ZLZtw8B61VZwazR_d77fRRcc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTg0ZmZmMDQ4/ZDZjZDdlYWY0OWM1/MGNkNjk0YmY0ZTYx/N2FlMmZlYjUwNDhk/MDUwYzQ2MzhjYmE0/YzkzM2IzNi93d3cu/dGVzbGEuY29tLw",
-        "hostname": "www.tesla.com",
-        "netloc": "tesla.com",
-        "path": "› compare",
-        "scheme": "https"
-      },
-      "page_age": "2026-10-20T19:19:41",
-      "position": 16,
-      "profile": {
-        "long_name": "tesla.com",
-        "name": "Tesla"
-      },
-      "site_name": "Tesla",
-      "sitelinks": [],
-      "snippet": "Record notable events while driving or capture any suspicious behavior near your parked and locked vehicle · 1 Prices listed do not include Destination and Order Fees, taxes and other fees. Vehicle shown has upgrades that will increase the price. Subject to change. Prices including the Destination and Order fees but excluding taxes and other fees are as follows: Model 3 Rear-Wheel Drive starts at $38,630, Model Y Rear-Wheel Drive starts at $41,630, Cybertruck Dual Motor All-Wheel Drive starts at $84,735.",
-      "subtype": "generic",
-      "thumbnail": {
-        "is_tripadvisor": false,
-        "logo": false,
-        "original": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Social-Image-Day-Hero-Cybertruck-NA-EMEA.jpg",
-        "src": "https://imgs.search.brave.com/yka8XgWiqYA6fqpP1GJrF4HDcSfx3h0wkBV9GbKmyS8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kaWdp/dGFsYXNzZXRzLnRl/c2xhLmNvbS90ZXNs/YS1jb250ZW50cy9p/bWFnZS91cGxvYWQv/Zl9hdXRvLHFfYXV0/by9Ib21lcGFnZS1T/b2NpYWwtSW1hZ2Ut/RGF5LUhlcm8tQ3li/ZXJ0cnVjay1OQS1F/TUVBLmpwZw"
-      },
-      "title": "Compare Model 3, Model Y and Cybertruck",
-      "type": "search_result",
-      "url": "https://www.tesla.com/compare"
-    },
-    {
       "age": "November 1, 2023",
       "description": "The Model Y is an <strong>electric SUV based on the Model 3.</strong> It&#x27;s quick, agile and doesn&#x27;t consume a drop of gas. It also has the same very distracting control layout and stiff ride. The AWD Long Range has an EPA estimated 326 miles of range. Charging time from near empty is 10 hours on 240 volt, though ...",
       "descriptionLength": 155,
@@ -1879,7 +1995,7 @@
         "scheme": "https"
       },
       "page_age": "2023-11-01T00:00:00",
-      "position": 17,
+      "position": 18,
       "profile": {
         "long_name": "consumerreports.org",
         "name": "Consumer Reports"
@@ -1928,7 +2044,7 @@
         "scheme": "https"
       },
       "page_age": "2026-07-21T11:00:00",
-      "position": 18,
+      "position": 19,
       "profile": {
         "long_name": "motortrend.com",
         "name": "MotorTrend"
@@ -1946,46 +2062,6 @@
       "title": "Which Tesla Model Y Is Actually Worth Buying? We Break Down Every ...",
       "type": "search_result",
       "url": "https://www.motortrend.com/reviews/tesla-model-y-trim-comparison-top-pick"
-    },
-    {
-      "age": "September 30, 2026",
-      "description": "In the heart of the lineup, the <strong>2026 Tesla Model Y Premium all-wheel-drive model</strong> delivers stout power from dual electric motors and a single-speed transmission, so acceleration feels immediate and uninterrupted from neighborhood speeds to highway ...",
-      "descriptionLength": 155,
-      "display_url": "thecarconnection.com   › new cars  › tesla  › tesla model y",
-      "full_title": "2026 Tesla Model Y Review: Prices, Specs, and Photos - The Car Connection",
-      "is_live": false,
-      "language": "en",
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/Fkxp17NNWJ844Sgw8acyq-AUrols_TIKstbmyvscdcc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZGVkZGY0MDgw/ZTJhZDdjNjU1ODVh/ODkxNzRkMWU3NTI0/N2JiNmY4M2U4MjVj/NDk0MDViZTBhZGMx/ZGM3MWEyMC93d3cu/dGhlY2FyY29ubmVj/dGlvbi5jb20v",
-        "hostname": "www.thecarconnection.com",
-        "netloc": "thecarconnection.com",
-        "path": "  › new cars  › tesla  › tesla model y",
-        "scheme": "https"
-      },
-      "organization": {
-        "contactPoints": [],
-        "name": "MH Sub I, LLC dba Internet Brands",
-        "type": "organization"
-      },
-      "page_age": "2026-09-30T20:59:00",
-      "position": 19,
-      "profile": {
-        "long_name": "thecarconnection.com",
-        "name": "The Car Connection"
-      },
-      "site_name": "The Car Connection",
-      "sitelinks": [],
-      "snippet": "In the heart of the lineup, the 2026 Tesla Model Y Premium all-wheel-drive model delivers stout power from dual electric motors and a single-speed transmission, so acceleration feels immediate and uninterrupted from neighborhood speeds to highway ...",
-      "subtype": "generic",
-      "thumbnail": {
-        "is_tripadvisor": false,
-        "logo": false,
-        "original": "https://images.hgmsites.net/lrg/2024-tesla-model-y_100918927_l.webp",
-        "src": "https://imgs.search.brave.com/P4dfarQhkmvf_g3qd5xZkXKkUyT1_7oPFDJcKIXormI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuaGdtc2l0ZXMu/bmV0L2xyZy8yMDI0/LXRlc2xhLW1vZGVs/LXlfMTAwOTE4OTI3/X2wud2VicA"
-      },
-      "title": "2026 Tesla Model Y Review: Prices, Specs, and Photos - The Car ...",
-      "type": "search_result",
-      "url": "https://www.thecarconnection.com/cars/tesla_model-y"
     }
   ],
   "rich_blocks": {
@@ -2010,7 +2086,7 @@
             "data-headline-text": "Value Breakdown for a 2022 Tesla Model Y | CarMax",
             "data-landing-page": "https://www.carmax.com/value/tesla/model-y/2022?adcode=SEMABRAVE&utm_term=nonbrand",
             "data-optimized": true,
-            "data-placement-id": "81c6d6d8-0270-43b1-af2e-c96b7a34a8c9",
+            "data-placement-id": "14ff0804-17b8-42ac-ae02-cb27bacfef7a",
             "data-rewards-value": "0",
             "data-thumbnail": {}
           },
@@ -2036,7 +2112,7 @@
                 "data-headline-text": "Value Breakdown for a 2022 Tesla Model Y | CarMax",
                 "data-landing-page": "https://www.carmax.com/value/tesla/model-y/2022?adcode=SEMABRAVE&utm_term=nonbrand",
                 "data-optimized": true,
-                "data-placement-id": "81c6d6d8-0270-43b1-af2e-c96b7a34a8c9",
+                "data-placement-id": "14ff0804-17b8-42ac-ae02-cb27bacfef7a",
                 "data-rewards-value": "0",
                 "data-thumbnail": {}
               }
@@ -2049,7 +2125,7 @@
             "path": "› value  › tesla  › model-y  › 2022",
             "scheme": "https"
           },
-          "onLoad": "https://search.anonymous.ads.brave.com/v1/search/view?creativeInstanceId=cedf5f17-ea70-4a04-93be-7f3172413a7c&placementId=81c6d6d8-0270-43b1-af2e-c96b7a34a8c9",
+          "onLoad": "https://search.anonymous.ads.brave.com/v1/search/view?creativeInstanceId=cedf5f17-ea70-4a04-93be-7f3172413a7c&placementId=14ff0804-17b8-42ac-ae02-cb27bacfef7a",
           "profile": {
             "img": "https://imgs.search.brave.com/7-3ktOeT0RvH6t63Wkp9FAhy3tgaC-f15_fxvgOMLus/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvODA0MDJkM2My/NGEzNjllOGU2MDlk/MTE1NWM1MTgyOTIz/ZTdmYjJjMmJhY2Y0/YzBiNjQwY2NmYmVl/YWRjYmZhMC93d3cu/Y2FybWF4LmNvbS8",
             "long_name": "carmax.com",
@@ -2059,11 +2135,11 @@
           "reportingAttributes": {
             "ad_display_context": "search",
             "creative_instance_id": "cedf5f17-ea70-4a04-93be-7f3172413a7c",
-            "placement_id": "81c6d6d8-0270-43b1-af2e-c96b7a34a8c9"
+            "placement_id": "14ff0804-17b8-42ac-ae02-cb27bacfef7a"
           },
           "title": "Value Breakdown for a 2022 Tesla Model Y | CarMax",
           "type_display": "simple",
-          "url": "/a/redirect?click_url=https%3A%2F%2Fwww.carmax.com%2Fvalue%2Ftesla%2Fmodel-y%2F2022%3Fadcode%3DSEMABRAVE%26utm_term%3Dnonbrand&placement_id=81c6d6d8-0270-43b1-af2e-c96b7a34a8c9&creative_instance_id=cedf5f17-ea70-4a04-93be-7f3172413a7c&timestamp=1796167267&c_idx=-1&ad_type_display=simple&ad_display_context=search&nonce=e40980f83602933da74d3145cb29bd1e&sig=8ab6e5c11e063d8250f634f0502bd441722acd0140ee0488b4f7cf1be7827b46"
+          "url": "/a/redirect?click_url=https%3A%2F%2Fwww.carmax.com%2Fvalue%2Ftesla%2Fmodel-y%2F2022%3Fadcode%3DSEMABRAVE%26utm_term%3Dnonbrand&placement_id=14ff0804-17b8-42ac-ae02-cb27bacfef7a&creative_instance_id=cedf5f17-ea70-4a04-93be-7f3172413a7c&timestamp=1796170076&c_idx=-1&ad_type_display=simple&ad_display_context=search&nonce=2d5c01324667ec63be87eee65c966ea3&sig=f5b7053072b75b2161eea278d8a4d13e752945bf2deda1b5ab8b785fbc63cfbf"
         }
       ],
       "subtype": "simple",
@@ -2163,7 +2239,7 @@
           "images": [
             {
               "alt": "Tesla_Model_Y_Premium_(Facelift)_–_f_05052026.jpg",
-              "click_url": "/images?q=Tesla+Model+Y&context=W3sic3JjIjoiaHR0cHM6Ly91cGxvYWQud2lraW1lZGlhLm9yZy93aWtpcGVkaWEvY29tbW9ucy90aHVtYi9lL2U3L1Rlc2xhX01vZGVsX1lfUHJlbWl1bV8lMjhGYWNlbGlmdCUyOV8lRTIlODAlOTNfZl8wNTA1MjAyNi5qcGcvNTAwcHgtVGVzbGFfTW9kZWxfWV9QcmVtaXVtXyUyOEZhY2VsaWZ0JTI5XyVFMiU4MCU5M19mXzA1MDUyMDI2LmpwZyIsInRleHQiOiJUZXNsYV9Nb2RlbF9ZX1ByZW1pdW1fKEZhY2VsaWZ0KV_igJNfZl8wNTA1MjAyNi5qcGciLCJwYWdlX3VybCI6Imh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL1Rlc2xhX01vZGVsX1kifV0%3D&sig=2d90583c0297469b3c952a69b86a418fa028aa553541ea0890b4681f6d12e242&nonce=790fcedd4a53e2785fff44dff496c932",
+              "click_url": "/images?q=Tesla+Model+Y&context=W3sic3JjIjoiaHR0cHM6Ly91cGxvYWQud2lraW1lZGlhLm9yZy93aWtpcGVkaWEvY29tbW9ucy90aHVtYi9lL2U3L1Rlc2xhX01vZGVsX1lfUHJlbWl1bV8lMjhGYWNlbGlmdCUyOV8lRTIlODAlOTNfZl8wNTA1MjAyNi5qcGcvNTAwcHgtVGVzbGFfTW9kZWxfWV9QcmVtaXVtXyUyOEZhY2VsaWZ0JTI5XyVFMiU4MCU5M19mXzA1MDUyMDI2LmpwZyIsInRleHQiOiJUZXNsYV9Nb2RlbF9ZX1ByZW1pdW1fKEZhY2VsaWZ0KV_igJNfZl8wNTA1MjAyNi5qcGciLCJwYWdlX3VybCI6Imh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL1Rlc2xhX01vZGVsX1kifV0%3D&sig=2b0f8527800736571d320aa00a21d8987963a999903e80412e1b54835911b899&nonce=8524936d969102498bf87762ca991281",
               "is_tripadvisor": false,
               "logo": false,
               "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Tesla_Model_Y_Premium_%28Facelift%29_%E2%80%93_f_05052026.jpg/500px-Tesla_Model_Y_Premium_%28Facelift%29_%E2%80%93_f_05052026.jpg",
@@ -2171,7 +2247,7 @@
             },
             {
               "alt": "Set of measured drawings of the Tesla Model Y",
-              "click_url": "/images?q=Tesla+Model+Y&context=W3sic3JjIjoiaHR0cHM6Ly9jZG4ucHJvZC53ZWJzaXRlLWZpbGVzLmNvbS81YjQ0ZWRlZmNhMzIxYTFlMmQwYzJhYTYvNWY0ODFjOTFjMjM5NTMzNzk1MzE2NTQxX0RpbWVuc2lvbnMtVHJhbnNwb3J0LVRlc2xhLU1vZGVsLVktRGltZW5zaW9ucy5zdmciLCJ0ZXh0IjoiU2V0IG9mIG1lYXN1cmVkIGRyYXdpbmdzIG9mIHRoZSBUZXNsYSBNb2RlbCBZIiwicGFnZV91cmwiOiJodHRwczovL3d3dy5kaW1lbnNpb25zLmNvbS9lbGVtZW50L3Rlc2xhLW1vZGVsLXkifV0%3D&sig=508ceaa7a4e5556bfa1f8b80d93ebb1e25074e36332eb63d9e74afebcca5d381&nonce=407c1da36685c31648e0f35d3dfddce6",
+              "click_url": "/images?q=Tesla+Model+Y&context=W3sic3JjIjoiaHR0cHM6Ly9jZG4ucHJvZC53ZWJzaXRlLWZpbGVzLmNvbS81YjQ0ZWRlZmNhMzIxYTFlMmQwYzJhYTYvNWY0ODFjOTFjMjM5NTMzNzk1MzE2NTQxX0RpbWVuc2lvbnMtVHJhbnNwb3J0LVRlc2xhLU1vZGVsLVktRGltZW5zaW9ucy5zdmciLCJ0ZXh0IjoiU2V0IG9mIG1lYXN1cmVkIGRyYXdpbmdzIG9mIHRoZSBUZXNsYSBNb2RlbCBZIiwicGFnZV91cmwiOiJodHRwczovL3d3dy5kaW1lbnNpb25zLmNvbS9lbGVtZW50L3Rlc2xhLW1vZGVsLXkifV0%3D&sig=6c7a9b17a3fc2e7f7442079d6cffd61fed102144548e709081d67d22b547a807&nonce=8d6f46869b250f26a9d5a48145be283b",
               "is_tripadvisor": false,
               "logo": true,
               "original": "https://cdn.prod.website-files.com/5b44edefca321a1e2d0c2aa6/5f481c91c239533795316541_Dimensions-Transport-Tesla-Model-Y-Dimensions.svg",

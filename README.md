@@ -168,7 +168,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (164 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (174 KB)
 
 ### Search Brave for recent pages
 
@@ -209,7 +209,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-fresh.mjs) · [cURL](examples/curl/search-fresh.sh) · [Output sample](output-samples/search-fresh.json) (148 KB)
+[Node.js](examples/nodejs/search-fresh.mjs) · [cURL](examples/curl/search-fresh.sh) · [Output sample](output-samples/search-fresh.json) (152 KB)
 
 ### Search Brave Images
 

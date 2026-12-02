@@ -1,7 +1,7 @@
 {
   "country": "us",
-  "fetched_at": "2026-12-01T23:21:18.794668292Z",
-  "fetched_utc": 1796167278.794,
+  "fetched_at": "2026-12-02T00:08:07.862998808Z",
+  "fetched_utc": 1796170087.862,
   "query": "golden retriever",
   "query_info": {
     "applied_preferences": {
@@ -62,123 +62,6 @@
     {
       "confidence": "high",
       "description": "",
-      "display_url": "stock.adobe.com › search",
-      "family_friendly": true,
-      "from_context": false,
-      "is_source_both": false,
-      "is_source_local": false,
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/ZxIJGoK8dKjPx3r6T5VEe1HXg5wLOSkejXoCy5fIufQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTFhMDJkZGQ1/OWEwZTBhOGJjODU2/ZDcwNTQ1MzYyYmNm/NDlhYTY4Y2FhYjY4/MjYzNTgxMWUwM2Q3/YmJmZTQ2ZS9zdG9j/ay5hZG9iZS5jb20v",
-        "hostname": "stock.adobe.com",
-        "netloc": "stock.adobe.com",
-        "path": "› search",
-        "scheme": "https"
-      },
-      "page_fetched": "2026-11-22T11:25:51Z",
-      "page_fetched_at": "2026-11-22T11:25:51Z",
-      "page_fetched_utc": 1795346751,
-      "position": 2,
-      "properties": {
-        "height": 360,
-        "placeholder": "https://imgs.search.brave.com/ILNOTZhHbq9uR1CIFCPfBJxrWig1RDyp0ycDu9GdDec/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzIxLzA3LzA3LzQ5/LzM2MF9GXzIxMDcw/NzQ5MTlfTDdoZ1VZ/Qld0dm05bTZIcjFF/ZE9UY3A2ZmNxNnNs/VzAuanBn",
-        "resized": "https://imgs.search.brave.com/v07gAkVBfrzNCAvSmQzQnQ6XfGxvRT7utRKuvKLBFc0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzIxLzA3LzA3LzQ5/LzM2MF9GXzIxMDcw/NzQ5MTlfTDdoZ1VZ/Qld0dm05bTZIcjFF/ZE9UY3A2ZmNxNnNs/VzAuanBn",
-        "url": "https://t4.ftcdn.net/jpg/21/07/07/49/360_F_2107074919_L7hgUYBWtvm9m6Hr1EdOTcp6fcq6slW0.jpg",
-        "width": 637
-      },
-      "sitelinks": [],
-      "snippet": "",
-      "source": "stock.adobe.com",
-      "thumbnail": {
-        "height": 283,
-        "is_tripadvisor": false,
-        "original": "https://t4.ftcdn.net/jpg/21/07/07/49/360_F_2107074919_L7hgUYBWtvm9m6Hr1EdOTcp6fcq6slW0.jpg",
-        "src": "https://imgs.search.brave.com/W5YSE-oPZsp8KxLKbaX0ryOnb2msXzWX1lsPgyRPu7k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzIxLzA3LzA3LzQ5/LzM2MF9GXzIxMDcw/NzQ5MTlfTDdoZ1VZ/Qld0dm05bTZIcjFF/ZE9UY3A2ZmNxNnNs/VzAuanBn",
-        "width": 500
-      },
-      "title": "Isolated Golden Retriever dog happily sitting and looking at camera with a friendly expression",
-      "url": "https://stock.adobe.com/search?k=golden+retriever+face"
-    },
-    {
-      "confidence": "high",
-      "description": "",
-      "display_url": "www.istockphoto.com › photos  › golden-retriever-head",
-      "family_friendly": true,
-      "from_context": false,
-      "is_source_both": false,
-      "is_source_local": false,
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/wQVEF5FW73R4v-QNAbkgFGNk4JstIDlPCAWFFovD7Us/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYTJmNDZjOTkz/MGJjNmE2MGE0NDMw/NGUxYTBhNjI3MWFh/N2FkYmRmZjRjOTEz/Y2JmM2UyZThhMGU2/NGNmMDA0OC93d3cu/aXN0b2NrcGhvdG8u/Y29tLw",
-        "hostname": "www.istockphoto.com",
-        "netloc": "www.istockphoto.com",
-        "path": "› photos  › golden-retriever-head",
-        "scheme": "https"
-      },
-      "page_fetched": "2026-11-30T01:54:58Z",
-      "page_fetched_at": "2026-11-30T01:54:58Z",
-      "page_fetched_utc": 1796003698,
-      "position": 3,
-      "properties": {
-        "height": 612,
-        "placeholder": "https://imgs.search.brave.com/APHYTTKOxafqz5N-tc-gkskLdlCnDjJavK7eJ9eM7w8/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNjEy/NTE0NDQyL3Bob3Rv/L3BvcnRyYWl0LWhh/cHB5LXB1cmVicmVk/LWdvbGRlbi1yZXRy/aWV2ZXItZG9nLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz01/Y0k2YU9KSG9YVEdQ/dE52cGt4a0RCbl91/YWQ4NG9fRkZXTVdf/dGdSN3Z3PQ",
-        "resized": "https://imgs.search.brave.com/bbLkbgLmMCJ6_d9WN0CBDAhQyuYL3BaI3ZfjPobwWrg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNjEy/NTE0NDQyL3Bob3Rv/L3BvcnRyYWl0LWhh/cHB5LXB1cmVicmVk/LWdvbGRlbi1yZXRy/aWV2ZXItZG9nLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz01/Y0k2YU9KSG9YVEdQ/dE52cGt4a0RCbl91/YWQ4NG9fRkZXTVdf/dGdSN3Z3PQ",
-        "url": "https://media.istockphoto.com/id/612514442/photo/portrait-happy-purebred-golden-retriever-dog.jpg?s=612x612&w=0&k=20&c=5cI6aOJHoXTGPtNvpkxkDBn_uad84o_FFWMW_tgR7vw=",
-        "width": 490
-      },
-      "sitelinks": [],
-      "snippet": "",
-      "source": "istockphoto.com",
-      "thumbnail": {
-        "height": 612,
-        "is_tripadvisor": false,
-        "original": "https://media.istockphoto.com/id/612514442/photo/portrait-happy-purebred-golden-retriever-dog.jpg?s=612x612&w=0&k=20&c=5cI6aOJHoXTGPtNvpkxkDBn_uad84o_FFWMW_tgR7vw=",
-        "src": "https://imgs.search.brave.com/bUPhfz8H_7MtVV4tLNi3iJmVN714pNeKwsx2o2FV7OM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNjEy/NTE0NDQyL3Bob3Rv/L3BvcnRyYWl0LWhh/cHB5LXB1cmVicmVk/LWdvbGRlbi1yZXRy/aWV2ZXItZG9nLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz01/Y0k2YU9KSG9YVEdQ/dE52cGt4a0RCbl91/YWQ4NG9fRkZXTVdf/dGdSN3Z3PQ",
-        "width": 490
-      },
-      "title": "Portrait Happy Purebred Golden Retriever Dog Closeup portrait of a happy and smiling Golden Retriever dog over white golden retriever head stock pictures, royalty-free photos & images",
-      "url": "https://www.istockphoto.com/photos/golden-retriever-head"
-    },
-    {
-      "confidence": "high",
-      "description": "",
-      "display_url": "www.vecteezy.com › free-photos  › golden-retriever",
-      "family_friendly": true,
-      "from_context": false,
-      "is_source_both": false,
-      "is_source_local": false,
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/wXE_QhZMH_Dur7FPSp0pCRqzNj4qIMGJ9tRLfPqr51o/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYWQxNmM1ODc0/ODU1YzQ3MTMzN2Ex/ZGUxNDU2MzlmMGZi/OGMyYmFhODAzMmM3/NDNjZTFhMGNlMDMz/OTUzMDZkZi93d3cu/dmVjdGVlenkuY29t/Lw",
-        "hostname": "www.vecteezy.com",
-        "netloc": "www.vecteezy.com",
-        "path": "› free-photos  › golden-retriever",
-        "scheme": "https"
-      },
-      "page_fetched": "2026-11-18T06:25:11Z",
-      "page_fetched_at": "2026-11-18T06:25:11Z",
-      "page_fetched_utc": 1794983111,
-      "position": 4,
-      "properties": {
-        "height": 350,
-        "placeholder": "https://imgs.search.brave.com/fBLq-ID8JWnVPph8Wd8wElGh1bDlCSAZ8Qrm0okNK9M/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNjYv/MTA4Lzg3NC9zbWFs/bC9hLWdvbGRlbi1y/ZXRyaWV2ZXItaXMt/c3RhbmRpbmctaW4t/ZnJvbnQtb2YtYS13/aGl0ZS1iYWNrZ3Jv/dW5kLWZyZWUtcGhv/dG8uanBn",
-        "resized": "https://imgs.search.brave.com/u378WVD6G777w4ACHgDCQd7lT0Ah2Tf_ObVJRScIr7w/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNjYv/MTA4Lzg3NC9zbWFs/bC9hLWdvbGRlbi1y/ZXRyaWV2ZXItaXMt/c3RhbmRpbmctaW4t/ZnJvbnQtb2YtYS13/aGl0ZS1iYWNrZ3Jv/dW5kLWZyZWUtcGhv/dG8uanBn",
-        "url": "https://static.vecteezy.com/system/resources/thumbnails/066/108/874/small/a-golden-retriever-is-standing-in-front-of-a-white-background-free-photo.jpg",
-        "width": 642
-      },
-      "sitelinks": [],
-      "snippet": "",
-      "source": "vecteezy.com",
-      "thumbnail": {
-        "height": 273,
-        "is_tripadvisor": false,
-        "original": "https://static.vecteezy.com/system/resources/thumbnails/066/108/874/small/a-golden-retriever-is-standing-in-front-of-a-white-background-free-photo.jpg",
-        "src": "https://imgs.search.brave.com/OklSqkuA_QIhSlMWZVYOE_abPxo1ZY6-Mv3hJP01QxQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNjYv/MTA4Lzg3NC9zbWFs/bC9hLWdvbGRlbi1y/ZXRyaWV2ZXItaXMt/c3RhbmRpbmctaW4t/ZnJvbnQtb2YtYS13/aGl0ZS1iYWNrZ3Jv/dW5kLWZyZWUtcGhv/dG8uanBn",
-        "width": 500
-      },
-      "title": "A golden retriever is standing in front of a white background photo",
-      "url": "https://www.vecteezy.com/free-photos/golden-retriever"
-    },
-    {
-      "confidence": "high",
-      "description": "",
       "display_url": "www.istockphoto.com › photos  › golden-retriever",
       "family_friendly": true,
       "from_context": false,
@@ -194,7 +77,7 @@
       "page_fetched": "2026-11-29T09:31:00Z",
       "page_fetched_at": "2026-11-29T09:31:00Z",
       "page_fetched_utc": 1795944660,
-      "position": 5,
+      "position": 2,
       "properties": {
         "height": 558,
         "placeholder": "https://imgs.search.brave.com/PsRm4m2I4-STqJY2_NCRuq1xWIwvGFfj97RzKuTTHAs/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNTEz/MTMzOTAwL3Bob3Rv/L2dvbGRlbi1yZXRy/aWV2ZXItc2l0dGlu/Zy1pbi1mcm9udC1v/Zi1hLXdoaXRlLWJh/Y2tncm91bmQuanBn/P3M9NjEyeDYxMiZ3/PTAmaz0yMCZjPXJQ/dUJnZm5fd2NBemFh/OG8yR2hyQTJlQlRk/YnZyVHZZdzRkZW16/Vi1iT3M9",
@@ -218,197 +101,80 @@
     {
       "confidence": "high",
       "description": "",
-      "display_url": "stock.adobe.com › search",
+      "display_url": "www.vecteezy.com › free-photos  › golden-retriever",
       "family_friendly": true,
       "from_context": false,
       "is_source_both": false,
       "is_source_local": false,
       "meta_url": {
-        "favicon": "https://imgs.search.brave.com/ZxIJGoK8dKjPx3r6T5VEe1HXg5wLOSkejXoCy5fIufQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTFhMDJkZGQ1/OWEwZTBhOGJjODU2/ZDcwNTQ1MzYyYmNm/NDlhYTY4Y2FhYjY4/MjYzNTgxMWUwM2Q3/YmJmZTQ2ZS9zdG9j/ay5hZG9iZS5jb20v",
-        "hostname": "stock.adobe.com",
-        "netloc": "stock.adobe.com",
-        "path": "› search",
+        "favicon": "https://imgs.search.brave.com/wXE_QhZMH_Dur7FPSp0pCRqzNj4qIMGJ9tRLfPqr51o/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYWQxNmM1ODc0/ODU1YzQ3MTMzN2Ex/ZGUxNDU2MzlmMGZi/OGMyYmFhODAzMmM3/NDNjZTFhMGNlMDMz/OTUzMDZkZi93d3cu/dmVjdGVlenkuY29t/Lw",
+        "hostname": "www.vecteezy.com",
+        "netloc": "www.vecteezy.com",
+        "path": "› free-photos  › golden-retriever",
         "scheme": "https"
       },
-      "page_fetched": "2026-11-10T16:50:14Z",
-      "page_fetched_at": "2026-11-10T16:50:14Z",
-      "page_fetched_utc": 1794329414,
-      "position": 6,
+      "page_fetched": "2026-11-18T06:25:11Z",
+      "page_fetched_at": "2026-11-18T06:25:11Z",
+      "page_fetched_utc": 1794983111,
+      "position": 3,
       "properties": {
-        "height": 360,
-        "placeholder": "https://imgs.search.brave.com/oUpJeNT6rf1t7K3HKTicu5-fW-QldG_FZ3HHfqriYnI/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA2LzA2LzU2LzM3/LzM2MF9GXzYwNjU2/MzczMl8yZjBtbzAx/WHNpZnZGT1VvTnNR/elhqSTh4UUVPa01j/eS5qcGc",
-        "resized": "https://imgs.search.brave.com/n5ULY-6MGVzZrFyJKi_sW9yXEBGkT76CwQx5Ex_ReP4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA2LzA2LzU2LzM3/LzM2MF9GXzYwNjU2/MzczMl8yZjBtbzAx/WHNpZnZGT1VvTnNR/elhqSTh4UUVPa01j/eS5qcGc",
-        "url": "https://t4.ftcdn.net/jpg/06/06/56/37/360_F_606563732_2f0mo01XsifvFOUoNsQzXjI8xQEOkMcy.jpg",
-        "width": 643
+        "height": 350,
+        "placeholder": "https://imgs.search.brave.com/fBLq-ID8JWnVPph8Wd8wElGh1bDlCSAZ8Qrm0okNK9M/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNjYv/MTA4Lzg3NC9zbWFs/bC9hLWdvbGRlbi1y/ZXRyaWV2ZXItaXMt/c3RhbmRpbmctaW4t/ZnJvbnQtb2YtYS13/aGl0ZS1iYWNrZ3Jv/dW5kLWZyZWUtcGhv/dG8uanBn",
+        "resized": "https://imgs.search.brave.com/u378WVD6G777w4ACHgDCQd7lT0Ah2Tf_ObVJRScIr7w/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNjYv/MTA4Lzg3NC9zbWFs/bC9hLWdvbGRlbi1y/ZXRyaWV2ZXItaXMt/c3RhbmRpbmctaW4t/ZnJvbnQtb2YtYS13/aGl0ZS1iYWNrZ3Jv/dW5kLWZyZWUtcGhv/dG8uanBn",
+        "url": "https://static.vecteezy.com/system/resources/thumbnails/066/108/874/small/a-golden-retriever-is-standing-in-front-of-a-white-background-free-photo.jpg",
+        "width": 642
       },
       "sitelinks": [],
       "snippet": "",
-      "source": "stock.adobe.com",
+      "source": "vecteezy.com",
       "thumbnail": {
-        "height": 280,
+        "height": 273,
         "is_tripadvisor": false,
-        "original": "https://t4.ftcdn.net/jpg/06/06/56/37/360_F_606563732_2f0mo01XsifvFOUoNsQzXjI8xQEOkMcy.jpg",
-        "src": "https://imgs.search.brave.com/baJ_tPsk9cPV1z_yHXIzHnv-BqrpmKkiz1TtljPbkPo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA2LzA2LzU2LzM3/LzM2MF9GXzYwNjU2/MzczMl8yZjBtbzAx/WHNpZnZGT1VvTnNR/elhqSTh4UUVPa01j/eS5qcGc",
+        "original": "https://static.vecteezy.com/system/resources/thumbnails/066/108/874/small/a-golden-retriever-is-standing-in-front-of-a-white-background-free-photo.jpg",
+        "src": "https://imgs.search.brave.com/OklSqkuA_QIhSlMWZVYOE_abPxo1ZY6-Mv3hJP01QxQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNjYv/MTA4Lzg3NC9zbWFs/bC9hLWdvbGRlbi1y/ZXRyaWV2ZXItaXMt/c3RhbmRpbmctaW4t/ZnJvbnQtb2YtYS13/aGl0ZS1iYWNrZ3Jv/dW5kLWZyZWUtcGhv/dG8uanBn",
         "width": 500
       },
-      "title": "happy golden retriever dog in the foreground create with ia",
-      "url": "https://stock.adobe.com/search?k=happy+golden+retriever"
+      "title": "A golden retriever is standing in front of a white background photo",
+      "url": "https://www.vecteezy.com/free-photos/golden-retriever"
     },
     {
       "confidence": "high",
       "description": "",
-      "display_url": "www.shutterstock.com › search  › golden-retriever",
+      "display_url": "www.istockphoto.com › photos  › golden-retriever-head",
       "family_friendly": true,
       "from_context": false,
       "is_source_both": false,
       "is_source_local": false,
       "meta_url": {
-        "favicon": "https://imgs.search.brave.com/vBakEIDm1UMifwPG2QRXo8yU4quV34yQ56zlcqDyov4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTAzM2I0Zjc5/NzFiMmQ5YzA3ODJk/NDM4YjQxYjQ0NzZj/NGY4Nzk3OGE5OWQ0/ZjRjMDA0NGU1NTJi/ODY1MzdhOS93d3cu/c2h1dHRlcnN0b2Nr/LmNvbS8",
-        "hostname": "www.shutterstock.com",
-        "netloc": "www.shutterstock.com",
-        "path": "› search  › golden-retriever",
+        "favicon": "https://imgs.search.brave.com/wQVEF5FW73R4v-QNAbkgFGNk4JstIDlPCAWFFovD7Us/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYTJmNDZjOTkz/MGJjNmE2MGE0NDMw/NGUxYTBhNjI3MWFh/N2FkYmRmZjRjOTEz/Y2JmM2UyZThhMGU2/NGNmMDA0OC93d3cu/aXN0b2NrcGhvdG8u/Y29tLw",
+        "hostname": "www.istockphoto.com",
+        "netloc": "www.istockphoto.com",
+        "path": "› photos  › golden-retriever-head",
         "scheme": "https"
       },
-      "page_fetched": "2026-11-03T21:20:32Z",
-      "page_fetched_at": "2026-11-03T21:20:32Z",
-      "page_fetched_utc": 1793740832,
-      "position": 7,
+      "page_fetched": "2026-11-30T01:54:58Z",
+      "page_fetched_at": "2026-11-30T01:54:58Z",
+      "page_fetched_utc": 1796003698,
+      "position": 4,
       "properties": {
-        "height": 360,
-        "placeholder": "https://imgs.search.brave.com/QQDVrO7UfHnA9T3cuxAmg7qEQSL-zhmgTRu6sfOCZ0I/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly93d3cu/c2h1dHRlcnN0b2Nr/LmNvbS9pbWFnZS1w/aG90by9iZWF1dGlm/dWwtZ29sZGVuLXJl/dHJpZXZlci1kb2ct/c2l0dGluZy02MDBu/dy0yNjY5MzU2MjYz/LmpwZw",
-        "resized": "https://imgs.search.brave.com/9_4G4u3xZ88bHK7LQi5yxTb5XRIVT7TfRhyo927Tsb4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c2h1dHRlcnN0b2Nr/LmNvbS9pbWFnZS1w/aG90by9iZWF1dGlm/dWwtZ29sZGVuLXJl/dHJpZXZlci1kb2ct/c2l0dGluZy02MDBu/dy0yNjY5MzU2MjYz/LmpwZw",
-        "url": "https://www.shutterstock.com/image-photo/beautiful-golden-retriever-dog-sitting-600nw-2669356263.jpg",
-        "width": 600
+        "height": 612,
+        "placeholder": "https://imgs.search.brave.com/APHYTTKOxafqz5N-tc-gkskLdlCnDjJavK7eJ9eM7w8/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNjEy/NTE0NDQyL3Bob3Rv/L3BvcnRyYWl0LWhh/cHB5LXB1cmVicmVk/LWdvbGRlbi1yZXRy/aWV2ZXItZG9nLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz01/Y0k2YU9KSG9YVEdQ/dE52cGt4a0RCbl91/YWQ4NG9fRkZXTVdf/dGdSN3Z3PQ",
+        "resized": "https://imgs.search.brave.com/bbLkbgLmMCJ6_d9WN0CBDAhQyuYL3BaI3ZfjPobwWrg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNjEy/NTE0NDQyL3Bob3Rv/L3BvcnRyYWl0LWhh/cHB5LXB1cmVicmVk/LWdvbGRlbi1yZXRy/aWV2ZXItZG9nLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz01/Y0k2YU9KSG9YVEdQ/dE52cGt4a0RCbl91/YWQ4NG9fRkZXTVdf/dGdSN3Z3PQ",
+        "url": "https://media.istockphoto.com/id/612514442/photo/portrait-happy-purebred-golden-retriever-dog.jpg?s=612x612&w=0&k=20&c=5cI6aOJHoXTGPtNvpkxkDBn_uad84o_FFWMW_tgR7vw=",
+        "width": 490
       },
       "sitelinks": [],
       "snippet": "",
-      "source": "shutterstock.com",
+      "source": "istockphoto.com",
       "thumbnail": {
-        "height": 300,
+        "height": 612,
         "is_tripadvisor": false,
-        "original": "https://www.shutterstock.com/image-photo/beautiful-golden-retriever-dog-sitting-600nw-2669356263.jpg",
-        "src": "https://imgs.search.brave.com/pKWJINy2plQak0si97se0WqzenVBCKgmPLtFdKZinkM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/c2h1dHRlcnN0b2Nr/LmNvbS9pbWFnZS1w/aG90by9iZWF1dGlm/dWwtZ29sZGVuLXJl/dHJpZXZlci1kb2ct/c2l0dGluZy02MDBu/dy0yNjY5MzU2MjYz/LmpwZw",
-        "width": 500
+        "original": "https://media.istockphoto.com/id/612514442/photo/portrait-happy-purebred-golden-retriever-dog.jpg?s=612x612&w=0&k=20&c=5cI6aOJHoXTGPtNvpkxkDBn_uad84o_FFWMW_tgR7vw=",
+        "src": "https://imgs.search.brave.com/bUPhfz8H_7MtVV4tLNi3iJmVN714pNeKwsx2o2FV7OM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNjEy/NTE0NDQyL3Bob3Rv/L3BvcnRyYWl0LWhh/cHB5LXB1cmVicmVk/LWdvbGRlbi1yZXRy/aWV2ZXItZG9nLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz01/Y0k2YU9KSG9YVEdQ/dE52cGt4a0RCbl91/YWQ4NG9fRkZXTVdf/dGdSN3Z3PQ",
+        "width": 490
       },
-      "title": "Beautiful Golden Retriever dog sitting down on white to the side looking up Stock Photo",
-      "url": "https://www.shutterstock.com/search/golden-retriever"
-    },
-    {
-      "confidence": "high",
-      "description": "",
-      "display_url": "unsplash.com › s  › photos  › golden-retrievers",
-      "family_friendly": true,
-      "from_context": false,
-      "is_source_both": false,
-      "is_source_local": false,
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/UFQasvzwLnO1phC8IRS6qXLb7mLVSbC00uaiLY8o2IQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTgxODEwOTU5/NDQ5YzBjMmRhMmJk/Y2JmYzc1MDhlMDU5/MzI2ODYzMTlkYTRl/YzZjNWYwMjU2M2Y0/YzkxNDRkYS91bnNw/bGFzaC5jb20v",
-        "hostname": "unsplash.com",
-        "netloc": "unsplash.com",
-        "path": "› s  › photos  › golden-retrievers",
-        "scheme": "https"
-      },
-      "page_fetched": "2026-10-30T21:05:50Z",
-      "page_fetched_at": "2026-10-30T21:05:50Z",
-      "page_fetched_utc": 1793394350,
-      "position": 8,
-      "properties": {
-        "height": 4500,
-        "placeholder": "https://imgs.search.brave.com/-oHsyT2cehpHQerthE4RR877tKbdR3zVe1YcA95425c/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE2/OTM2MTU3NzUxMjkt/ZjIwMDRkNmUzZTBi/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ",
-        "resized": "https://imgs.search.brave.com/Ssndq4m4KTkHabIuV-JnzGkflgZ0mNnCSx2eYcC6Bnk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE2/OTM2MTU3NzUxMjkt/ZjIwMDRkNmUzZTBi/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ",
-        "url": "https://images.unsplash.com/photo-1693615775129-f2004d6e3e0b?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA=",
-        "width": 3000
-      },
-      "sitelinks": [],
-      "snippet": "",
-      "source": "unsplash.com",
-      "thumbnail": {
-        "height": 750,
-        "is_tripadvisor": false,
-        "original": "https://images.unsplash.com/photo-1693615775129-f2004d6e3e0b?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA=",
-        "src": "https://imgs.search.brave.com/FKP4tHXiTVepmeE7HbrsUkG_cytlXPddi6GkHJbZsyc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE2/OTM2MTU3NzUxMjkt/ZjIwMDRkNmUzZTBi/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ",
-        "width": 500
-      },
-      "title": "a golden retriever is sitting and smiling for the camera",
-      "url": "https://unsplash.com/s/photos/golden-retrievers"
-    },
-    {
-      "confidence": "high",
-      "description": "",
-      "display_url": "stock.adobe.com › search",
-      "family_friendly": true,
-      "from_context": false,
-      "is_source_both": false,
-      "is_source_local": false,
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/ZxIJGoK8dKjPx3r6T5VEe1HXg5wLOSkejXoCy5fIufQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTFhMDJkZGQ1/OWEwZTBhOGJjODU2/ZDcwNTQ1MzYyYmNm/NDlhYTY4Y2FhYjY4/MjYzNTgxMWUwM2Q3/YmJmZTQ2ZS9zdG9j/ay5hZG9iZS5jb20v",
-        "hostname": "stock.adobe.com",
-        "netloc": "stock.adobe.com",
-        "path": "› search",
-        "scheme": "https"
-      },
-      "page_fetched": "2026-11-18T06:28:52Z",
-      "page_fetched_at": "2026-11-18T06:28:52Z",
-      "page_fetched_utc": 1794983332,
-      "position": 9,
-      "properties": {
-        "height": 360,
-        "placeholder": "https://imgs.search.brave.com/Lol19dBnRBEJngZiBV_wLSw3-GPL187RZEKMsDNwvdQ/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzIyLzE0LzQ2LzIw/LzM2MF9GXzIyMTQ0/NjIwMzFfOEZIeWNP/MXRURWRzdVNBRVBV/QktyeWhub1FITjRj/RUkuanBn",
-        "resized": "https://imgs.search.brave.com/CYW2uJYXHPN-jltMCPEgdTfR5MpICVGQtkZ54jVNOhg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzIyLzE0LzQ2LzIw/LzM2MF9GXzIyMTQ0/NjIwMzFfOEZIeWNP/MXRURWRzdVNBRVBV/QktyeWhub1FITjRj/RUkuanBn",
-        "url": "https://t3.ftcdn.net/jpg/22/14/46/20/360_F_2214462031_8FHycO1tTEdsuSAEPUBKryhnoQHN4cEI.jpg",
-        "width": 444
-      },
-      "sitelinks": [],
-      "snippet": "",
-      "source": "stock.adobe.com",
-      "thumbnail": {
-        "height": 360,
-        "is_tripadvisor": false,
-        "original": "https://t3.ftcdn.net/jpg/22/14/46/20/360_F_2214462031_8FHycO1tTEdsuSAEPUBKryhnoQHN4cEI.jpg",
-        "src": "https://imgs.search.brave.com/Tancj_kTgR3prhGsbS9xKfYrZBi6jRTpL6BBi_83ELk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzIyLzE0LzQ2LzIw/LzM2MF9GXzIyMTQ0/NjIwMzFfOEZIeWNP/MXRURWRzdVNBRVBV/QktyeWhub1FITjRj/RUkuanBn",
-        "width": 444
-      },
-      "title": "Happy Golden Retriever Dog Standing",
-      "url": "https://stock.adobe.com/search?k=%22golden+retriever%22"
-    },
-    {
-      "confidence": "high",
-      "description": "",
-      "display_url": "stock.adobe.com › search",
-      "family_friendly": true,
-      "from_context": false,
-      "is_source_both": false,
-      "is_source_local": false,
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/ZxIJGoK8dKjPx3r6T5VEe1HXg5wLOSkejXoCy5fIufQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTFhMDJkZGQ1/OWEwZTBhOGJjODU2/ZDcwNTQ1MzYyYmNm/NDlhYTY4Y2FhYjY4/MjYzNTgxMWUwM2Q3/YmJmZTQ2ZS9zdG9j/ay5hZG9iZS5jb20v",
-        "hostname": "stock.adobe.com",
-        "netloc": "stock.adobe.com",
-        "path": "› search",
-        "scheme": "https"
-      },
-      "page_fetched": "2026-12-01T09:26:54Z",
-      "page_fetched_at": "2026-12-01T09:26:54Z",
-      "page_fetched_utc": 1796117214,
-      "position": 10,
-      "properties": {
-        "height": 360,
-        "placeholder": "https://imgs.search.brave.com/cWcn9As5QohR3CdjQjSiDMdyBly4e98knZKzmUFdCa8/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzE5LzQ3Lzk5Lzg1/LzM2MF9GXzE5NDc5/OTg1OTNfVVBKT0I3/NzJGQXZISkhKNTZB/OGFvS1M0TU9VSWdZ/WGEuanBn",
-        "resized": "https://imgs.search.brave.com/Vf0-cqU0VTTmWtyFcU-d66yX8nnNVi8INcEeltA9ZHg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzE5LzQ3Lzk5Lzg1/LzM2MF9GXzE5NDc5/OTg1OTNfVVBKT0I3/NzJGQXZISkhKNTZB/OGFvS1M0TU9VSWdZ/WGEuanBn",
-        "url": "https://t4.ftcdn.net/jpg/19/47/99/85/360_F_1947998593_UPJOB772FAvHJHJ56A8aoKS4MOUIgYXa.jpg",
-        "width": 637
-      },
-      "sitelinks": [],
-      "snippet": "",
-      "source": "stock.adobe.com",
-      "thumbnail": {
-        "height": 283,
-        "is_tripadvisor": false,
-        "original": "https://t4.ftcdn.net/jpg/19/47/99/85/360_F_1947998593_UPJOB772FAvHJHJ56A8aoKS4MOUIgYXa.jpg",
-        "src": "https://imgs.search.brave.com/_9cMSc6whsMgqfRFKgUtjMtLji4K6zTAa5dZVlSxm-k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzE5LzQ3Lzk5Lzg1/LzM2MF9GXzE5NDc5/OTg1OTNfVVBKT0I3/NzJGQXZISkhKNTZB/OGFvS1M0TU9VSWdZ/WGEuanBn",
-        "width": 500
-      },
-      "title": "Isolated beautiful purebred golden retriever dog sitting looking directly at the viewer",
-      "url": "https://stock.adobe.com/search?k=golden+retriever"
+      "title": "Portrait Happy Purebred Golden Retriever Dog Closeup portrait of a happy and smiling Golden Retriever dog over white golden retriever head stock pictures, royalty-free photos & images",
+      "url": "https://www.istockphoto.com/photos/golden-retriever-head"
     },
     {
       "confidence": "high",
@@ -428,7 +194,7 @@
       "page_fetched": "2026-12-01T17:49:09Z",
       "page_fetched_at": "2026-12-01T17:49:09Z",
       "page_fetched_utc": 1796147349,
-      "position": 11,
+      "position": 5,
       "properties": {
         "height": 865,
         "placeholder": "https://imgs.search.brave.com/9Z2h1Uxh_uLyPGIlLdS4I2u--Qu8rl7Ib4zUow1vYD0/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9wZXQt/aGVhbHRoLWNvbnRl/bnQtbWVkaWEuY2hl/d3kuY29tL3dwLWNv/bnRlbnQvdXBsb2Fk/cy8yMDI0LzA5LzEx/MTgxNTI4LzIwMjEw/NGdvbGRlbi1yZXRy/aWV2ZXItaGFwcHku/anBn",
@@ -464,10 +230,166 @@
         "path": "› search",
         "scheme": "https"
       },
+      "page_fetched": "2026-11-22T11:25:51Z",
+      "page_fetched_at": "2026-11-22T11:25:51Z",
+      "page_fetched_utc": 1795346751,
+      "position": 6,
+      "properties": {
+        "height": 360,
+        "placeholder": "https://imgs.search.brave.com/83r845eWFGogK6Mt5XtK53kkBt03FKd0vgmecDBtPjE/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzEyLzM0LzkzLzE4/LzM2MF9GXzEyMzQ5/MzE4NzBfUm9ubTNM/dGxrOU5sd3FYNjA5/WndodDFGTTBpb1l4/TXguanBn",
+        "resized": "https://imgs.search.brave.com/XVS3nUF3fgaOBj5MJo-g3VGAPC-WiR8WxAJkRmpCE8I/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzEyLzM0LzkzLzE4/LzM2MF9GXzEyMzQ5/MzE4NzBfUm9ubTNM/dGxrOU5sd3FYNjA5/WndodDFGTTBpb1l4/TXguanBn",
+        "url": "https://t3.ftcdn.net/jpg/12/34/93/18/360_F_1234931870_Ronm3Ltlk9NlwqX609Zwht1FM0ioYxMx.jpg",
+        "width": 540
+      },
+      "sitelinks": [],
+      "snippet": "",
+      "source": "stock.adobe.com",
+      "thumbnail": {
+        "height": 333,
+        "is_tripadvisor": false,
+        "original": "https://t3.ftcdn.net/jpg/12/34/93/18/360_F_1234931870_Ronm3Ltlk9NlwqX609Zwht1FM0ioYxMx.jpg",
+        "src": "https://imgs.search.brave.com/MvWXjdelQAy6d6ds5Y7wiQLIZDbmOVN9UMkZ1cYtmUg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzEyLzM0LzkzLzE4/LzM2MF9GXzEyMzQ5/MzE4NzBfUm9ubTNM/dGxrOU5sd3FYNjA5/WndodDFGTTBpb1l4/TXguanBn",
+        "width": 500
+      },
+      "title": "Close up of a golden retriever",
+      "url": "https://stock.adobe.com/search?k=golden+retriever+face"
+    },
+    {
+      "confidence": "high",
+      "description": "",
+      "display_url": "stock.adobe.com › search",
+      "family_friendly": true,
+      "from_context": false,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/ZxIJGoK8dKjPx3r6T5VEe1HXg5wLOSkejXoCy5fIufQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTFhMDJkZGQ1/OWEwZTBhOGJjODU2/ZDcwNTQ1MzYyYmNm/NDlhYTY4Y2FhYjY4/MjYzNTgxMWUwM2Q3/YmJmZTQ2ZS9zdG9j/ay5hZG9iZS5jb20v",
+        "hostname": "stock.adobe.com",
+        "netloc": "stock.adobe.com",
+        "path": "› search",
+        "scheme": "https"
+      },
+      "page_fetched": "2026-12-01T09:26:54Z",
+      "page_fetched_at": "2026-12-01T09:26:54Z",
+      "page_fetched_utc": 1796117214,
+      "position": 7,
+      "properties": {
+        "height": 360,
+        "placeholder": "https://imgs.search.brave.com/cWcn9As5QohR3CdjQjSiDMdyBly4e98knZKzmUFdCa8/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzE5LzQ3Lzk5Lzg1/LzM2MF9GXzE5NDc5/OTg1OTNfVVBKT0I3/NzJGQXZISkhKNTZB/OGFvS1M0TU9VSWdZ/WGEuanBn",
+        "resized": "https://imgs.search.brave.com/Vf0-cqU0VTTmWtyFcU-d66yX8nnNVi8INcEeltA9ZHg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzE5LzQ3Lzk5Lzg1/LzM2MF9GXzE5NDc5/OTg1OTNfVVBKT0I3/NzJGQXZISkhKNTZB/OGFvS1M0TU9VSWdZ/WGEuanBn",
+        "url": "https://t4.ftcdn.net/jpg/19/47/99/85/360_F_1947998593_UPJOB772FAvHJHJ56A8aoKS4MOUIgYXa.jpg",
+        "width": 637
+      },
+      "sitelinks": [],
+      "snippet": "",
+      "source": "stock.adobe.com",
+      "thumbnail": {
+        "height": 283,
+        "is_tripadvisor": false,
+        "original": "https://t4.ftcdn.net/jpg/19/47/99/85/360_F_1947998593_UPJOB772FAvHJHJ56A8aoKS4MOUIgYXa.jpg",
+        "src": "https://imgs.search.brave.com/_9cMSc6whsMgqfRFKgUtjMtLji4K6zTAa5dZVlSxm-k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzE5LzQ3Lzk5Lzg1/LzM2MF9GXzE5NDc5/OTg1OTNfVVBKT0I3/NzJGQXZISkhKNTZB/OGFvS1M0TU9VSWdZ/WGEuanBn",
+        "width": 500
+      },
+      "title": "Isolated beautiful purebred golden retriever dog sitting looking directly at the viewer",
+      "url": "https://stock.adobe.com/search?k=golden+retriever"
+    },
+    {
+      "confidence": "high",
+      "description": "",
+      "display_url": "stock.adobe.com › search",
+      "family_friendly": true,
+      "from_context": false,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/ZxIJGoK8dKjPx3r6T5VEe1HXg5wLOSkejXoCy5fIufQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTFhMDJkZGQ1/OWEwZTBhOGJjODU2/ZDcwNTQ1MzYyYmNm/NDlhYTY4Y2FhYjY4/MjYzNTgxMWUwM2Q3/YmJmZTQ2ZS9zdG9j/ay5hZG9iZS5jb20v",
+        "hostname": "stock.adobe.com",
+        "netloc": "stock.adobe.com",
+        "path": "› search",
+        "scheme": "https"
+      },
       "page_fetched": "2026-11-18T06:28:52Z",
       "page_fetched_at": "2026-11-18T06:28:52Z",
       "page_fetched_utc": 1794983332,
-      "position": 12,
+      "position": 8,
+      "properties": {
+        "height": 360,
+        "placeholder": "https://imgs.search.brave.com/Lol19dBnRBEJngZiBV_wLSw3-GPL187RZEKMsDNwvdQ/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzIyLzE0LzQ2LzIw/LzM2MF9GXzIyMTQ0/NjIwMzFfOEZIeWNP/MXRURWRzdVNBRVBV/QktyeWhub1FITjRj/RUkuanBn",
+        "resized": "https://imgs.search.brave.com/CYW2uJYXHPN-jltMCPEgdTfR5MpICVGQtkZ54jVNOhg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzIyLzE0LzQ2LzIw/LzM2MF9GXzIyMTQ0/NjIwMzFfOEZIeWNP/MXRURWRzdVNBRVBV/QktyeWhub1FITjRj/RUkuanBn",
+        "url": "https://t3.ftcdn.net/jpg/22/14/46/20/360_F_2214462031_8FHycO1tTEdsuSAEPUBKryhnoQHN4cEI.jpg",
+        "width": 444
+      },
+      "sitelinks": [],
+      "snippet": "",
+      "source": "stock.adobe.com",
+      "thumbnail": {
+        "height": 360,
+        "is_tripadvisor": false,
+        "original": "https://t3.ftcdn.net/jpg/22/14/46/20/360_F_2214462031_8FHycO1tTEdsuSAEPUBKryhnoQHN4cEI.jpg",
+        "src": "https://imgs.search.brave.com/Tancj_kTgR3prhGsbS9xKfYrZBi6jRTpL6BBi_83ELk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzIyLzE0LzQ2LzIw/LzM2MF9GXzIyMTQ0/NjIwMzFfOEZIeWNP/MXRURWRzdVNBRVBV/QktyeWhub1FITjRj/RUkuanBn",
+        "width": 444
+      },
+      "title": "Happy Golden Retriever Dog Standing",
+      "url": "https://stock.adobe.com/search?k=%22golden+retriever%22"
+    },
+    {
+      "confidence": "high",
+      "description": "",
+      "display_url": "www.shutterstock.com › search  › golden-retriever",
+      "family_friendly": true,
+      "from_context": false,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/vBakEIDm1UMifwPG2QRXo8yU4quV34yQ56zlcqDyov4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTAzM2I0Zjc5/NzFiMmQ5YzA3ODJk/NDM4YjQxYjQ0NzZj/NGY4Nzk3OGE5OWQ0/ZjRjMDA0NGU1NTJi/ODY1MzdhOS93d3cu/c2h1dHRlcnN0b2Nr/LmNvbS8",
+        "hostname": "www.shutterstock.com",
+        "netloc": "www.shutterstock.com",
+        "path": "› search  › golden-retriever",
+        "scheme": "https"
+      },
+      "page_fetched": "2026-11-03T21:20:32Z",
+      "page_fetched_at": "2026-11-03T21:20:32Z",
+      "page_fetched_utc": 1793740832,
+      "position": 9,
+      "properties": {
+        "height": 360,
+        "placeholder": "https://imgs.search.brave.com/QQDVrO7UfHnA9T3cuxAmg7qEQSL-zhmgTRu6sfOCZ0I/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly93d3cu/c2h1dHRlcnN0b2Nr/LmNvbS9pbWFnZS1w/aG90by9iZWF1dGlm/dWwtZ29sZGVuLXJl/dHJpZXZlci1kb2ct/c2l0dGluZy02MDBu/dy0yNjY5MzU2MjYz/LmpwZw",
+        "resized": "https://imgs.search.brave.com/9_4G4u3xZ88bHK7LQi5yxTb5XRIVT7TfRhyo927Tsb4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c2h1dHRlcnN0b2Nr/LmNvbS9pbWFnZS1w/aG90by9iZWF1dGlm/dWwtZ29sZGVuLXJl/dHJpZXZlci1kb2ct/c2l0dGluZy02MDBu/dy0yNjY5MzU2MjYz/LmpwZw",
+        "url": "https://www.shutterstock.com/image-photo/beautiful-golden-retriever-dog-sitting-600nw-2669356263.jpg",
+        "width": 600
+      },
+      "sitelinks": [],
+      "snippet": "",
+      "source": "shutterstock.com",
+      "thumbnail": {
+        "height": 300,
+        "is_tripadvisor": false,
+        "original": "https://www.shutterstock.com/image-photo/beautiful-golden-retriever-dog-sitting-600nw-2669356263.jpg",
+        "src": "https://imgs.search.brave.com/pKWJINy2plQak0si97se0WqzenVBCKgmPLtFdKZinkM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/c2h1dHRlcnN0b2Nr/LmNvbS9pbWFnZS1w/aG90by9iZWF1dGlm/dWwtZ29sZGVuLXJl/dHJpZXZlci1kb2ct/c2l0dGluZy02MDBu/dy0yNjY5MzU2MjYz/LmpwZw",
+        "width": 500
+      },
+      "title": "Beautiful Golden Retriever dog sitting down on white to the side looking up Stock Photo",
+      "url": "https://www.shutterstock.com/search/golden-retriever"
+    },
+    {
+      "confidence": "high",
+      "description": "",
+      "display_url": "stock.adobe.com › search",
+      "family_friendly": true,
+      "from_context": false,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/ZxIJGoK8dKjPx3r6T5VEe1HXg5wLOSkejXoCy5fIufQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTFhMDJkZGQ1/OWEwZTBhOGJjODU2/ZDcwNTQ1MzYyYmNm/NDlhYTY4Y2FhYjY4/MjYzNTgxMWUwM2Q3/YmJmZTQ2ZS9zdG9j/ay5hZG9iZS5jb20v",
+        "hostname": "stock.adobe.com",
+        "netloc": "stock.adobe.com",
+        "path": "› search",
+        "scheme": "https"
+      },
+      "page_fetched": "2026-11-18T06:28:52Z",
+      "page_fetched_at": "2026-11-18T06:28:52Z",
+      "page_fetched_utc": 1794983332,
+      "position": 10,
       "properties": {
         "height": 360,
         "placeholder": "https://imgs.search.brave.com/dW8tZzU1LyzUB7ZD0mbpvcc3XjOJRSeToc7b1_vMl7Y/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzA4LzEwLzk1Lzk2/LzM2MF9GXzgxMDk1/OTY4OV9EeXc4bUVm/enZKWkVmS0U4dzhi/WDNmT3hxU1VxYVBM/cC5qcGc",
@@ -506,7 +428,7 @@
       "page_fetched": "2026-11-29T09:31:00Z",
       "page_fetched_at": "2026-11-29T09:31:00Z",
       "page_fetched_utc": 1795944660,
-      "position": 13,
+      "position": 11,
       "properties": {
         "height": 464,
         "placeholder": "https://imgs.search.brave.com/V_NSYuKuH8CWliE-v3SNzW7c8M8DWuEvtZk9t4bm10w/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNDcz/NDMxMDY0L3Bob3Rv/L2dvbGRlbi1yZXRy/aWV2ZXItZG9nLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz1v/ZVZuTVhqREo3Zi1I/bnNYVnBiVXlvamZB/UkJNZkhJWGZ1cVdC/UXZrbUFRPQ",
@@ -530,124 +452,46 @@
     {
       "confidence": "high",
       "description": "",
-      "display_url": "stock.adobe.com › search",
+      "display_url": "unsplash.com › s  › photos  › golden-retrievers",
       "family_friendly": true,
       "from_context": false,
       "is_source_both": false,
       "is_source_local": false,
       "meta_url": {
-        "favicon": "https://imgs.search.brave.com/ZxIJGoK8dKjPx3r6T5VEe1HXg5wLOSkejXoCy5fIufQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTFhMDJkZGQ1/OWEwZTBhOGJjODU2/ZDcwNTQ1MzYyYmNm/NDlhYTY4Y2FhYjY4/MjYzNTgxMWUwM2Q3/YmJmZTQ2ZS9zdG9j/ay5hZG9iZS5jb20v",
-        "hostname": "stock.adobe.com",
-        "netloc": "stock.adobe.com",
-        "path": "› search",
+        "favicon": "https://imgs.search.brave.com/UFQasvzwLnO1phC8IRS6qXLb7mLVSbC00uaiLY8o2IQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTgxODEwOTU5/NDQ5YzBjMmRhMmJk/Y2JmYzc1MDhlMDU5/MzI2ODYzMTlkYTRl/YzZjNWYwMjU2M2Y0/YzkxNDRkYS91bnNw/bGFzaC5jb20v",
+        "hostname": "unsplash.com",
+        "netloc": "unsplash.com",
+        "path": "› s  › photos  › golden-retrievers",
         "scheme": "https"
       },
-      "page_fetched": "2026-11-22T11:25:51Z",
-      "page_fetched_at": "2026-11-22T11:25:51Z",
-      "page_fetched_utc": 1795346751,
-      "position": 14,
+      "page_fetched": "2026-10-30T21:05:50Z",
+      "page_fetched_at": "2026-10-30T21:05:50Z",
+      "page_fetched_utc": 1793394350,
+      "position": 12,
       "properties": {
-        "height": 360,
-        "placeholder": "https://imgs.search.brave.com/83r845eWFGogK6Mt5XtK53kkBt03FKd0vgmecDBtPjE/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzEyLzM0LzkzLzE4/LzM2MF9GXzEyMzQ5/MzE4NzBfUm9ubTNM/dGxrOU5sd3FYNjA5/WndodDFGTTBpb1l4/TXguanBn",
-        "resized": "https://imgs.search.brave.com/XVS3nUF3fgaOBj5MJo-g3VGAPC-WiR8WxAJkRmpCE8I/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzEyLzM0LzkzLzE4/LzM2MF9GXzEyMzQ5/MzE4NzBfUm9ubTNM/dGxrOU5sd3FYNjA5/WndodDFGTTBpb1l4/TXguanBn",
-        "url": "https://t3.ftcdn.net/jpg/12/34/93/18/360_F_1234931870_Ronm3Ltlk9NlwqX609Zwht1FM0ioYxMx.jpg",
-        "width": 540
+        "height": 4500,
+        "placeholder": "https://imgs.search.brave.com/-oHsyT2cehpHQerthE4RR877tKbdR3zVe1YcA95425c/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE2/OTM2MTU3NzUxMjkt/ZjIwMDRkNmUzZTBi/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ",
+        "resized": "https://imgs.search.brave.com/Ssndq4m4KTkHabIuV-JnzGkflgZ0mNnCSx2eYcC6Bnk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE2/OTM2MTU3NzUxMjkt/ZjIwMDRkNmUzZTBi/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ",
+        "url": "https://images.unsplash.com/photo-1693615775129-f2004d6e3e0b?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA=",
+        "width": 3000
       },
       "sitelinks": [],
       "snippet": "",
-      "source": "stock.adobe.com",
+      "source": "unsplash.com",
       "thumbnail": {
-        "height": 333,
+        "height": 750,
         "is_tripadvisor": false,
-        "original": "https://t3.ftcdn.net/jpg/12/34/93/18/360_F_1234931870_Ronm3Ltlk9NlwqX609Zwht1FM0ioYxMx.jpg",
-        "src": "https://imgs.search.brave.com/MvWXjdelQAy6d6ds5Y7wiQLIZDbmOVN9UMkZ1cYtmUg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzEyLzM0LzkzLzE4/LzM2MF9GXzEyMzQ5/MzE4NzBfUm9ubTNM/dGxrOU5sd3FYNjA5/WndodDFGTTBpb1l4/TXguanBn",
+        "original": "https://images.unsplash.com/photo-1693615775129-f2004d6e3e0b?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA=",
+        "src": "https://imgs.search.brave.com/FKP4tHXiTVepmeE7HbrsUkG_cytlXPddi6GkHJbZsyc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE2/OTM2MTU3NzUxMjkt/ZjIwMDRkNmUzZTBi/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ",
         "width": 500
       },
-      "title": "Close up of a golden retriever",
-      "url": "https://stock.adobe.com/search?k=golden+retriever+face"
+      "title": "a golden retriever is sitting and smiling for the camera",
+      "url": "https://unsplash.com/s/photos/golden-retrievers"
     },
     {
       "confidence": "high",
       "description": "",
-      "display_url": "www.purina.co.uk › find-a-pet  › dog-breeds  › golden-retriever",
-      "family_friendly": true,
-      "from_context": false,
-      "is_source_both": false,
-      "is_source_local": false,
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/qHYAvPNDk-LbRLRWdJav6fpclxxjskm2KOQTK9KG_I4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZDVmZjI5ZDg4/YjhkZTY5ZDdjYTdj/NjI4M2MzZmMzYWIy/YjFmNTNjZDcxNTIy/NjA2NWQ1OGQ0ZTgz/YmFmOWEzZi93d3cu/cHVyaW5hLmNvLnVr/Lw",
-        "hostname": "www.purina.co.uk",
-        "netloc": "www.purina.co.uk",
-        "path": "› find-a-pet  › dog-breeds  › golden-retriever",
-        "scheme": "https"
-      },
-      "page_fetched": "2026-12-01T20:37:42Z",
-      "page_fetched_at": "2026-12-01T20:37:42Z",
-      "page_fetched_utc": 1796157462,
-      "position": 15,
-      "properties": {
-        "height": 1080,
-        "placeholder": "https://imgs.search.brave.com/EX1lof3CqQ-mznrkMJYiT_gQyBBP95P5vDtwMvSCheQ/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly93d3cu/cHVyaW5hLmNvLnVr/L3NpdGVzL2RlZmF1/bHQvZmlsZXMvc3R5/bGVzL3NxdWFyZV9t/ZWRpdW1fNDQweDQ0/MC9wdWJsaWMvMjAy/Mi0wNy9Hb2xkZW4t/UmV0cmlldmVyLmpw/Zz9pdG9rPVkwdUdl/cFBX",
-        "resized": "https://imgs.search.brave.com/X4dWV2lnmkfwoipARNUEIWYFPUld7j-q3YYxrX_Cx2E/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cHVyaW5hLmNvLnVr/L3NpdGVzL2RlZmF1/bHQvZmlsZXMvc3R5/bGVzL3NxdWFyZV9t/ZWRpdW1fNDQweDQ0/MC9wdWJsaWMvMjAy/Mi0wNy9Hb2xkZW4t/UmV0cmlldmVyLmpw/Zz9pdG9rPVkwdUdl/cFBX",
-        "url": "https://www.purina.co.uk/sites/default/files/styles/square_medium_440x440/public/2022-07/Golden-Retriever.jpg?itok=Y0uGepPW",
-        "width": 1080
-      },
-      "sitelinks": [],
-      "snippet": "",
-      "source": "purina.co.uk",
-      "thumbnail": {
-        "height": 500,
-        "is_tripadvisor": false,
-        "original": "https://www.purina.co.uk/sites/default/files/styles/square_medium_440x440/public/2022-07/Golden-Retriever.jpg?itok=Y0uGepPW",
-        "src": "https://imgs.search.brave.com/zRAsHBOMbPT_win0W5LzNJUtoIdEbcznQIP1wXc_2NE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/cHVyaW5hLmNvLnVr/L3NpdGVzL2RlZmF1/bHQvZmlsZXMvc3R5/bGVzL3NxdWFyZV9t/ZWRpdW1fNDQweDQ0/MC9wdWJsaWMvMjAy/Mi0wNy9Hb2xkZW4t/UmV0cmlldmVyLmpw/Zz9pdG9rPVkwdUdl/cFBX",
-        "width": 500
-      },
-      "title": "Golden Retriever Dog Breed",
-      "url": "https://www.purina.co.uk/find-a-pet/dog-breeds/golden-retriever"
-    },
-    {
-      "confidence": "high",
-      "description": "",
-      "display_url": "www.vecteezy.com › free-photos  › golden-retrievers",
-      "family_friendly": true,
-      "from_context": false,
-      "is_source_both": false,
-      "is_source_local": false,
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/wXE_QhZMH_Dur7FPSp0pCRqzNj4qIMGJ9tRLfPqr51o/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYWQxNmM1ODc0/ODU1YzQ3MTMzN2Ex/ZGUxNDU2MzlmMGZi/OGMyYmFhODAzMmM3/NDNjZTFhMGNlMDMz/OTUzMDZkZi93d3cu/dmVjdGVlenkuY29t/Lw",
-        "hostname": "www.vecteezy.com",
-        "netloc": "www.vecteezy.com",
-        "path": "› free-photos  › golden-retrievers",
-        "scheme": "https"
-      },
-      "page_fetched": "2026-05-17T23:56:24Z",
-      "page_fetched_at": "2026-05-17T23:56:24Z",
-      "page_fetched_utc": 1779062184,
-      "position": 16,
-      "properties": {
-        "height": 350,
-        "placeholder": "https://imgs.search.brave.com/vSJ128vy6qDJ1mkmdcFU9gnZRutwLiU6X-rDj0mu0VI/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNzQv/MjE0LzYxNi9zbWFs/bC9wdXJlYnJlZC1n/b2xkZW4tcmV0cmll/dmVyLWRvZy1wYW50/aW5nLWhhcHBpbHkt/aW4td2FybS1ldmVu/aW5nLXN1bmxpZ2h0/LWR1cmluZy1hLW91/dGRvb3ItcG9ydHJh/aXQtZnJlZS1waG90/by5qcGVn",
-        "resized": "https://imgs.search.brave.com/xST0_IVhcPlwLlc2IMvgDGOzvSRjdHmEv04RjrooSDw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNzQv/MjE0LzYxNi9zbWFs/bC9wdXJlYnJlZC1n/b2xkZW4tcmV0cmll/dmVyLWRvZy1wYW50/aW5nLWhhcHBpbHkt/aW4td2FybS1ldmVu/aW5nLXN1bmxpZ2h0/LWR1cmluZy1hLW91/dGRvb3ItcG9ydHJh/aXQtZnJlZS1waG90/by5qcGVn",
-        "url": "https://static.vecteezy.com/system/resources/thumbnails/074/214/616/small/purebred-golden-retriever-dog-panting-happily-in-warm-evening-sunlight-during-a-outdoor-portrait-free-photo.jpeg",
-        "width": 622
-      },
-      "sitelinks": [],
-      "snippet": "",
-      "source": "vecteezy.com",
-      "thumbnail": {
-        "height": 281,
-        "is_tripadvisor": false,
-        "original": "https://static.vecteezy.com/system/resources/thumbnails/074/214/616/small/purebred-golden-retriever-dog-panting-happily-in-warm-evening-sunlight-during-a-outdoor-portrait-free-photo.jpeg",
-        "src": "https://imgs.search.brave.com/Rr3vkDdL5R6-8AQaLVFkZF1nX16L66FMyl-wKcuzUmE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNzQv/MjE0LzYxNi9zbWFs/bC9wdXJlYnJlZC1n/b2xkZW4tcmV0cmll/dmVyLWRvZy1wYW50/aW5nLWhhcHBpbHkt/aW4td2FybS1ldmVu/aW5nLXN1bmxpZ2h0/LWR1cmluZy1hLW91/dGRvb3ItcG9ydHJh/aXQtZnJlZS1waG90/by5qcGVn",
-        "width": 500
-      },
-      "title": "Purebred Golden Retriever dog panting happily in warm evening sunlight during a outdoor portrait. photo",
-      "url": "https://www.vecteezy.com/free-photos/golden-retrievers"
-    },
-    {
-      "confidence": "high",
-      "description": "",
-      "display_url": "www.gettyimages.com › photos  › golden-retreiver",
+      "display_url": "www.gettyimages.com › photos  › golden-retriever",
       "family_friendly": true,
       "from_context": false,
       "is_source_both": false,
@@ -656,71 +500,32 @@
         "favicon": "https://imgs.search.brave.com/pi_-iHcSZ0f3mXMHIzy40iW0l1FZzm1LsS3d544QqYs/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvODc0ZTlhMjY4/MTM3N2MyZmQwMTNk/MmI0Y2UwMDUxMjM1/YjRlNDYyM2VkYmVl/NDk3MTUwOWI2Nzk0/MDZmMmZlYi93d3cu/Z2V0dHlpbWFnZXMu/Y29tLw",
         "hostname": "www.gettyimages.com",
         "netloc": "www.gettyimages.com",
-        "path": "› photos  › golden-retreiver",
+        "path": "› photos  › golden-retriever",
         "scheme": "https"
       },
-      "page_fetched": "2026-07-16T01:30:11Z",
-      "page_fetched_at": "2026-07-16T01:30:11Z",
-      "page_fetched_utc": 1784165411,
-      "position": 17,
+      "page_fetched": "2026-11-21T08:56:34Z",
+      "page_fetched_at": "2026-11-21T08:56:34Z",
+      "page_fetched_utc": 1795251394,
+      "position": 13,
       "properties": {
-        "height": 612,
-        "placeholder": "https://imgs.search.brave.com/zVUTWty7oDANMUqee9y_YrjTVx2dv-nj-u2zqqoBXnQ/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTcz/NjMzOTc3L3Bob3Rv/L2JlYXV0aWZ1bC1n/b2xkZW4tcmV0cmll/dmVyLmpwZz9zPTYx/Mng2MTImdz0wJms9/MjAmYz1LMjYyWjNY/SXlldmtvTkg0U3B6/aDl5dEdRQVljMFA5/RFNJX2Z3QWNKWmtr/PQ",
-        "resized": "https://imgs.search.brave.com/AFXMgD-SZvCcfd2ihRcm-pyq2h7rJE7nlas4PXya3Ds/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTcz/NjMzOTc3L3Bob3Rv/L2JlYXV0aWZ1bC1n/b2xkZW4tcmV0cmll/dmVyLmpwZz9zPTYx/Mng2MTImdz0wJms9/MjAmYz1LMjYyWjNY/SXlldmtvTkg0U3B6/aDl5dEdRQVljMFA5/RFNJX2Z3QWNKWmtr/PQ",
-        "url": "https://media.gettyimages.com/id/173633977/photo/beautiful-golden-retriever.jpg?s=612x612&w=0&k=20&c=K262Z3XIyevkoNH4Spzh9ytGQAYc0P9DSI_fwAcJZkk=",
-        "width": 408
+        "height": 408,
+        "placeholder": "https://imgs.search.brave.com/QzxEW5BuiNOBxoA60Yse0dugQhNDiQLCwWvOL9GWd2s/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTU3/Nzc1MTM2L3Bob3Rv/L2dvbGRlbi1yZXRy/aWV2ZXIuanBnP3M9/NjEyeDYxMiZ3PTAm/az0yMCZjPUQ5XzVJ/NE1TLTF0YUdHdWk4/cVVvT3lZUVBWay1y/TmFYcDhKMUFzS3J2/NXc9",
+        "resized": "https://imgs.search.brave.com/7V7NldszU9S9c9KhtFkjELDKTMeUxhVj1J28KMsKyN4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTU3/Nzc1MTM2L3Bob3Rv/L2dvbGRlbi1yZXRy/aWV2ZXIuanBnP3M9/NjEyeDYxMiZ3PTAm/az0yMCZjPUQ5XzVJ/NE1TLTF0YUdHdWk4/cVVvT3lZUVBWay1y/TmFYcDhKMUFzS3J2/NXc9",
+        "url": "https://media.gettyimages.com/id/157775136/photo/golden-retriever.jpg?s=612x612&w=0&k=20&c=D9_5I4MS-1taGGui8qUoOyYQPVk-rNaXp8J1AsKrv5w=",
+        "width": 612
       },
       "sitelinks": [],
       "snippet": "",
       "source": "gettyimages.com",
       "thumbnail": {
-        "height": 612,
+        "height": 333,
         "is_tripadvisor": false,
-        "original": "https://media.gettyimages.com/id/173633977/photo/beautiful-golden-retriever.jpg?s=612x612&w=0&k=20&c=K262Z3XIyevkoNH4Spzh9ytGQAYc0P9DSI_fwAcJZkk=",
-        "src": "https://imgs.search.brave.com/CDjamw4E1EyD4L0WVWlssdmkKArR4u19izbAySTq_ac/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTcz/NjMzOTc3L3Bob3Rv/L2JlYXV0aWZ1bC1n/b2xkZW4tcmV0cmll/dmVyLmpwZz9zPTYx/Mng2MTImdz0wJms9/MjAmYz1LMjYyWjNY/SXlldmtvTkg0U3B6/aDl5dEdRQVljMFA5/RFNJX2Z3QWNKWmtr/PQ",
-        "width": 408
-      },
-      "title": "beautiful golden retriever - golden retreiver stock pictures, royalty-free photos & images",
-      "url": "https://www.gettyimages.com/photos/golden-retreiver"
-    },
-    {
-      "confidence": "high",
-      "description": "",
-      "display_url": "www.istockphoto.com › photos  › golden-retriever",
-      "family_friendly": true,
-      "from_context": false,
-      "is_source_both": false,
-      "is_source_local": false,
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/wQVEF5FW73R4v-QNAbkgFGNk4JstIDlPCAWFFovD7Us/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYTJmNDZjOTkz/MGJjNmE2MGE0NDMw/NGUxYTBhNjI3MWFh/N2FkYmRmZjRjOTEz/Y2JmM2UyZThhMGU2/NGNmMDA0OC93d3cu/aXN0b2NrcGhvdG8u/Y29tLw",
-        "hostname": "www.istockphoto.com",
-        "netloc": "www.istockphoto.com",
-        "path": "› photos  › golden-retriever",
-        "scheme": "https"
-      },
-      "page_fetched": "2026-11-29T09:31:00Z",
-      "page_fetched_at": "2026-11-29T09:31:00Z",
-      "page_fetched_utc": 1795944660,
-      "position": 18,
-      "properties": {
-        "height": 459,
-        "placeholder": "https://imgs.search.brave.com/mb3-QTI-qROOsbsNsCQwePiN8VSrpw1F0H4_MzK9cNA/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjE1/NjM4NTk2NC9waG90/by9hLWdvbGRlbi1y/ZXRyaWV2ZXItc2l0/LWFuZC1zbWlsZS5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/Rld3OGJiSDZlcV8w/MGlrMk9ZZHM2V2Rx/amVoNFJaQTdpX1M2/RENJYWl4WT0",
-        "resized": "https://imgs.search.brave.com/CqA8PMtZbEUFfGq83KGRm7aErOeIHbcDjkxZYp4Z3hU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjE1/NjM4NTk2NC9waG90/by9hLWdvbGRlbi1y/ZXRyaWV2ZXItc2l0/LWFuZC1zbWlsZS5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/Rld3OGJiSDZlcV8w/MGlrMk9ZZHM2V2Rx/amVoNFJaQTdpX1M2/RENJYWl4WT0",
-        "url": "https://media.istockphoto.com/id/2156385964/photo/a-golden-retriever-sit-and-smile.jpg?s=612x612&w=0&k=20&c=FWw8bbH6eq_00ik2OYds6Wdqjeh4RZA7i_S6DCIaixY=",
-        "width": 612
-      },
-      "sitelinks": [],
-      "snippet": "",
-      "source": "istockphoto.com",
-      "thumbnail": {
-        "height": 375,
-        "is_tripadvisor": false,
-        "original": "https://media.istockphoto.com/id/2156385964/photo/a-golden-retriever-sit-and-smile.jpg?s=612x612&w=0&k=20&c=FWw8bbH6eq_00ik2OYds6Wdqjeh4RZA7i_S6DCIaixY=",
-        "src": "https://imgs.search.brave.com/gRAvIKzgeJmnsulavuSowPvbinAmmrTZnS1d0FnmO8A/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjE1/NjM4NTk2NC9waG90/by9hLWdvbGRlbi1y/ZXRyaWV2ZXItc2l0/LWFuZC1zbWlsZS5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/Rld3OGJiSDZlcV8w/MGlrMk9ZZHM2V2Rx/amVoNFJaQTdpX1M2/RENJYWl4WT0",
+        "original": "https://media.gettyimages.com/id/157775136/photo/golden-retriever.jpg?s=612x612&w=0&k=20&c=D9_5I4MS-1taGGui8qUoOyYQPVk-rNaXp8J1AsKrv5w=",
+        "src": "https://imgs.search.brave.com/d1fc7mpizhGNSvPFhLhzz8GlnPN0FQP3idQGz5h-vwc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTU3/Nzc1MTM2L3Bob3Rv/L2dvbGRlbi1yZXRy/aWV2ZXIuanBnP3M9/NjEyeDYxMiZ3PTAm/az0yMCZjPUQ5XzVJ/NE1TLTF0YUdHdWk4/cVVvT3lZUVBWay1y/TmFYcDhKMUFzS3J2/NXc9",
         "width": 500
       },
-      "title": "A Golden Retriever sit and smile The studio portrait of the puppy dog Golden Retriever with a smile sitting on the white background golden retriever stock pictures, royalty-free photos & images",
-      "url": "https://www.istockphoto.com/photos/golden-retriever"
+      "title": "golden retriever! - golden retriever stock pictures, royalty-free photos & images",
+      "url": "https://www.gettyimages.com/photos/golden-retriever"
     },
     {
       "confidence": "high",
@@ -740,7 +545,7 @@
       "page_fetched": "2026-12-01T09:26:53Z",
       "page_fetched_at": "2026-12-01T09:26:53Z",
       "page_fetched_utc": 1796117213,
-      "position": 19,
+      "position": 14,
       "properties": {
         "height": 408,
         "placeholder": "https://imgs.search.brave.com/ZvGooljOJZjyClKfLHIAtLdPp-zttlvvq_4_ArNJC6g/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjIy/OTQ5MjY0MS9waG90/by9nb2xkZW4tcmV0/cmlldmVyLWNsb3Nl/LXVwLW9uLXdoaXRl/LWJhY2tncm91bmQu/anBnP3M9NjEyeDYx/MiZ3PTAmaz0yMCZj/PVlGVkd3bDZpMHRE/UGRYTXVoTHBUSzNF/T01KMHg0ZmJrYlJS/VEhtckNoMGs9",
@@ -764,6 +569,123 @@
     {
       "confidence": "high",
       "description": "",
+      "display_url": "www.gettyimages.com › photos  › golden-retreiver",
+      "family_friendly": true,
+      "from_context": false,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/pi_-iHcSZ0f3mXMHIzy40iW0l1FZzm1LsS3d544QqYs/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvODc0ZTlhMjY4/MTM3N2MyZmQwMTNk/MmI0Y2UwMDUxMjM1/YjRlNDYyM2VkYmVl/NDk3MTUwOWI2Nzk0/MDZmMmZlYi93d3cu/Z2V0dHlpbWFnZXMu/Y29tLw",
+        "hostname": "www.gettyimages.com",
+        "netloc": "www.gettyimages.com",
+        "path": "› photos  › golden-retreiver",
+        "scheme": "https"
+      },
+      "page_fetched": "2026-07-16T01:30:11Z",
+      "page_fetched_at": "2026-07-16T01:30:11Z",
+      "page_fetched_utc": 1784165411,
+      "position": 15,
+      "properties": {
+        "height": 612,
+        "placeholder": "https://imgs.search.brave.com/zVUTWty7oDANMUqee9y_YrjTVx2dv-nj-u2zqqoBXnQ/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTcz/NjMzOTc3L3Bob3Rv/L2JlYXV0aWZ1bC1n/b2xkZW4tcmV0cmll/dmVyLmpwZz9zPTYx/Mng2MTImdz0wJms9/MjAmYz1LMjYyWjNY/SXlldmtvTkg0U3B6/aDl5dEdRQVljMFA5/RFNJX2Z3QWNKWmtr/PQ",
+        "resized": "https://imgs.search.brave.com/AFXMgD-SZvCcfd2ihRcm-pyq2h7rJE7nlas4PXya3Ds/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTcz/NjMzOTc3L3Bob3Rv/L2JlYXV0aWZ1bC1n/b2xkZW4tcmV0cmll/dmVyLmpwZz9zPTYx/Mng2MTImdz0wJms9/MjAmYz1LMjYyWjNY/SXlldmtvTkg0U3B6/aDl5dEdRQVljMFA5/RFNJX2Z3QWNKWmtr/PQ",
+        "url": "https://media.gettyimages.com/id/173633977/photo/beautiful-golden-retriever.jpg?s=612x612&w=0&k=20&c=K262Z3XIyevkoNH4Spzh9ytGQAYc0P9DSI_fwAcJZkk=",
+        "width": 408
+      },
+      "sitelinks": [],
+      "snippet": "",
+      "source": "gettyimages.com",
+      "thumbnail": {
+        "height": 612,
+        "is_tripadvisor": false,
+        "original": "https://media.gettyimages.com/id/173633977/photo/beautiful-golden-retriever.jpg?s=612x612&w=0&k=20&c=K262Z3XIyevkoNH4Spzh9ytGQAYc0P9DSI_fwAcJZkk=",
+        "src": "https://imgs.search.brave.com/CDjamw4E1EyD4L0WVWlssdmkKArR4u19izbAySTq_ac/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTcz/NjMzOTc3L3Bob3Rv/L2JlYXV0aWZ1bC1n/b2xkZW4tcmV0cmll/dmVyLmpwZz9zPTYx/Mng2MTImdz0wJms9/MjAmYz1LMjYyWjNY/SXlldmtvTkg0U3B6/aDl5dEdRQVljMFA5/RFNJX2Z3QWNKWmtr/PQ",
+        "width": 408
+      },
+      "title": "beautiful golden retriever - golden retreiver stock pictures, royalty-free photos & images",
+      "url": "https://www.gettyimages.com/photos/golden-retreiver"
+    },
+    {
+      "confidence": "high",
+      "description": "",
+      "display_url": "www.purina.co.uk › find-a-pet  › dog-breeds  › golden-retriever",
+      "family_friendly": true,
+      "from_context": false,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/qHYAvPNDk-LbRLRWdJav6fpclxxjskm2KOQTK9KG_I4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZDVmZjI5ZDg4/YjhkZTY5ZDdjYTdj/NjI4M2MzZmMzYWIy/YjFmNTNjZDcxNTIy/NjA2NWQ1OGQ0ZTgz/YmFmOWEzZi93d3cu/cHVyaW5hLmNvLnVr/Lw",
+        "hostname": "www.purina.co.uk",
+        "netloc": "www.purina.co.uk",
+        "path": "› find-a-pet  › dog-breeds  › golden-retriever",
+        "scheme": "https"
+      },
+      "page_fetched": "2026-12-01T20:37:42Z",
+      "page_fetched_at": "2026-12-01T20:37:42Z",
+      "page_fetched_utc": 1796157462,
+      "position": 16,
+      "properties": {
+        "height": 526,
+        "placeholder": "https://imgs.search.brave.com/fIjr8olNNsWwXAchhn3tAb-omnSD5Co8g8OMIw6k5VA/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly93d3cu/cHVyaW5hLmNvLnVr/L3NpdGVzL2RlZmF1/bHQvZmlsZXMvc3R5/bGVzL3NxdWFyZV9t/ZWRpdW1fNDQweDQ0/MC9wdWJsaWMvMjAy/Mi0wOS9nb2xkZW4l/MjByZXRyaWV2ZXIu/anBnP2g9NDFmMTc5/YWMmaXRvaz1MeGNH/Q3RxMA",
+        "resized": "https://imgs.search.brave.com/lpMA4TgjJdzPC-4bt1HJP5tEEq9mS69M2OGNCoJ0_TQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cHVyaW5hLmNvLnVr/L3NpdGVzL2RlZmF1/bHQvZmlsZXMvc3R5/bGVzL3NxdWFyZV9t/ZWRpdW1fNDQweDQ0/MC9wdWJsaWMvMjAy/Mi0wOS9nb2xkZW4l/MjByZXRyaWV2ZXIu/anBnP2g9NDFmMTc5/YWMmaXRvaz1MeGNH/Q3RxMA",
+        "url": "https://www.purina.co.uk/sites/default/files/styles/square_medium_440x440/public/2022-09/golden%20retriever.jpg?h=41f179ac&itok=LxcGCtq0",
+        "width": 526
+      },
+      "sitelinks": [],
+      "snippet": "",
+      "source": "purina.co.uk",
+      "thumbnail": {
+        "height": 500,
+        "is_tripadvisor": false,
+        "original": "https://www.purina.co.uk/sites/default/files/styles/square_medium_440x440/public/2022-09/golden%20retriever.jpg?h=41f179ac&itok=LxcGCtq0",
+        "src": "https://imgs.search.brave.com/AhyuEDaArn9x2RAWi-1vn4aJgFp7YdJFAx4d3cz_Gxo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/cHVyaW5hLmNvLnVr/L3NpdGVzL2RlZmF1/bHQvZmlsZXMvc3R5/bGVzL3NxdWFyZV9t/ZWRpdW1fNDQweDQ0/MC9wdWJsaWMvMjAy/Mi0wOS9nb2xkZW4l/MjByZXRyaWV2ZXIu/anBnP2g9NDFmMTc5/YWMmaXRvaz1MeGNH/Q3RxMA",
+        "width": 500
+      },
+      "title": "golden retriever",
+      "url": "https://www.purina.co.uk/find-a-pet/dog-breeds/golden-retriever"
+    },
+    {
+      "confidence": "high",
+      "description": "",
+      "display_url": "www.petinsurance.com › healthzone  › all-dog-breeds  › golden-retriever",
+      "family_friendly": true,
+      "from_context": false,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/_UgdHNPUsJLPghvjvNDA8u4RWBNm16VHUrnD8S_O_WQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDZiM2I4OWUx/Yjc5OTE4ODk1OTIz/Y2Q4ZjU3YWFhMDU0/NGZlYTViMWI5ZjBj/NjkyYTQ0MWZjZjVk/YWNkMzVmMi93d3cu/cGV0aW5zdXJhbmNl/LmNvbS8",
+        "hostname": "www.petinsurance.com",
+        "netloc": "www.petinsurance.com",
+        "path": "› healthzone  › all-dog-breeds  › golden-retriever",
+        "scheme": "https"
+      },
+      "page_fetched": "2026-11-20T19:58:20Z",
+      "page_fetched_at": "2026-11-20T19:58:20Z",
+      "page_fetched_utc": 1795204700,
+      "position": 17,
+      "properties": {
+        "height": 308,
+        "placeholder": "https://imgs.search.brave.com/EOWx9N9ORjzrNpH5QuzmHu0x9HHwu4u_lKuHMnyOEI4/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9pbWFn/ZXMuY3RmYXNzZXRz/Lm5ldC80NDB5OWI1/NDV5ZDkvMnZqV1hi/bDVraFRrT1kyYWl4/bWRDdy80N2MxZDQx/NGE4ZTk0YzQyM2Yy/Mzk5NThlOGZhNTBk/Mi9Hb2xkZW5fUmV0/cmlldmVyNTg3NC5q/cGc_Zm09YXZpZiZx/PTUwJnc9NjAw",
+        "resized": "https://imgs.search.brave.com/eDmsJf7C1GU5FUr-MInuq1qqpwTaKAjlJK1ACIFeAlk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuY3RmYXNzZXRz/Lm5ldC80NDB5OWI1/NDV5ZDkvMnZqV1hi/bDVraFRrT1kyYWl4/bWRDdy80N2MxZDQx/NGE4ZTk0YzQyM2Yy/Mzk5NThlOGZhNTBk/Mi9Hb2xkZW5fUmV0/cmlldmVyNTg3NC5q/cGc_Zm09YXZpZiZx/PTUwJnc9NjAw",
+        "url": "https://images.ctfassets.net/440y9b545yd9/2vjWXbl5khTkOY2aixmdCw/47c1d414a8e94c423f239958e8fa50d2/Golden_Retriever5874.jpg?fm=avif&q=50&w=600",
+        "width": 345
+      },
+      "sitelinks": [],
+      "snippet": "",
+      "source": "petinsurance.com",
+      "thumbnail": {
+        "height": 308,
+        "is_tripadvisor": false,
+        "original": "https://images.ctfassets.net/440y9b545yd9/2vjWXbl5khTkOY2aixmdCw/47c1d414a8e94c423f239958e8fa50d2/Golden_Retriever5874.jpg?fm=avif&q=50&w=600",
+        "src": "https://imgs.search.brave.com/jZJYh9W7REpWeD6C-e2uLkYcB_b3w0PzxN3ytlqPGW4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuY3RmYXNzZXRz/Lm5ldC80NDB5OWI1/NDV5ZDkvMnZqV1hi/bDVraFRrT1kyYWl4/bWRDdy80N2MxZDQx/NGE4ZTk0YzQyM2Yy/Mzk5NThlOGZhNTBk/Mi9Hb2xkZW5fUmV0/cmlldmVyNTg3NC5q/cGc_Zm09YXZpZiZx/PTUwJnc9NjAw",
+        "width": 345
+      },
+      "title": "Golden Retriever5874",
+      "url": "https://www.petinsurance.com/healthzone/all-dog-breeds/golden-retriever/"
+    },
+    {
+      "confidence": "high",
+      "description": "",
       "display_url": "www.vecteezy.com › free-photos  › golden-retriever",
       "family_friendly": true,
       "from_context": false,
@@ -779,7 +701,7 @@
       "page_fetched": "2026-11-18T06:25:11Z",
       "page_fetched_at": "2026-11-18T06:25:11Z",
       "page_fetched_utc": 1794983111,
-      "position": 20,
+      "position": 18,
       "properties": {
         "height": 350,
         "placeholder": "https://imgs.search.brave.com/sxkBvEEC2gAaNSyWcvnVQzH5wNBc59WvA6R8FJSwqvM/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNTAv/MDI0Lzc2OS9zbWFs/bC9hLWdvbGRlbi1y/ZXRyaWV2ZXItaXMt/YS1tZWRpdW0tbGFy/Z2UtYnJlZWQtb2Yt/ZG9nLWZyZWUtcGhv/dG8uanBn",
@@ -799,6 +721,84 @@
       },
       "title": "A golden retriever is a medium-large breed of dog photo",
       "url": "https://www.vecteezy.com/free-photos/golden-retriever"
+    },
+    {
+      "confidence": "high",
+      "description": "",
+      "display_url": "www.istockphoto.com › photos  › golden-retriever",
+      "family_friendly": true,
+      "from_context": false,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/wQVEF5FW73R4v-QNAbkgFGNk4JstIDlPCAWFFovD7Us/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYTJmNDZjOTkz/MGJjNmE2MGE0NDMw/NGUxYTBhNjI3MWFh/N2FkYmRmZjRjOTEz/Y2JmM2UyZThhMGU2/NGNmMDA0OC93d3cu/aXN0b2NrcGhvdG8u/Y29tLw",
+        "hostname": "www.istockphoto.com",
+        "netloc": "www.istockphoto.com",
+        "path": "› photos  › golden-retriever",
+        "scheme": "https"
+      },
+      "page_fetched": "2026-11-29T09:31:00Z",
+      "page_fetched_at": "2026-11-29T09:31:00Z",
+      "page_fetched_utc": 1795944660,
+      "position": 19,
+      "properties": {
+        "height": 459,
+        "placeholder": "https://imgs.search.brave.com/mb3-QTI-qROOsbsNsCQwePiN8VSrpw1F0H4_MzK9cNA/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjE1/NjM4NTk2NC9waG90/by9hLWdvbGRlbi1y/ZXRyaWV2ZXItc2l0/LWFuZC1zbWlsZS5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/Rld3OGJiSDZlcV8w/MGlrMk9ZZHM2V2Rx/amVoNFJaQTdpX1M2/RENJYWl4WT0",
+        "resized": "https://imgs.search.brave.com/CqA8PMtZbEUFfGq83KGRm7aErOeIHbcDjkxZYp4Z3hU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjE1/NjM4NTk2NC9waG90/by9hLWdvbGRlbi1y/ZXRyaWV2ZXItc2l0/LWFuZC1zbWlsZS5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/Rld3OGJiSDZlcV8w/MGlrMk9ZZHM2V2Rx/amVoNFJaQTdpX1M2/RENJYWl4WT0",
+        "url": "https://media.istockphoto.com/id/2156385964/photo/a-golden-retriever-sit-and-smile.jpg?s=612x612&w=0&k=20&c=FWw8bbH6eq_00ik2OYds6Wdqjeh4RZA7i_S6DCIaixY=",
+        "width": 612
+      },
+      "sitelinks": [],
+      "snippet": "",
+      "source": "istockphoto.com",
+      "thumbnail": {
+        "height": 375,
+        "is_tripadvisor": false,
+        "original": "https://media.istockphoto.com/id/2156385964/photo/a-golden-retriever-sit-and-smile.jpg?s=612x612&w=0&k=20&c=FWw8bbH6eq_00ik2OYds6Wdqjeh4RZA7i_S6DCIaixY=",
+        "src": "https://imgs.search.brave.com/gRAvIKzgeJmnsulavuSowPvbinAmmrTZnS1d0FnmO8A/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjE1/NjM4NTk2NC9waG90/by9hLWdvbGRlbi1y/ZXRyaWV2ZXItc2l0/LWFuZC1zbWlsZS5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/Rld3OGJiSDZlcV8w/MGlrMk9ZZHM2V2Rx/amVoNFJaQTdpX1M2/RENJYWl4WT0",
+        "width": 500
+      },
+      "title": "A Golden Retriever sit and smile The studio portrait of the puppy dog Golden Retriever with a smile sitting on the white background golden retriever stock pictures, royalty-free photos & images",
+      "url": "https://www.istockphoto.com/photos/golden-retriever"
+    },
+    {
+      "confidence": "high",
+      "description": "",
+      "display_url": "stock.adobe.com › search",
+      "family_friendly": true,
+      "from_context": false,
+      "is_source_both": false,
+      "is_source_local": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/ZxIJGoK8dKjPx3r6T5VEe1HXg5wLOSkejXoCy5fIufQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTFhMDJkZGQ1/OWEwZTBhOGJjODU2/ZDcwNTQ1MzYyYmNm/NDlhYTY4Y2FhYjY4/MjYzNTgxMWUwM2Q3/YmJmZTQ2ZS9zdG9j/ay5hZG9iZS5jb20v",
+        "hostname": "stock.adobe.com",
+        "netloc": "stock.adobe.com",
+        "path": "› search",
+        "scheme": "https"
+      },
+      "page_fetched": "2026-11-10T16:50:14Z",
+      "page_fetched_at": "2026-11-10T16:50:14Z",
+      "page_fetched_utc": 1794329414,
+      "position": 20,
+      "properties": {
+        "height": 360,
+        "placeholder": "https://imgs.search.brave.com/oUpJeNT6rf1t7K3HKTicu5-fW-QldG_FZ3HHfqriYnI/rs:fit:76:0:0:0/g:ce/q:10/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA2LzA2LzU2LzM3/LzM2MF9GXzYwNjU2/MzczMl8yZjBtbzAx/WHNpZnZGT1VvTnNR/elhqSTh4UUVPa01j/eS5qcGc",
+        "resized": "https://imgs.search.brave.com/n5ULY-6MGVzZrFyJKi_sW9yXEBGkT76CwQx5Ex_ReP4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA2LzA2LzU2LzM3/LzM2MF9GXzYwNjU2/MzczMl8yZjBtbzAx/WHNpZnZGT1VvTnNR/elhqSTh4UUVPa01j/eS5qcGc",
+        "url": "https://t4.ftcdn.net/jpg/06/06/56/37/360_F_606563732_2f0mo01XsifvFOUoNsQzXjI8xQEOkMcy.jpg",
+        "width": 643
+      },
+      "sitelinks": [],
+      "snippet": "",
+      "source": "stock.adobe.com",
+      "thumbnail": {
+        "height": 280,
+        "is_tripadvisor": false,
+        "original": "https://t4.ftcdn.net/jpg/06/06/56/37/360_F_606563732_2f0mo01XsifvFOUoNsQzXjI8xQEOkMcy.jpg",
+        "src": "https://imgs.search.brave.com/baJ_tPsk9cPV1z_yHXIzHnv-BqrpmKkiz1TtljPbkPo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA2LzA2LzU2LzM3/LzM2MF9GXzYwNjU2/MzczMl8yZjBtbzAx/WHNpZnZGT1VvTnNR/elhqSTh4UUVPa01j/eS5qcGc",
+        "width": 500
+      },
+      "title": "happy golden retriever dog in the foreground create with ia",
+      "url": "https://stock.adobe.com/search?k=happy+golden+retriever"
     }
   ],
   "safe_search": "moderate",

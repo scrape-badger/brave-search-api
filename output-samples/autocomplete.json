@@ -1,7 +1,7 @@
 {
   "country": "us",
-  "fetched_at": "2026-12-01T23:21:20.70500047Z",
-  "fetched_utc": 1796167280.705,
+  "fetched_at": "2026-12-02T00:08:09.980839125Z",
+  "fetched_utc": 1796170089.98,
   "query": "password man",
   "result_count": 8,
   "source_url": "https://search.brave.com/search?q=password+man&source=web",

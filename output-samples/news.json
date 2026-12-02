@@ -1,7 +1,7 @@
 {
   "country": "us",
-  "fetched_at": "2026-12-01T23:21:20.207319113Z",
-  "fetched_utc": 1796167280.207,
+  "fetched_at": "2026-12-02T00:08:09.473358645Z",
+  "fetched_utc": 1796170089.473,
   "query": "artificial intelligence",
   "query_info": {
     "applied_preferences": {
@@ -23,33 +23,6 @@
   "results": [
     {
       "age": "1 day ago",
-      "description": "The artificial intelligence company Anthropic has found a hypothetical pathway to attack an important encryption technology.",
-      "display_url": "npr.org › 2026  › 11  › 30  › nx-s1-6058206  › anthropic-ai-lattice-advanced-encryption",
-      "is_live": false,
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/Y1l6Dzd6VM4_ltfNpwB9Esia4wtA5Fyy600GWlxTPcY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGY0NTM3MmEx/MjJkYTQ5YTlmYjFk/YTJhYmNjNGM5M2Q2/NThjYjg0YWMxY2My/YmU5NDlmMTQ0YzJi/YzNjNGFlMS93d3cu/bnByLm9yZy8",
-        "hostname": "www.npr.org",
-        "netloc": "npr.org",
-        "path": "› 2026  › 11  › 30  › nx-s1-6058206  › anthropic-ai-lattice-advanced-encryption",
-        "scheme": "https"
-      },
-      "position": 1,
-      "profile": {
-        "name": "NPR",
-        "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
-      },
-      "site_name": "NPR",
-      "sitelinks": [],
-      "snippet": "The artificial intelligence company Anthropic has found a hypothetical pathway to attack an important encryption technology.",
-      "thumbnail": {
-        "is_tripadvisor": false,
-        "src": "https://imgs.search.brave.com/Yq-igvIioccPuwrGx8ofC7HZgr42Ft_-oQzPljYzfMo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9ucHIu/YnJpZ2h0c3BvdGNk/bi5jb20vZGltczMv/ZGVmYXVsdC9zdHJp/cC9mYWxzZS9jcm9w/LzEwMjR4NTc2KzAr/MTA3L3Jlc2l6ZS8x/NDAwL3F1YWxpdHkv/ODUvZm9ybWF0L3dl/YnAvP3VybD1odHRw/cyUzQSUyRiUyRm5w/ci1wcm9kdWN0aW9u/LW5wci5zMy51cy1l/YXN0LTEuYW1hem9u/YXdzLmNvbSUyRmJy/aWdodHNwb3QlMkZm/ZiUyRmE1JTJGNmY5/NTA0NTk0NzNiYjUy/YWI0MjM0MjhjZTZl/YiUyRmdldHR5aW1h/Z2VzLTIzMDcwNDM3/ODkuanBn"
-      },
-      "title": "Anthropic finds a way to crack lattice-based encryption in theory : NPR",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
-    },
-    {
-      "age": "1 day ago",
       "description": "Anthropic stock is trading about 10% higher on Monday, the same day that CEO and co-founder Dario Amodei shared the link to an essay he wrote advocating for federal legislation to regulate top artificial intelligence companies.",
       "display_url": "foxbusiness.com › politics  › anthropic-ceo-advocates-federal-regulations-industry",
       "is_live": false,
@@ -60,7 +33,7 @@
         "path": "› politics  › anthropic-ceo-advocates-federal-regulations-industry",
         "scheme": "https"
       },
-      "position": 2,
+      "position": 1,
       "profile": {
         "name": "Fox Business",
         "url": "https://www.foxbusiness.com/politics/anthropic-ceo-advocates-federal-regulations-industry"
@@ -74,6 +47,33 @@
       },
       "title": "Anthropic stock soars Monday as CEO pushes for federal regulations on artificial intelligence industry",
       "url": "https://www.foxbusiness.com/politics/anthropic-ceo-advocates-federal-regulations-industry"
+    },
+    {
+      "age": "1 day ago",
+      "description": "The artificial intelligence company Anthropic has found a hypothetical pathway to attack an important encryption technology.",
+      "display_url": "npr.org › 2026  › 11  › 30  › nx-s1-6058206  › anthropic-ai-lattice-advanced-encryption",
+      "is_live": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/Y1l6Dzd6VM4_ltfNpwB9Esia4wtA5Fyy600GWlxTPcY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGY0NTM3MmEx/MjJkYTQ5YTlmYjFk/YTJhYmNjNGM5M2Q2/NThjYjg0YWMxY2My/YmU5NDlmMTQ0YzJi/YzNjNGFlMS93d3cu/bnByLm9yZy8",
+        "hostname": "www.npr.org",
+        "netloc": "npr.org",
+        "path": "› 2026  › 11  › 30  › nx-s1-6058206  › anthropic-ai-lattice-advanced-encryption",
+        "scheme": "https"
+      },
+      "position": 2,
+      "profile": {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+      },
+      "site_name": "NPR",
+      "sitelinks": [],
+      "snippet": "The artificial intelligence company Anthropic has found a hypothetical pathway to attack an important encryption technology.",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "src": "https://imgs.search.brave.com/Yq-igvIioccPuwrGx8ofC7HZgr42Ft_-oQzPljYzfMo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9ucHIu/YnJpZ2h0c3BvdGNk/bi5jb20vZGltczMv/ZGVmYXVsdC9zdHJp/cC9mYWxzZS9jcm9w/LzEwMjR4NTc2KzAr/MTA3L3Jlc2l6ZS8x/NDAwL3F1YWxpdHkv/ODUvZm9ybWF0L3dl/YnAvP3VybD1odHRw/cyUzQSUyRiUyRm5w/ci1wcm9kdWN0aW9u/LW5wci5zMy51cy1l/YXN0LTEuYW1hem9u/YXdzLmNvbSUyRmJy/aWdodHNwb3QlMkZm/ZiUyRmE1JTJGNmY5/NTA0NTk0NzNiYjUy/YWI0MjM0MjhjZTZl/YiUyRmdldHR5aW1h/Z2VzLTIzMDcwNDM3/ODkuanBn"
+      },
+      "title": "Anthropic finds a way to crack lattice-based encryption in theory : NPR",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
     },
     {
       "age": "1 day ago",
@@ -103,31 +103,31 @@
       "url": "https://www.kff.org/other-health/health-policy-101-artificial-intelligence-and-health-policy/"
     },
     {
-      "age": "2 days ago",
-      "description": "The president criticized the network Saturday in multiple Truth Social posts. One of its hosts on Sunday used the phrase \"artificial intelligence\" anyway.",
-      "display_url": "washingtonpost.com › politics  › 2026  › 11  › 29  › fox-news-host-refers-ai-after-trump-criticized-her-not-saying-super-intelligence",
+      "age": "1 day ago",
+      "description": "Amazon's stake, its cloud contract, and its custom chips all tie back to Anthropic's growth.",
+      "display_url": "fool.com › investing  › 2026  › 11  › 30  › not-nvidia-not-alphabet-this-is-the-artificial-intelligence-ai-stock-most-exposed-to-anthropics-success",
       "is_live": false,
       "meta_url": {
-        "favicon": "https://imgs.search.brave.com/4yzTgv9d96amD_EyXMO7bEaNNDnMJkqj9bkTT9KwWRY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMzU2NWE0M2Ew/NmI2ZTVlN2E2OTEy/NTk0ZWQ0ODFmNDg2/YTNlNjcxNWIyZGIy/OWUwZjdkMTQzNjAx/YTRiYzIwMC93d3cu/d2FzaGluZ3RvbnBv/c3QuY29tLw",
-        "hostname": "www.washingtonpost.com",
-        "netloc": "washingtonpost.com",
-        "path": "› politics  › 2026  › 11  › 29  › fox-news-host-refers-ai-after-trump-criticized-her-not-saying-super-intelligence",
+        "favicon": "https://imgs.search.brave.com/WApw2kto_pU_fkDjG9VP20wwEs08ki09eil7b1Kc_aw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOWYzZjY3ZTJj/NWQzYjNhNTgxZTBl/ZDUxMTNmNjk1MTMz/ZWFjYWM5NTM4YzAx/Y2JmZmJjMDAyMWE4/NzIzMWRmZi93d3cu/Zm9vbC5jb20v",
+        "hostname": "www.fool.com",
+        "netloc": "fool.com",
+        "path": "› investing  › 2026  › 11  › 30  › not-nvidia-not-alphabet-this-is-the-artificial-intelligence-ai-stock-most-exposed-to-anthropics-success",
         "scheme": "https"
       },
       "position": 4,
       "profile": {
-        "name": "Washington Post",
-        "url": "https://www.washingtonpost.com/politics/2026/11/29/fox-news-host-refers-ai-after-trump-criticized-her-not-saying-super-intelligence/"
+        "name": "The Motley Fool",
+        "url": "https://www.fool.com/investing/2026/11/30/not-nvidia-not-alphabet-this-is-the-artificial-intelligence-ai-stock-most-exposed-to-anthropics-success/"
       },
-      "site_name": "Washington Post",
+      "site_name": "The Motley Fool",
       "sitelinks": [],
-      "snippet": "The president criticized the network Saturday in multiple Truth Social posts. One of its hosts on Sunday used the phrase \"artificial intelligence\" anyway.",
+      "snippet": "Amazon's stake, its cloud contract, and its custom chips all tie back to Anthropic's growth.",
       "thumbnail": {
         "is_tripadvisor": false,
-        "src": "https://imgs.search.brave.com/q1Eoo9ZBi3yXmd1MgNeN34WVUp3mDYUX4SG-z2ZP4B0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hcmMt/YW5nbGVyZmlzaC13/YXNocG9zdC1wcm9k/LXdhc2hwb3N0LnMz/LmFtYXpvbmF3cy5j/b20vcHVibGljL0pC/UTRBTlFQU1A0QUZF/R1REUkZLS0dCQVlJ/X3NpemUtbm9ybWFs/aXplZC5qcGc"
+        "src": "https://imgs.search.brave.com/z1eCHiCE2CzVToaFwL6Ys3G4IL5EVXtacu6GJMFAz58/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9nLmZv/b2xjZG4uY29tL2lt/YWdlLz91cmw9aHR0/cHMlM0ElMkYlMkZj/ZG4uY29udGVudC5m/b29sY2RuLmNvbSUy/RmltYWdlcyUyRjF1/bW45cWVoJTJGcHJv/ZHVjdGlvbiUyRmMw/YTVkYTMyODliMDk0/ZjEzNzJhZmJlNDlh/NWUyNTczMjVkYTdm/NmYtMTUxMngxMDA2/LmpwZyZhbXA7dz0x/MjAwJmFtcDtvcD1y/ZXNpemU"
       },
-      "title": "Disregarding Trump criticism, Fox host refers to ‘AI’ instead of ‘super intelligence’ - The Washington Post",
-      "url": "https://www.washingtonpost.com/politics/2026/11/29/fox-news-host-refers-ai-after-trump-criticized-her-not-saying-super-intelligence/"
+      "title": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success. | The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/11/30/not-nvidia-not-alphabet-this-is-the-artificial-intelligence-ai-stock-most-exposed-to-anthropics-success/"
     },
     {
       "age": "1 day ago",
@@ -157,31 +157,31 @@
       "url": "https://www.reuters.com/legal/government/ai-encryption-scare-ebbs-new-security-fears-emerge-2026-11-30/"
     },
     {
-      "age": "1 day ago",
-      "description": "Amazon's stake, its cloud contract, and its custom chips all tie back to Anthropic's growth.",
-      "display_url": "fool.com › investing  › 2026  › 11  › 30  › not-nvidia-not-alphabet-this-is-the-artificial-intelligence-ai-stock-most-exposed-to-anthropics-success",
+      "age": "2 days ago",
+      "description": "The president criticized the network Saturday in multiple Truth Social posts. One of its hosts on Sunday used the phrase \"artificial intelligence\" anyway.",
+      "display_url": "washingtonpost.com › politics  › 2026  › 11  › 29  › fox-news-host-refers-ai-after-trump-criticized-her-not-saying-super-intelligence",
       "is_live": false,
       "meta_url": {
-        "favicon": "https://imgs.search.brave.com/WApw2kto_pU_fkDjG9VP20wwEs08ki09eil7b1Kc_aw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOWYzZjY3ZTJj/NWQzYjNhNTgxZTBl/ZDUxMTNmNjk1MTMz/ZWFjYWM5NTM4YzAx/Y2JmZmJjMDAyMWE4/NzIzMWRmZi93d3cu/Zm9vbC5jb20v",
-        "hostname": "www.fool.com",
-        "netloc": "fool.com",
-        "path": "› investing  › 2026  › 11  › 30  › not-nvidia-not-alphabet-this-is-the-artificial-intelligence-ai-stock-most-exposed-to-anthropics-success",
+        "favicon": "https://imgs.search.brave.com/4yzTgv9d96amD_EyXMO7bEaNNDnMJkqj9bkTT9KwWRY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMzU2NWE0M2Ew/NmI2ZTVlN2E2OTEy/NTk0ZWQ0ODFmNDg2/YTNlNjcxNWIyZGIy/OWUwZjdkMTQzNjAx/YTRiYzIwMC93d3cu/d2FzaGluZ3RvbnBv/c3QuY29tLw",
+        "hostname": "www.washingtonpost.com",
+        "netloc": "washingtonpost.com",
+        "path": "› politics  › 2026  › 11  › 29  › fox-news-host-refers-ai-after-trump-criticized-her-not-saying-super-intelligence",
         "scheme": "https"
       },
       "position": 6,
       "profile": {
-        "name": "The Motley Fool",
-        "url": "https://www.fool.com/investing/2026/11/30/not-nvidia-not-alphabet-this-is-the-artificial-intelligence-ai-stock-most-exposed-to-anthropics-success/"
+        "name": "Washington Post",
+        "url": "https://www.washingtonpost.com/politics/2026/11/29/fox-news-host-refers-ai-after-trump-criticized-her-not-saying-super-intelligence/"
       },
-      "site_name": "The Motley Fool",
+      "site_name": "Washington Post",
       "sitelinks": [],
-      "snippet": "Amazon's stake, its cloud contract, and its custom chips all tie back to Anthropic's growth.",
+      "snippet": "The president criticized the network Saturday in multiple Truth Social posts. One of its hosts on Sunday used the phrase \"artificial intelligence\" anyway.",
       "thumbnail": {
         "is_tripadvisor": false,
-        "src": "https://imgs.search.brave.com/z1eCHiCE2CzVToaFwL6Ys3G4IL5EVXtacu6GJMFAz58/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9nLmZv/b2xjZG4uY29tL2lt/YWdlLz91cmw9aHR0/cHMlM0ElMkYlMkZj/ZG4uY29udGVudC5m/b29sY2RuLmNvbSUy/RmltYWdlcyUyRjF1/bW45cWVoJTJGcHJv/ZHVjdGlvbiUyRmMw/YTVkYTMyODliMDk0/ZjEzNzJhZmJlNDlh/NWUyNTczMjVkYTdm/NmYtMTUxMngxMDA2/LmpwZyZhbXA7dz0x/MjAwJmFtcDtvcD1y/ZXNpemU"
+        "src": "https://imgs.search.brave.com/q1Eoo9ZBi3yXmd1MgNeN34WVUp3mDYUX4SG-z2ZP4B0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hcmMt/YW5nbGVyZmlzaC13/YXNocG9zdC1wcm9k/LXdhc2hwb3N0LnMz/LmFtYXpvbmF3cy5j/b20vcHVibGljL0pC/UTRBTlFQU1A0QUZF/R1REUkZLS0dCQVlJ/X3NpemUtbm9ybWFs/aXplZC5qcGc"
       },
-      "title": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success. | The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/11/30/not-nvidia-not-alphabet-this-is-the-artificial-intelligence-ai-stock-most-exposed-to-anthropics-success/"
+      "title": "Disregarding Trump criticism, Fox host refers to ‘AI’ instead of ‘super intelligence’ - The Washington Post",
+      "url": "https://www.washingtonpost.com/politics/2026/11/29/fox-news-host-refers-ai-after-trump-criticized-her-not-saying-super-intelligence/"
     },
     {
       "age": "1 day ago",
@@ -211,31 +211,31 @@
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/burnham-seeks-urgent-global-guardrails-on-ai-after-cyber-attack"
     },
     {
-      "age": "1 day ago",
-      "description": "Anthropic is delaying its next artificial intelligence (AI) model to make safety improvements. Dario Amodei, CEO of the newly-public company, announced",
-      "display_url": "pymnts.com › news  › artificial-intelligence  › 2026  › anthropic-postpones-new-ai-model-to-make-safety-enhancements",
+      "age": "2 days ago",
+      "description": "Fox News’ Brit Hume invoked the First Amendment after Trump said his preferred term for artificial intelligence would be required.",
+      "display_url": "newsweek.com › fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828",
       "is_live": false,
       "meta_url": {
-        "favicon": "https://imgs.search.brave.com/w68kIc_7HKCOtyJwNpTADJI7ah2LwqemLZf2aAmlNu0/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzBkMjA1NDhh/MWY0MzcxZTE5NWJl/YjcwMzM4NTNmZDkw/ZTg2MDhkMzM5ZjRl/YzFhYTQ2NGU3MzMy/ZTIzYzc5MS93d3cu/cHltbnRzLmNvbS8",
-        "hostname": "www.pymnts.com",
-        "netloc": "pymnts.com",
-        "path": "› news  › artificial-intelligence  › 2026  › anthropic-postpones-new-ai-model-to-make-safety-enhancements",
+        "favicon": "https://imgs.search.brave.com/PyNRakclvDjMYE-KKrT1jXhVbbvMiBF3N-tfeXW1ziw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZmRjZTU0MTBh/MjZiZTAwZDBhMjdi/M2YzZDUzMTY3ZjA1/ZWQwZThlYWNiY2Y3/NzQ0NjZjYjhmZGYy/MTZhMjhjNi93d3cu/bmV3c3dlZWsuY29t/Lw",
+        "hostname": "www.newsweek.com",
+        "netloc": "newsweek.com",
+        "path": "› fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828",
         "scheme": "https"
       },
       "position": 8,
       "profile": {
-        "name": "PYMNTS.com",
-        "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-postpones-new-ai-model-to-make-safety-enhancements/"
+        "name": "Newsweek",
+        "url": "https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828"
       },
-      "site_name": "PYMNTS.com",
+      "site_name": "Newsweek",
       "sitelinks": [],
-      "snippet": "Anthropic is delaying its next artificial intelligence (AI) model to make safety improvements. Dario Amodei, CEO of the newly-public company, announced",
+      "snippet": "Fox News’ Brit Hume invoked the First Amendment after Trump said his preferred term for artificial intelligence would be required.",
       "thumbnail": {
         "is_tripadvisor": false,
-        "src": "https://imgs.search.brave.com/sVsW-pDhz6dOZJBxfmXZ_1KFXg1nrTgQCIB4CZ7V6Q4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/cHltbnRzLmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNi8x/MS9BbnRocm9waWMu/anBlZw"
+        "src": "https://imgs.search.brave.com/ez3wVRMURSot3Dv25G--V-PJT5qNUWxORc6t73Zbl80/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMubmV3c3dlZWsu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDI2LzExL0dldHR5/SW1hZ2VzLTIwNjI0/MTQ0MzguanBnP3c9/MTIwMCZhbXA7Y3Jv/cD0x"
       },
-      "title": "Amodei Unveils Regulatory Framework Proposal for AI Safety | PYMNTS.com",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-postpones-new-ai-model-to-make-safety-enhancements/"
+      "title": "Fox News’ Brit Hume Rebukes Trump Over Demand to Rename AI - Newsweek",
+      "url": "https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828"
     },
     {
       "age": "3 days ago",
@@ -266,57 +266,30 @@
     },
     {
       "age": "1 day ago",
-      "description": "Texas A&M research shows how independent hotels and restaurants can use affordable AI tools to improve operations.",
-      "display_url": "agrilifetoday.tamu.edu › 2026  › 11  › 30  › small-hospitality-firms-can-make-artificial-intelligence-work-on-a-budget",
+      "description": "Anthropic is delaying its next artificial intelligence (AI) model to make safety improvements. Dario Amodei, CEO of the newly-public company, announced",
+      "display_url": "pymnts.com › news  › artificial-intelligence  › 2026  › anthropic-postpones-new-ai-model-to-make-safety-enhancements",
       "is_live": false,
       "meta_url": {
-        "favicon": "https://imgs.search.brave.com/EORUPEMYtSP2GJzo3VjODCmGNqF62aovQp9vy7TzEOw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvY2VmYjQ2NjZi/M2I0YzVjY2E4ZDRm/MjZkMjgzMmYxOTUy/MGE3NTFlMGEwMjEw/ZWJiNmE5M2QzNDMw/NGY1ZTI0Yi9hZ3Jp/bGlmZXRvZGF5LnRh/bXUuZWR1Lw",
-        "hostname": "agrilifetoday.tamu.edu",
-        "netloc": "agrilifetoday.tamu.edu",
-        "path": "› 2026  › 11  › 30  › small-hospitality-firms-can-make-artificial-intelligence-work-on-a-budget",
+        "favicon": "https://imgs.search.brave.com/w68kIc_7HKCOtyJwNpTADJI7ah2LwqemLZf2aAmlNu0/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzBkMjA1NDhh/MWY0MzcxZTE5NWJl/YjcwMzM4NTNmZDkw/ZTg2MDhkMzM5ZjRl/YzFhYTQ2NGU3MzMy/ZTIzYzc5MS93d3cu/cHltbnRzLmNvbS8",
+        "hostname": "www.pymnts.com",
+        "netloc": "pymnts.com",
+        "path": "› news  › artificial-intelligence  › 2026  › anthropic-postpones-new-ai-model-to-make-safety-enhancements",
         "scheme": "https"
       },
       "position": 10,
       "profile": {
-        "name": "AgriLife Today",
-        "url": "https://agrilifetoday.tamu.edu/2026/11/30/small-hospitality-firms-can-make-artificial-intelligence-work-on-a-budget/"
+        "name": "PYMNTS.com",
+        "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-postpones-new-ai-model-to-make-safety-enhancements/"
       },
-      "site_name": "AgriLife Today",
+      "site_name": "PYMNTS.com",
       "sitelinks": [],
-      "snippet": "Texas A&M research shows how independent hotels and restaurants can use affordable AI tools to improve operations.",
+      "snippet": "Anthropic is delaying its next artificial intelligence (AI) model to make safety improvements. Dario Amodei, CEO of the newly-public company, announced",
       "thumbnail": {
         "is_tripadvisor": false,
-        "src": "https://imgs.search.brave.com/MLbh_wEPDd3kRj9ZH7Z6xtAHQzaX6ysLWy_j8yZ1hVA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5hZ3JpbGlmZXRv/ZGF5LnRhbXUuZWR1/LzIwMjYvMTEvMjAy/NjA5MTBfSE1HVF9T/dGVsbGFfSG90ZWxf/SEwtNS5qcGc"
+        "src": "https://imgs.search.brave.com/sVsW-pDhz6dOZJBxfmXZ_1KFXg1nrTgQCIB4CZ7V6Q4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/cHltbnRzLmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNi8x/MS9BbnRocm9waWMu/anBlZw"
       },
-      "title": "Small hospitality firms can make artificial intelligence work on a budget - AgriLife Today",
-      "url": "https://agrilifetoday.tamu.edu/2026/11/30/small-hospitality-firms-can-make-artificial-intelligence-work-on-a-budget/"
-    },
-    {
-      "age": "2 days ago",
-      "description": "Fox News’ Brit Hume invoked the First Amendment after Trump said his preferred term for artificial intelligence would be required.",
-      "display_url": "newsweek.com › fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828",
-      "is_live": false,
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/PyNRakclvDjMYE-KKrT1jXhVbbvMiBF3N-tfeXW1ziw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZmRjZTU0MTBh/MjZiZTAwZDBhMjdi/M2YzZDUzMTY3ZjA1/ZWQwZThlYWNiY2Y3/NzQ0NjZjYjhmZGYy/MTZhMjhjNi93d3cu/bmV3c3dlZWsuY29t/Lw",
-        "hostname": "www.newsweek.com",
-        "netloc": "newsweek.com",
-        "path": "› fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828",
-        "scheme": "https"
-      },
-      "position": 11,
-      "profile": {
-        "name": "Newsweek",
-        "url": "https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828"
-      },
-      "site_name": "Newsweek",
-      "sitelinks": [],
-      "snippet": "Fox News’ Brit Hume invoked the First Amendment after Trump said his preferred term for artificial intelligence would be required.",
-      "thumbnail": {
-        "is_tripadvisor": false,
-        "src": "https://imgs.search.brave.com/ez3wVRMURSot3Dv25G--V-PJT5qNUWxORc6t73Zbl80/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMubmV3c3dlZWsu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDI2LzExL0dldHR5/SW1hZ2VzLTIwNjI0/MTQ0MzguanBnP3c9/MTIwMCZhbXA7Y3Jv/cD0x"
-      },
-      "title": "Fox News’ Brit Hume Rebukes Trump Over Demand to Rename AI - Newsweek",
-      "url": "https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828"
+      "title": "Amodei Unveils Regulatory Framework Proposal for AI Safety | PYMNTS.com",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-postpones-new-ai-model-to-make-safety-enhancements/"
     },
     {
       "age": "3 days ago",
@@ -330,7 +303,7 @@
         "path": "› technology  › 2026  › nov  › 28  › ai-artificial-intelligence-encryption-global-chaos",
         "scheme": "https"
       },
-      "position": 12,
+      "position": 11,
       "profile": {
         "name": "The Guardian",
         "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
@@ -344,6 +317,33 @@
       },
       "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe | AI (artificial intelligence) | The Guardian",
       "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
+    },
+    {
+      "age": "1 day ago",
+      "description": "Texas A&M research shows how independent hotels and restaurants can use affordable AI tools to improve operations.",
+      "display_url": "agrilifetoday.tamu.edu › 2026  › 11  › 30  › small-hospitality-firms-can-make-artificial-intelligence-work-on-a-budget",
+      "is_live": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/EORUPEMYtSP2GJzo3VjODCmGNqF62aovQp9vy7TzEOw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvY2VmYjQ2NjZi/M2I0YzVjY2E4ZDRm/MjZkMjgzMmYxOTUy/MGE3NTFlMGEwMjEw/ZWJiNmE5M2QzNDMw/NGY1ZTI0Yi9hZ3Jp/bGlmZXRvZGF5LnRh/bXUuZWR1Lw",
+        "hostname": "agrilifetoday.tamu.edu",
+        "netloc": "agrilifetoday.tamu.edu",
+        "path": "› 2026  › 11  › 30  › small-hospitality-firms-can-make-artificial-intelligence-work-on-a-budget",
+        "scheme": "https"
+      },
+      "position": 12,
+      "profile": {
+        "name": "AgriLife Today",
+        "url": "https://agrilifetoday.tamu.edu/2026/11/30/small-hospitality-firms-can-make-artificial-intelligence-work-on-a-budget/"
+      },
+      "site_name": "AgriLife Today",
+      "sitelinks": [],
+      "snippet": "Texas A&M research shows how independent hotels and restaurants can use affordable AI tools to improve operations.",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "src": "https://imgs.search.brave.com/MLbh_wEPDd3kRj9ZH7Z6xtAHQzaX6ysLWy_j8yZ1hVA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5hZ3JpbGlmZXRv/ZGF5LnRhbXUuZWR1/LzIwMjYvMTEvMjAy/NjA5MTBfSE1HVF9T/dGVsbGFfSG90ZWxf/SEwtNS5qcGc"
+      },
+      "title": "Small hospitality firms can make artificial intelligence work on a budget - AgriLife Today",
+      "url": "https://agrilifetoday.tamu.edu/2026/11/30/small-hospitality-firms-can-make-artificial-intelligence-work-on-a-budget/"
     },
     {
       "age": "1 day ago",
@@ -373,33 +373,6 @@
       "url": "https://www.aol.com/articles/artificial-intelligence-ai-bubble-bursts-183503000.html"
     },
     {
-      "age": "11 hours ago",
-      "description": "This conclusion is based on a study published in September in the journal Trends in Ecology & Evolution. The study proposes the ethical use of artificial intelligence (AI) to integrate human intervention into natural regeneration processes rather than attempting to design nature.",
-      "display_url": "phys.org › news  › 2026-12-artificial-intelligence-natural-forests.html",
-      "is_live": false,
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/i8QpCP3131KuCYunY7AW3cVyugS3yr2QEa2P0TBxuy4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNWY1M2U0ZTg0/Y2RjODM5MjQ1ZGIz/N2FmZWE1ZjZjYTA5/ZmE3Nzk3MzRlZGU1/N2ZkYzAyZmYyMzI1/ZDlkZDYxMi9waHlz/Lm9yZy8",
-        "hostname": "phys.org",
-        "netloc": "phys.org",
-        "path": "› news  › 2026-12-artificial-intelligence-natural-forests.html",
-        "scheme": "https"
-      },
-      "position": 14,
-      "profile": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-artificial-intelligence-natural-forests.html"
-      },
-      "site_name": "Phys.org",
-      "sitelinks": [],
-      "snippet": "This conclusion is based on a study published in September in the journal Trends in Ecology & Evolution. The study proposes the ethical use of artificial intelligence (AI) to integrate human intervention into natural regeneration processes rather than attempting to design nature.",
-      "thumbnail": {
-        "is_tripadvisor": false,
-        "src": "https://imgs.search.brave.com/-JunX-dHKFr62umko0v5ToGemfX6MOsuGFPLrVBE4HY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zY3gy/LmItY2RuLm5ldC9n/ZngvbmV3cy9oaXJl/cy8yMDI2L3RyZWUt/cGxhbnRpbmcuanBn"
-      },
-      "title": "Study proposes integrating artificial intelligence and natural processes to restore forests",
-      "url": "https://phys.org/news/2026-12-artificial-intelligence-natural-forests.html"
-    },
-    {
       "age": "1 day ago",
       "description": "Bream is “having a show on what she calls Artificial Intelligence (AI) — She says, ‘Artificial,’ over and over again,” a fuming Trump wrote in a Truth Social post.",
       "display_url": "futurism.com › artificial-intelligence  › trump-furious-nobody-calling-ai-new-name",
@@ -411,7 +384,7 @@
         "path": "› artificial-intelligence  › trump-furious-nobody-calling-ai-new-name",
         "scheme": "https"
       },
-      "position": 15,
+      "position": 14,
       "profile": {
         "name": "Futurism",
         "url": "https://futurism.com/artificial-intelligence/trump-furious-nobody-calling-ai-new-name"
@@ -425,6 +398,33 @@
       },
       "title": "Trump Furious That Nobody Is Calling AI by His Dingbat New Name for It",
       "url": "https://futurism.com/artificial-intelligence/trump-furious-nobody-calling-ai-new-name"
+    },
+    {
+      "age": "12 hours ago",
+      "description": "This conclusion is based on a study published in September in the journal Trends in Ecology & Evolution. The study proposes the ethical use of artificial intelligence (AI) to integrate human intervention into natural regeneration processes rather than attempting to design nature.",
+      "display_url": "phys.org › news  › 2026-12-artificial-intelligence-natural-forests.html",
+      "is_live": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/i8QpCP3131KuCYunY7AW3cVyugS3yr2QEa2P0TBxuy4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNWY1M2U0ZTg0/Y2RjODM5MjQ1ZGIz/N2FmZWE1ZjZjYTA5/ZmE3Nzk3MzRlZGU1/N2ZkYzAyZmYyMzI1/ZDlkZDYxMi9waHlz/Lm9yZy8",
+        "hostname": "phys.org",
+        "netloc": "phys.org",
+        "path": "› news  › 2026-12-artificial-intelligence-natural-forests.html",
+        "scheme": "https"
+      },
+      "position": 15,
+      "profile": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-artificial-intelligence-natural-forests.html"
+      },
+      "site_name": "Phys.org",
+      "sitelinks": [],
+      "snippet": "This conclusion is based on a study published in September in the journal Trends in Ecology & Evolution. The study proposes the ethical use of artificial intelligence (AI) to integrate human intervention into natural regeneration processes rather than attempting to design nature.",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "src": "https://imgs.search.brave.com/-JunX-dHKFr62umko0v5ToGemfX6MOsuGFPLrVBE4HY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zY3gy/LmItY2RuLm5ldC9n/ZngvbmV3cy9oaXJl/cy8yMDI2L3RyZWUt/cGxhbnRpbmcuanBn"
+      },
+      "title": "Study proposes integrating artificial intelligence and natural processes to restore forests",
+      "url": "https://phys.org/news/2026-12-artificial-intelligence-natural-forests.html"
     },
     {
       "age": "2 days ago",
@@ -454,33 +454,6 @@
       "url": "https://nytimes.com/2026/11/30/opinion/artificial-intelligence-americans-costs.html"
     },
     {
-      "age": "10 hours ago",
-      "description": "Washington – The Computer & Communications Industry Association released its 2026 Artificial Intelligence Landscape Report showing bipartisan interest in",
-      "display_url": "ccianet.org › news  › 2026  › 12  › ccia-report-illustrates-expanding-state-artificial-intelligence-regulation-this-year",
-      "is_live": false,
-      "meta_url": {
-        "favicon": "https://imgs.search.brave.com/SKMdy3boFNYH8YOxQ__YCeUYBYsHTLWoXzjYaeJftHU/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYjY1ZDRjMzlm/MDJiZjg3MThhNjkz/ZmQ5MjlmMTk0ZTdk/ZjAwNjRmNzcxMGI3/ZjA3NTU5Nzc0Mzk5/NWJlMDQ0Ny9jY2lh/bmV0Lm9yZy8",
-        "hostname": "ccianet.org",
-        "netloc": "ccianet.org",
-        "path": "› news  › 2026  › 12  › ccia-report-illustrates-expanding-state-artificial-intelligence-regulation-this-year",
-        "scheme": "https"
-      },
-      "position": 17,
-      "profile": {
-        "name": "CCIA",
-        "url": "https://ccianet.org/news/2026/12/ccia-report-illustrates-expanding-state-artificial-intelligence-regulation-this-year/"
-      },
-      "site_name": "CCIA",
-      "sitelinks": [],
-      "snippet": "Washington – The Computer & Communications Industry Association released its 2026 Artificial Intelligence Landscape Report showing bipartisan interest in",
-      "thumbnail": {
-        "is_tripadvisor": false,
-        "src": "https://imgs.search.brave.com/JacecxhRRsmVXxPfCpQk0kOFPFul50XFJWEi3nNGm9o/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vY2NpYW5l/dC5vcmcvd3AtY29u/dGVudC91cGxvYWRz/LzIwMjYvMTIvU3Rv/a2VzLjIwMjZBSUxh/bmRzY2FwZS5wbmc"
-      },
-      "title": "CCIA Report Illustrates Expanding State Artificial Intelligence Regulation This Year - CCIA",
-      "url": "https://ccianet.org/news/2026/12/ccia-report-illustrates-expanding-state-artificial-intelligence-regulation-this-year/"
-    },
-    {
       "age": "1 week ago",
       "description": "AI may not think like the human brain after all, according to a striking new discovery that challenges how scientists understand artificial intelligence. Researchers found that even AI models that closely predict brain activity may rely on internal processes the brain doesn't use, raising important ...",
       "display_url": "sciencedaily.com › releases  › 2026  › 11  › 261120075701.htm",
@@ -492,7 +465,7 @@
         "path": "› releases  › 2026  › 11  › 261120075701.htm",
         "scheme": "https"
       },
-      "position": 18,
+      "position": 17,
       "profile": {
         "name": "ScienceDaily",
         "url": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm"
@@ -506,6 +479,33 @@
       },
       "title": "AI may not work like the human brain after all, scientists discover | ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm"
+    },
+    {
+      "age": "10 hours ago",
+      "description": "Washington – The Computer & Communications Industry Association released its 2026 Artificial Intelligence Landscape Report showing bipartisan interest in",
+      "display_url": "ccianet.org › news  › 2026  › 12  › ccia-report-illustrates-expanding-state-artificial-intelligence-regulation-this-year",
+      "is_live": false,
+      "meta_url": {
+        "favicon": "https://imgs.search.brave.com/SKMdy3boFNYH8YOxQ__YCeUYBYsHTLWoXzjYaeJftHU/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYjY1ZDRjMzlm/MDJiZjg3MThhNjkz/ZmQ5MjlmMTk0ZTdk/ZjAwNjRmNzcxMGI3/ZjA3NTU5Nzc0Mzk5/NWJlMDQ0Ny9jY2lh/bmV0Lm9yZy8",
+        "hostname": "ccianet.org",
+        "netloc": "ccianet.org",
+        "path": "› news  › 2026  › 12  › ccia-report-illustrates-expanding-state-artificial-intelligence-regulation-this-year",
+        "scheme": "https"
+      },
+      "position": 18,
+      "profile": {
+        "name": "CCIA",
+        "url": "https://ccianet.org/news/2026/12/ccia-report-illustrates-expanding-state-artificial-intelligence-regulation-this-year/"
+      },
+      "site_name": "CCIA",
+      "sitelinks": [],
+      "snippet": "Washington – The Computer & Communications Industry Association released its 2026 Artificial Intelligence Landscape Report showing bipartisan interest in",
+      "thumbnail": {
+        "is_tripadvisor": false,
+        "src": "https://imgs.search.brave.com/JacecxhRRsmVXxPfCpQk0kOFPFul50XFJWEi3nNGm9o/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vY2NpYW5l/dC5vcmcvd3AtY29u/dGVudC91cGxvYWRz/LzIwMjYvMTIvU3Rv/a2VzLjIwMjZBSUxh/bmRzY2FwZS5wbmc"
+      },
+      "title": "CCIA Report Illustrates Expanding State Artificial Intelligence Regulation This Year - CCIA",
+      "url": "https://ccianet.org/news/2026/12/ccia-report-illustrates-expanding-state-artificial-intelligence-regulation-this-year/"
     },
     {
       "age": "2 days ago",
